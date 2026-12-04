@@ -1,0 +1,8 @@
+/.quarto/
+/.quarto-local/
+/.Rproj.user/
+/.DS_Store
+Thumbs.db
+
+
+**/*.quarto_ipynb

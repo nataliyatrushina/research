@@ -1,0 +1,48 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "[Your Name]"
+  description: "Portfolio in bioinformatics, biostatistics, and scientific research"
+  site-url: "https://username.github.io/research/"
+  repo-url: "https://github.com/username/research"
+  repo-actions: [source]
+  navbar:
+    background: "#ffffff"
+    foreground: "#183642"
+    pinned: true
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: research.qmd
+        text: Research & Publications
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: "https://github.com/username"
+        aria-label: GitHub
+      - icon: linkedin
+        href: "https://www.linkedin.com/in/username/"
+        aria-label: LinkedIn
+  page-footer:
+    left: "© 2026 [Your Name]"
+    right: "Built with [Quarto](https://quarto.org/)"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-location: right
+    smooth-scroll: true
+    link-external-newwindow: true
+    code-copy: true
+    code-overflow: wrap
+
+execute:
+  freeze: auto
+
