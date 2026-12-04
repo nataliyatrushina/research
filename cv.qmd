@@ -1,0 +1,72 @@
+---
+title: "Curriculum Vitae"
+description: "Professional experience, education, skills, and service."
+---
+
+::: {.note-placeholder}
+**Placeholder CV:** Replace bracketed fields and example entries with your information. A downloadable PDF can be linked here later.
+:::
+
+## Profile
+
+Bioinformatics and biostatistics researcher with experience in reproducible data analysis, statistical modeling, and interdisciplinary biomedical collaboration. Interested in rigorous methods, transparent research practice, and clear scientific communication.
+
+## Experience
+
+::: {.cv-entry}
+### [Current position] · [Institution]
+
+<div class="meta">[City, Country] · [Start year]–Present</div>
+
+- Lead or support quantitative analyses for biomedical research projects.
+- Develop reproducible computational workflows and analytical documentation.
+- Collaborate on study design, interpretation, manuscripts, and presentations.
+:::
+
+::: {.cv-entry}
+### [Previous position] · [Institution]
+
+<div class="meta">[City, Country] · [Start year]–[End year]</div>
+
+- Describe your responsibilities, scope, and one or two representative contributions.
+- Emphasize scientific or methodological impact without including confidential information.
+:::
+
+## Education
+
+::: {.cv-entry}
+### [Degree and field] · [University]
+
+<div class="meta">[Year] · Thesis: “[Thesis title]”</div>
+:::
+
+::: {.cv-entry}
+### [Degree and field] · [University]
+
+<div class="meta">[Year]</div>
+:::
+
+## Technical skills
+
+- **Programming:** R, Python, SQL, shell scripting
+- **Bioinformatics:** Bioconductor, workflow systems, sequence and omics analysis
+- **Statistics:** regression, experimental design, multivariate analysis, resampling, validation
+- **Research practice:** Git, Quarto, reproducible reporting, data visualization, scientific writing
+
+## Teaching and mentoring
+
+- [Course, workshop, or mentoring activity] · [Institution], [Year]
+- [Course, workshop, or mentoring activity] · [Institution], [Year]
+
+## Professional service
+
+- [Peer review, committee, community, or open-source contribution]
+- [Professional society membership or service role]
+
+## Contact
+
+- Email: [your.name@example.org]
+- GitHub: [github.com/username](https://github.com/username)
+- LinkedIn: [linkedin.com/in/username](https://www.linkedin.com/in/username/)
+- ORCID: [0000-0000-0000-0000]
+

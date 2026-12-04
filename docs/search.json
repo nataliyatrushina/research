@@ -1,0 +1,149 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research & Publications",
+    "section": "",
+    "text": "My work centers on quantitative approaches to biomedical research, with particular interest in reliable computational analysis and clear scientific interpretation.\n\n\nMethods and workflows for extracting robust signals from complex molecular datasets while accounting for technical variation, multiplicity, and uncertainty.\n\n\n\nAnalytical systems that make data transformations, statistical decisions, diagnostics, and outputs traceable and easier to review.\n\n\n\nClose partnership across study design, analysis planning, modeling, visualization, and scientific writing."
+  },
+  {
+    "objectID": "research.html#research-themes",
+    "href": "research.html#research-themes",
+    "title": "Research & Publications",
+    "section": "",
+    "text": "My work centers on quantitative approaches to biomedical research, with particular interest in reliable computational analysis and clear scientific interpretation.\n\n\nMethods and workflows for extracting robust signals from complex molecular datasets while accounting for technical variation, multiplicity, and uncertainty.\n\n\n\nAnalytical systems that make data transformations, statistical decisions, diagnostics, and outputs traceable and easier to review.\n\n\n\nClose partnership across study design, analysis planning, modeling, visualization, and scientific writing."
+  },
+  {
+    "objectID": "research.html#selected-publications",
+    "href": "research.html#selected-publications",
+    "title": "Research & Publications",
+    "section": "Selected publications",
+    "text": "Selected publications\n\nPlaceholder bibliography: Replace the entries below with your publications. Use a .bib file later if you want Quarto to format citations and generate the list automatically.\n\n\n[Your Name], Collaborator A, Collaborator B. “A reproducible framework for the analysis of high-dimensional biomedical data.” Journal Name. 2026. [DOI / PubMed / PDF]\n\n\nCollaborator A, [Your Name], Collaborator C. “Statistical validation strategies for translational biomarker studies.” Journal Name. 2025. [DOI / PubMed / PDF]\n\n\n[Your Name], Collaborator A. “Transparent computational workflows for collaborative biomedical research.” Journal Name. 2024. [DOI / PubMed / PDF]"
+  },
+  {
+    "objectID": "research.html#other-scholarly-contributions",
+    "href": "research.html#other-scholarly-contributions",
+    "title": "Research & Publications",
+    "section": "Other scholarly contributions",
+    "text": "Other scholarly contributions\n\nSoftware: [Package or toolkit name] — one-line description and repository link.\nPreprint: [Title] — authors, year, and preprint link.\nTalk: [Title] — conference or seminar, location, year.\nPoster: [Title] — meeting, location, year."
+  },
+  {
+    "objectID": "research.html#research-identifiers",
+    "href": "research.html#research-identifiers",
+    "title": "Research & Publications",
+    "section": "Research identifiers",
+    "text": "Research identifiers\n\nORCID: [0000-0000-0000-0000]\nGoogle Scholar: [Profile link]\nPubMed: [Author search link]"
+  },
+  {
+    "objectID": "index.html#areas-of-expertise",
+    "href": "index.html#areas-of-expertise",
+    "title": "Home",
+    "section": "Areas of expertise",
+    "text": "Areas of expertise\n\n\nBioinformatics\nAnalysis of genomic, transcriptomic, and other high-dimensional biological data using transparent and reproducible workflows.\n\n\nBiostatistics\nStudy design, statistical modeling, inference, and careful communication of uncertainty for biomedical research.\n\n\nResearch practice\nCollaborative research, method development, scientific writing, and the creation of reusable analytical tools."
+  },
+  {
+    "objectID": "index.html#current-focus",
+    "href": "index.html#current-focus",
+    "title": "Home",
+    "section": "Current focus",
+    "text": "Current focus\nMy current interests include reproducible computational pipelines, robust analysis of complex biomedical datasets, and methods that connect quantitative results to meaningful scientific questions.\n\nPlaceholder content: Replace this overview with your current role, research focus, institutional affiliation, and preferred contact details."
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Home",
+    "section": "Selected work",
+    "text": "Selected work\n\n\nReproducible omics workflow\nA modular analysis pipeline for quality control, statistical modeling, and reporting of high-dimensional molecular data.\nR Quarto Workflow design\n\n\nBiomarker modeling study\nA statistical framework for evaluating candidate biomarkers with validation, calibration, and uncertainty at its center.\nBiostatistics Model validation\n\n\nResearch data toolkit\nReusable utilities for checking data structure, documenting transformations, and producing publication-ready summaries.\nOpen science Quality assurance\n\n\nSee all projects"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Placeholder CV: Replace bracketed fields and example entries with your information. A downloadable PDF can be linked here later."
+  },
+  {
+    "objectID": "cv.html#profile",
+    "href": "cv.html#profile",
+    "title": "Curriculum Vitae",
+    "section": "Profile",
+    "text": "Profile\nBioinformatics and biostatistics researcher with experience in reproducible data analysis, statistical modeling, and interdisciplinary biomedical collaboration. Interested in rigorous methods, transparent research practice, and clear scientific communication."
+  },
+  {
+    "objectID": "cv.html#experience",
+    "href": "cv.html#experience",
+    "title": "Curriculum Vitae",
+    "section": "Experience",
+    "text": "Experience\n\n[Current position] · [Institution]\n\n[City, Country] · [Start year]–Present\n\n\nLead or support quantitative analyses for biomedical research projects.\nDevelop reproducible computational workflows and analytical documentation.\nCollaborate on study design, interpretation, manuscripts, and presentations.\n\n\n\n[Previous position] · [Institution]\n\n[City, Country] · [Start year]–[End year]\n\n\nDescribe your responsibilities, scope, and one or two representative contributions.\nEmphasize scientific or methodological impact without including confidential information."
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\n\n[Degree and field] · [University]\n\n[Year] · Thesis: “[Thesis title]”\n\n\n\n[Degree and field] · [University]\n\n[Year]"
+  },
+  {
+    "objectID": "cv.html#technical-skills",
+    "href": "cv.html#technical-skills",
+    "title": "Curriculum Vitae",
+    "section": "Technical skills",
+    "text": "Technical skills\n\nProgramming: R, Python, SQL, shell scripting\nBioinformatics: Bioconductor, workflow systems, sequence and omics analysis\nStatistics: regression, experimental design, multivariate analysis, resampling, validation\nResearch practice: Git, Quarto, reproducible reporting, data visualization, scientific writing"
+  },
+  {
+    "objectID": "cv.html#teaching-and-mentoring",
+    "href": "cv.html#teaching-and-mentoring",
+    "title": "Curriculum Vitae",
+    "section": "Teaching and mentoring",
+    "text": "Teaching and mentoring\n\n[Course, workshop, or mentoring activity] · [Institution], [Year]\n[Course, workshop, or mentoring activity] · [Institution], [Year]"
+  },
+  {
+    "objectID": "cv.html#professional-service",
+    "href": "cv.html#professional-service",
+    "title": "Curriculum Vitae",
+    "section": "Professional service",
+    "text": "Professional service\n\n[Peer review, committee, community, or open-source contribution]\n[Professional society membership or service role]"
+  },
+  {
+    "objectID": "cv.html#contact",
+    "href": "cv.html#contact",
+    "title": "Curriculum Vitae",
+    "section": "Contact",
+    "text": "Contact\n\nEmail: [your.name@example.org]\nGitHub: github.com/username\nLinkedIn: linkedin.com/in/username\nORCID: [0000-0000-0000-0000]"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "This page highlights selected analytical and research projects. The examples below are placeholders designed to show how methods, contributions, and outcomes can be presented without disclosing sensitive data."
+  },
+  {
+    "objectID": "projects.html#reproducible-omics-workflow",
+    "href": "projects.html#reproducible-omics-workflow",
+    "title": "Projects",
+    "section": "Reproducible omics workflow",
+    "text": "Reproducible omics workflow\n\nA modular pipeline from raw measurements to scientific report\nQuestion. How can a multi-stage omics analysis remain auditable as methods and study requirements evolve?\nContribution. Designed a modular workflow separating data validation, preprocessing, statistical analysis, visualization, and reporting. Each stage records its inputs, parameters, and diagnostic outputs.\nMethods. Quality control, normalization, dimensionality reduction, differential analysis, multiple-testing control, and reproducible reporting.\n\nRBioconductorQuartoGit"
+  },
+  {
+    "objectID": "projects.html#biomarker-modeling-study",
+    "href": "projects.html#biomarker-modeling-study",
+    "title": "Projects",
+    "section": "Biomarker modeling study",
+    "text": "Biomarker modeling study\n\nEvaluation with uncertainty and validation in view\nQuestion. Which candidate measurements add useful predictive information, and how stable is their performance?\nContribution. Developed an analysis plan covering feature handling, model specification, internal validation, calibration, and sensitivity analyses.\nMethods. Regression modeling, resampling, performance assessment, calibration, and transparent reporting of limitations.\n\nBiostatisticsPredictive modelingValidation"
+  },
+  {
+    "objectID": "projects.html#research-data-toolkit",
+    "href": "projects.html#research-data-toolkit",
+    "title": "Projects",
+    "section": "Research data toolkit",
+    "text": "Research data toolkit\n\nConsistent checks and summaries across collaborative studies\nQuestion. How can recurring data-quality and reporting tasks be made consistent across projects?\nContribution. Created reusable functions and templates for structural checks, missingness summaries, provenance tracking, and report generation.\nMethods. Defensive programming, automated validation, unit testing, and literate programming.\n\nR packagesTestingOpen science"
+  },
+  {
+    "objectID": "projects.html#project-principles",
+    "href": "projects.html#project-principles",
+    "title": "Projects",
+    "section": "Project principles",
+    "text": "Project principles\n\nStart from a clearly defined scientific question.\nMake assumptions and analytical decisions explicit.\nSeparate automated validation from checks requiring scientific review.\nPreserve provenance and reproducibility from input to report.\nCommunicate uncertainty, limitations, and scope alongside results."
+  }
+]

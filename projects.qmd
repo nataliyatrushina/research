@@ -1,0 +1,61 @@
+---
+title: "Projects"
+description: "Selected projects in bioinformatics, biostatistics, and reproducible research."
+---
+
+This page highlights selected analytical and research projects. The examples below are placeholders designed to show how methods, contributions, and outcomes can be presented without disclosing sensitive data.
+
+::: {.note-placeholder}
+**Placeholder content:** Replace project titles and descriptions with your own work. Add links only where repositories, reports, or datasets are suitable for public access.
+:::
+
+## Reproducible omics workflow
+
+::: {.project-card}
+### A modular pipeline from raw measurements to scientific report
+
+**Question.** How can a multi-stage omics analysis remain auditable as methods and study requirements evolve?
+
+**Contribution.** Designed a modular workflow separating data validation, preprocessing, statistical analysis, visualization, and reporting. Each stage records its inputs, parameters, and diagnostic outputs.
+
+**Methods.** Quality control, normalization, dimensionality reduction, differential analysis, multiple-testing control, and reproducible reporting.
+
+<div class="skill-list"><span>R</span><span>Bioconductor</span><span>Quarto</span><span>Git</span></div>
+:::
+
+## Biomarker modeling study
+
+::: {.project-card}
+### Evaluation with uncertainty and validation in view
+
+**Question.** Which candidate measurements add useful predictive information, and how stable is their performance?
+
+**Contribution.** Developed an analysis plan covering feature handling, model specification, internal validation, calibration, and sensitivity analyses.
+
+**Methods.** Regression modeling, resampling, performance assessment, calibration, and transparent reporting of limitations.
+
+<div class="skill-list"><span>Biostatistics</span><span>Predictive modeling</span><span>Validation</span></div>
+:::
+
+## Research data toolkit
+
+::: {.project-card}
+### Consistent checks and summaries across collaborative studies
+
+**Question.** How can recurring data-quality and reporting tasks be made consistent across projects?
+
+**Contribution.** Created reusable functions and templates for structural checks, missingness summaries, provenance tracking, and report generation.
+
+**Methods.** Defensive programming, automated validation, unit testing, and literate programming.
+
+<div class="skill-list"><span>R packages</span><span>Testing</span><span>Open science</span></div>
+:::
+
+## Project principles
+
+- Start from a clearly defined scientific question.
+- Make assumptions and analytical decisions explicit.
+- Separate automated validation from checks requiring scientific review.
+- Preserve provenance and reproducibility from input to report.
+- Communicate uncertainty, limitations, and scope alongside results.
+

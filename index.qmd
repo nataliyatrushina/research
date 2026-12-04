@@ -1,0 +1,81 @@
+---
+title: "Home"
+pagetitle: "[Your Name] | Bioinformatics & Biostatistics"
+description: "Scientific portfolio in bioinformatics, biostatistics, and reproducible research."
+toc: false
+title-block-style: none
+---
+
+::: {.hero}
+<div class="hero-kicker">Bioinformatics · Biostatistics · Scientific Research</div>
+
+# Turning complex biological data into clear, reproducible evidence.
+
+<p class="lead">I am a scientist working at the intersection of computational biology, statistics, and biomedical research. I develop rigorous analytical workflows and translate high-dimensional data into interpretable results.</p>
+
+::: {.hero-actions}
+[Explore projects](projects.qmd){.button-primary}
+[View CV](cv.qmd){.button-secondary}
+:::
+:::
+
+## Areas of expertise
+
+::: {.expertise-grid}
+::: {.expertise-item}
+### Bioinformatics
+
+Analysis of genomic, transcriptomic, and other high-dimensional biological data using transparent and reproducible workflows.
+:::
+
+::: {.expertise-item}
+### Biostatistics
+
+Study design, statistical modeling, inference, and careful communication of uncertainty for biomedical research.
+:::
+
+::: {.expertise-item}
+### Research practice
+
+Collaborative research, method development, scientific writing, and the creation of reusable analytical tools.
+:::
+:::
+
+## Current focus
+
+My current interests include reproducible computational pipelines, robust analysis of complex biomedical datasets, and methods that connect quantitative results to meaningful scientific questions.
+
+::: {.note-placeholder}
+**Placeholder content:** Replace this overview with your current role, research focus, institutional affiliation, and preferred contact details.
+:::
+
+## Selected work
+
+::: {.project-grid}
+::: {.project-card}
+### Reproducible omics workflow
+
+A modular analysis pipeline for quality control, statistical modeling, and reporting of high-dimensional molecular data.
+
+<span class="tag">R</span> <span class="tag">Quarto</span> <span class="tag">Workflow design</span>
+:::
+
+::: {.project-card}
+### Biomarker modeling study
+
+A statistical framework for evaluating candidate biomarkers with validation, calibration, and uncertainty at its center.
+
+<span class="tag">Biostatistics</span> <span class="tag">Model validation</span>
+:::
+
+::: {.project-card}
+### Research data toolkit
+
+Reusable utilities for checking data structure, documenting transformations, and producing publication-ready summaries.
+
+<span class="tag">Open science</span> <span class="tag">Quality assurance</span>
+:::
+:::
+
+[See all projects](projects.qmd)
+
