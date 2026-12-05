@@ -26,15 +26,15 @@ Close partnership across study design, analysis planning, modeling, visualizatio
 :::
 
 ::: {.publication}
-**[Your Name]**, Collaborator A, Collaborator B. “A reproducible framework for the analysis of high-dimensional biomedical data.” *Journal Name*. 2026. [DOI / PubMed / PDF]
+**Nataliya Trushina**, Collaborator A, Collaborator B. “A reproducible framework for the analysis of high-dimensional biomedical data.” *Journal Name*. 2026. [DOI / PubMed / PDF]
 :::
 
 ::: {.publication}
-Collaborator A, **[Your Name]**, Collaborator C. “Statistical validation strategies for translational biomarker studies.” *Journal Name*. 2025. [DOI / PubMed / PDF]
+Collaborator A, **Nataliya Trushina**, Collaborator C. “Statistical validation strategies for translational biomarker studies.” *Journal Name*. 2025. [DOI / PubMed / PDF]
 :::
 
 ::: {.publication}
-**[Your Name]**, Collaborator A. “Transparent computational workflows for collaborative biomedical research.” *Journal Name*. 2024. [DOI / PubMed / PDF]
+**Nataliya Trushina**, Collaborator A. “Transparent computational workflows for collaborative biomedical research.” *Journal Name*. 2024. [DOI / PubMed / PDF]
 :::
 
 ## Other scholarly contributions
@@ -49,4 +49,3 @@ Collaborator A, **[Your Name]**, Collaborator C. “Statistical validation strat
 - ORCID: [0000-0000-0000-0000]
 - Google Scholar: [Profile link]
 - PubMed: [Author search link]
-

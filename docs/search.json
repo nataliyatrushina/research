@@ -18,7 +18,7 @@
     "href": "research.html#selected-publications",
     "title": "Research & Publications",
     "section": "Selected publications",
-    "text": "Selected publications\n\nPlaceholder bibliography: Replace the entries below with your publications. Use a .bib file later if you want Quarto to format citations and generate the list automatically.\n\n\n[Your Name], Collaborator A, Collaborator B. “A reproducible framework for the analysis of high-dimensional biomedical data.” Journal Name. 2026. [DOI / PubMed / PDF]\n\n\nCollaborator A, [Your Name], Collaborator C. “Statistical validation strategies for translational biomarker studies.” Journal Name. 2025. [DOI / PubMed / PDF]\n\n\n[Your Name], Collaborator A. “Transparent computational workflows for collaborative biomedical research.” Journal Name. 2024. [DOI / PubMed / PDF]"
+    "text": "Selected publications\n\nPlaceholder bibliography: Replace the entries below with your publications. Use a .bib file later if you want Quarto to format citations and generate the list automatically.\n\n\nNataliya Trushina, Collaborator A, Collaborator B. “A reproducible framework for the analysis of high-dimensional biomedical data.” Journal Name. 2026. [DOI / PubMed / PDF]\n\n\nCollaborator A, Nataliya Trushina, Collaborator C. “Statistical validation strategies for translational biomarker studies.” Journal Name. 2025. [DOI / PubMed / PDF]\n\n\nNataliya Trushina, Collaborator A. “Transparent computational workflows for collaborative biomedical research.” Journal Name. 2024. [DOI / PubMed / PDF]"
   },
   {
     "objectID": "research.html#other-scholarly-contributions",
