@@ -1,6 +1,6 @@
 ---
 title: "Home"
-pagetitle: "[Your Name] | Bioinformatics & Biostatistics"
+pagetitle: "Nataliya Trushina | Bioinformatics & Biostatistics"
 description: "Scientific portfolio in bioinformatics, biostatistics, and reproducible research."
 toc: false
 title-block-style: none
@@ -78,4 +78,3 @@ Reusable utilities for checking data structure, documenting transformations, and
 :::
 
 [See all projects](projects.qmd)
-
