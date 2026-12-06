@@ -1,72 +1,85 @@
 ---
-title: "Curriculum Vitae"
-description: "Professional experience, education, skills, and service."
+title: "Curriculum vitae"
+subtitle: "Nataliya Trushina"
+toc: true
+toc-depth: 2
 ---
 
-::: {.note-placeholder}
-**Placeholder CV:** Replace bracketed fields and example entries with your information. A downloadable PDF can be linked here later.
-:::
+**Biomedical Research Scientist**
+Computational Biology | Quantitative Research | Scientific Leadership
+
+[LinkedIn](https://linkedin.com/in/nataliya-trushina-b5b70aa4/) · [GitHub](https://github.com/nataliyatrushina/) · [Google Scholar](https://scholar.google.com/citations?user=yv2-6VwAAAAJ)
 
 ## Profile
 
-Bioinformatics and biostatistics researcher with experience in reproducible data analysis, statistical modeling, and interdisciplinary biomedical collaboration. Interested in rigorous methods, transparent research practice, and clear scientific communication.
+I am an interdisciplinary biomedical scientist combining experimental biology, bioinformatics and biostatistics to investigate biological and clinical research questions. My work spans molecular and cellular research, computational data analysis, clinical evidence generation and scientific leadership. I am particularly interested in connecting findings across disciplines, solving complex scientific problems and developing research directions that bridge biological understanding and clinical applications.
 
-## Experience
+## Research interests
 
-::: {.cv-entry}
-### [Current position] · [Institution]
+- Molecular and cellular mechanisms of disease, protein regulation and neurodegeneration.
+- Proteomics, integrative bioinformatics and quantitative imaging.
+- Translational and clinical research, including observational studies and real-world evidence.
+- Scientific methodology, reproducible research and evidence integration.
 
-<div class="meta">[City, Country] · [Start year]–Present</div>
+## Professional experience
 
-- Lead or support quantitative analyses for biomedical research projects.
-- Develop reproducible computational workflows and analytical documentation.
-- Collaborate on study design, interpretation, manuscripts, and presentations.
-:::
+### Team Lead, Medical Affairs | IPPMed GmbH
+*June 2026 – present*
 
-::: {.cv-entry}
-### [Previous position] · [Institution]
+- Lead analytical activities across international clinical research projects, combining hands-on statistical programming with methodological direction and scientific quality oversight.
+- Collaborate with investigators to define research questions, analytical approaches and clinical endpoints, and interpret findings for scientific publications and presentations.
+- Coordinate projects, mentor statisticians and develop reusable analytical and validation workflows.
 
-<div class="meta">[City, Country] · [Start year]–[End year]</div>
+### Biostatistician, Medical Affairs | IPPMed GmbH
+*October 2023 – May 2026*
 
-- Describe your responsibilities, scope, and one or two representative contributions.
-- Emphasize scientific or methodological impact without including confidential information.
-:::
+- Conducted statistical analyses of multicentre cardiovascular registry studies, including survival, competing-risk, regression, propensity-score and longitudinal methods.
+- Developed reproducible R workflows for clinical data integration, endpoint derivation, validation and scientific reporting.
+- Contributed to study methodology, scientific interpretation, manuscripts and congress submissions in collaboration with investigators.
+
+### Bioinformatics Research Fellow | Department of Neurobiology, Osnabrück University
+*October 2018 – October 2023*
+
+- Investigated tau biology, neuronal microtubule organisation, intracellular transport and neurodegeneration through experimental and computational approaches.
+- Designed bioinformatics workflows for proteomics and phosphoproteomics and developed quantitative analyses of live-cell and super-resolution microscopy datasets.
+- Applied sequence analysis, phylogenetics, statistical modelling and functional enrichment to investigate biological mechanisms.
+- Contributed to peer-reviewed publications, grant proposals and scientific presentations, and supervised students.
+
+Funded research appointments: EvoCell (October 2018 – October 2021), SFB 944 (October 2021 – December 2022) and the Osnabrück University Female Promotion Pool scholarship (May 2023 – September 2021).
 
 ## Education
 
-::: {.cv-entry}
-### [Degree and field] · [University]
+**Doctoral research in Neurobiology** | Osnabrück University | 2018–2023
+Cumulative doctoral thesis in preparation.
 
-<div class="meta">[Year] · Thesis: “[Thesis title]”</div>
-:::
+**Specialist Diploma in Bioengineering and Bioinformatics** | Lomonosov Moscow State University | 2012–2018
+Six-year programme, Master's-equivalent qualification.
 
-::: {.cv-entry}
-### [Degree and field] · [University]
+Earlier research encompassed membrane lipid transport, yeast stress responses, protein aggregation, mitochondrial biology and enzyme activity. International research experience included a microbiology internship at the Technical University of Munich (2017) and DAAD-funded training in molecular medicine in Jena (2018).
 
-<div class="meta">[Year]</div>
-:::
+## Scientific and methodological expertise
 
-## Technical skills
+| Domain | Expertise |
+|---|---|
+| Experimental biology | Molecular and cellular biology, protein biochemistry, neurobiology, fluorescence and super-resolution microscopy |
+| Bioinformatics | Proteomics, phosphoproteomics, sequence and phylogenetic analysis, functional enrichment, quantitative image analysis |
+| Biostatistics and clinical research | Observational studies, survival and competing-risk analysis, regression, propensity-score methods, longitudinal analysis |
+| Computational workflows | R, Python, Git, reproducible analytical pipelines, data validation, automated reporting; foundational SQL |
+| Scientific leadership | Research and methodological direction, project coordination, mentoring, scientific writing and interdisciplinary collaboration |
 
-- **Programming:** R, Python, SQL, shell scripting
-- **Bioinformatics:** Bioconductor, workflow systems, sequence and omics analysis
-- **Statistics:** regression, experimental design, multivariate analysis, resampling, validation
-- **Research practice:** Git, Quarto, reproducible reporting, data visualization, scientific writing
+## Selected publications
 
-## Teaching and mentoring
+- Tarantini G, et al. Early outcomes of redo-TAVI with the SAPIEN 3 platform: the prospective, multicentre ReTAVI registry. *EuroIntervention*. 2026.
+- Bakota L, et al. Beyond microtubule regulation: the multifaceted roles of tau in neuronal function and dysfunction. *Translational Psychiatry*. 2026.
+- Conze C, et al. Redox signaling modulates axonal microtubule organization and induces a specific phosphorylation signature of microtubule-regulating proteins. *Redox Biology*. 2025;83:103626.
+- Pinzi L, et al. Quantitative live cell imaging of a tauopathy model enables the identification of a polypharmacological drug candidate that restores physiological microtubule interaction. *Nature Communications*. 2024;15:1679.
+- Trushina NI, et al. The evolution of tau phosphorylation and interactions. *Frontiers in Aging Neuroscience*. 2019;11:256.
+- Trushina NI, et al. The microtubule skeleton and the evolution of neuronal complexity in vertebrates. *Biological Chemistry*. 2019;400:1163–1179.
 
-- [Course, workshop, or mentoring activity] · [Institution], [Year]
-- [Course, workshop, or mentoring activity] · [Institution], [Year]
+[Full publication record on Google Scholar](https://scholar.google.com/citations?user=yv2-6VwAAAAJ)
 
-## Professional service
+## Additional training and languages
 
-- [Peer review, committee, community, or open-source contribution]
-- [Professional society membership or service role]
+Machine learning and Python (alfatraining, January 2023 – April 2023); clinical reporting using R (Genentech/Coursera, 2025); scientific writing (Stanford University, 2026).
 
-## Contact
-
-- Email: [your.name@example.org]
-- GitHub: [github.com/username](https://github.com/username)
-- LinkedIn: [linkedin.com/in/username](https://www.linkedin.com/in/username/)
-- ORCID: [0000-0000-0000-0000]
-
+Languages: English (fluent), German (C1), Russian (native).
