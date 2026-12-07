@@ -35,81 +35,67 @@
     "text": "Research identifiers\n\nORCID: [0000-0000-0000-0000]\nGoogle Scholar: [Profile link]\nPubMed: [Author search link]"
   },
   {
-    "objectID": "index.html#areas-of-expertise",
-    "href": "index.html#areas-of-expertise",
-    "title": "Home",
-    "section": "Areas of expertise",
-    "text": "Areas of expertise\n\n\nBioinformatics\nAnalysis of genomic, transcriptomic, and other high-dimensional biological data using transparent and reproducible workflows.\n\n\nBiostatistics\nStudy design, statistical modeling, inference, and careful communication of uncertainty for biomedical research.\n\n\nResearch practice\nCollaborative research, method development, scientific writing, and the creation of reusable analytical tools."
-  },
-  {
-    "objectID": "index.html#current-focus",
-    "href": "index.html#current-focus",
-    "title": "Home",
-    "section": "Current focus",
-    "text": "Current focus\nMy current interests include reproducible computational pipelines, robust analysis of complex biomedical datasets, and methods that connect quantitative results to meaningful scientific questions.\n\nPlaceholder content: Replace this overview with your current role, research focus, institutional affiliation, and preferred contact details."
-  },
-  {
-    "objectID": "index.html#selected-work",
-    "href": "index.html#selected-work",
-    "title": "Home",
-    "section": "Selected work",
-    "text": "Selected work\n\n\nReproducible omics workflow\nA modular analysis pipeline for quality control, statistical modeling, and reporting of high-dimensional molecular data.\nR Quarto Workflow design\n\n\nBiomarker modeling study\nA statistical framework for evaluating candidate biomarkers with validation, calibration, and uncertainty at its center.\nBiostatistics Model validation\n\n\nResearch data toolkit\nReusable utilities for checking data structure, documenting transformations, and producing publication-ready summaries.\nOpen science Quality assurance\n\n\nSee all projects"
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Turning complex biological data into clear, reproducible evidence.",
+    "section": "",
+    "text": "Bioinformatics · Biostatistics · Scientific Research\n\n\nTurning complex biological data into clear, reproducible evidence.\n\nI am a scientist working at the intersection of computational biology, statistics, and biomedical research. I develop rigorous analytical workflows and translate high-dimensional data into interpretable results.\n\n\nExplore projects View CV"
   },
   {
     "objectID": "cv.html",
     "href": "cv.html",
-    "title": "Curriculum Vitae",
+    "title": "Curriculum vitae",
     "section": "",
-    "text": "Placeholder CV: Replace bracketed fields and example entries with your information. A downloadable PDF can be linked here later."
+    "text": "Biomedical Research Scientist Computational Biology | Quantitative Research | Scientific Leadership\nLinkedIn · GitHub · Google Scholar"
   },
   {
     "objectID": "cv.html#profile",
     "href": "cv.html#profile",
-    "title": "Curriculum Vitae",
+    "title": "Curriculum vitae",
     "section": "Profile",
-    "text": "Profile\nBioinformatics and biostatistics researcher with experience in reproducible data analysis, statistical modeling, and interdisciplinary biomedical collaboration. Interested in rigorous methods, transparent research practice, and clear scientific communication."
+    "text": "Profile\nI am an interdisciplinary biomedical scientist combining experimental biology, bioinformatics and biostatistics to investigate biological and clinical research questions. My work spans molecular and cellular research, computational data analysis, clinical evidence generation and scientific leadership. I am particularly interested in connecting findings across disciplines, solving complex scientific problems and developing research directions that bridge biological understanding and clinical applications."
   },
   {
-    "objectID": "cv.html#experience",
-    "href": "cv.html#experience",
-    "title": "Curriculum Vitae",
-    "section": "Experience",
-    "text": "Experience\n\n[Current position] · [Institution]\n\n[City, Country] · [Start year]–Present\n\n\nLead or support quantitative analyses for biomedical research projects.\nDevelop reproducible computational workflows and analytical documentation.\nCollaborate on study design, interpretation, manuscripts, and presentations.\n\n\n\n[Previous position] · [Institution]\n\n[City, Country] · [Start year]–[End year]\n\n\nDescribe your responsibilities, scope, and one or two representative contributions.\nEmphasize scientific or methodological impact without including confidential information."
+    "objectID": "cv.html#research-interests",
+    "href": "cv.html#research-interests",
+    "title": "Curriculum vitae",
+    "section": "Research interests",
+    "text": "Research interests\n\nMolecular and cellular mechanisms of disease, protein regulation and neurodegeneration.\nProteomics, integrative bioinformatics and quantitative imaging.\nTranslational and clinical research, including observational studies and real-world evidence.\nScientific methodology, reproducible research and evidence integration."
+  },
+  {
+    "objectID": "cv.html#professional-experience",
+    "href": "cv.html#professional-experience",
+    "title": "Curriculum vitae",
+    "section": "Professional experience",
+    "text": "Professional experience\n\nTeam Lead, Medical Affairs | IPPMed GmbH\nJune 2026 – present\n\nLead analytical activities across international clinical research projects, combining hands-on statistical programming with methodological direction and scientific quality oversight.\nCollaborate with investigators to define research questions, analytical approaches and clinical endpoints, and interpret findings for scientific publications and presentations.\nCoordinate projects, mentor statisticians and develop reusable analytical and validation workflows.\n\n\n\nBiostatistician, Medical Affairs | IPPMed GmbH\nOctober 2023 – May 2026\n\nConducted statistical analyses of multicentre cardiovascular registry studies, including survival, competing-risk, regression, propensity-score and longitudinal methods.\nDeveloped reproducible R workflows for clinical data integration, endpoint derivation, validation and scientific reporting.\nContributed to study methodology, scientific interpretation, manuscripts and congress submissions in collaboration with investigators.\n\n\n\nBioinformatics Research Fellow | Department of Neurobiology, Osnabrück University\nOctober 2018 – October 2023\n\nInvestigated tau biology, neuronal microtubule organisation, intracellular transport and neurodegeneration through experimental and computational approaches.\nDesigned bioinformatics workflows for proteomics and phosphoproteomics and developed quantitative analyses of live-cell and super-resolution microscopy datasets.\nApplied sequence analysis, phylogenetics, statistical modelling and functional enrichment to investigate biological mechanisms.\nContributed to peer-reviewed publications, grant proposals and scientific presentations, and supervised students.\n\nFunded research appointments: EvoCell (October 2018 – October 2021), SFB 944 (October 2021 – December 2022) and the Osnabrück University Female Promotion Pool scholarship (May 2023 – September 2021)."
   },
   {
     "objectID": "cv.html#education",
     "href": "cv.html#education",
-    "title": "Curriculum Vitae",
+    "title": "Curriculum vitae",
     "section": "Education",
-    "text": "Education\n\n[Degree and field] · [University]\n\n[Year] · Thesis: “[Thesis title]”\n\n\n\n[Degree and field] · [University]\n\n[Year]"
+    "text": "Education\nDoctoral research in Neurobiology | Osnabrück University | 2018–2023 Cumulative doctoral thesis in preparation.\nSpecialist Diploma in Bioengineering and Bioinformatics | Lomonosov Moscow State University | 2012–2018 Six-year programme, Master’s-equivalent qualification.\nEarlier research encompassed membrane lipid transport, yeast stress responses, protein aggregation, mitochondrial biology and enzyme activity. International research experience included a microbiology internship at the Technical University of Munich (2017) and DAAD-funded training in molecular medicine in Jena (2018)."
   },
   {
-    "objectID": "cv.html#technical-skills",
-    "href": "cv.html#technical-skills",
-    "title": "Curriculum Vitae",
-    "section": "Technical skills",
-    "text": "Technical skills\n\nProgramming: R, Python, SQL, shell scripting\nBioinformatics: Bioconductor, workflow systems, sequence and omics analysis\nStatistics: regression, experimental design, multivariate analysis, resampling, validation\nResearch practice: Git, Quarto, reproducible reporting, data visualization, scientific writing"
+    "objectID": "cv.html#scientific-and-methodological-expertise",
+    "href": "cv.html#scientific-and-methodological-expertise",
+    "title": "Curriculum vitae",
+    "section": "Scientific and methodological expertise",
+    "text": "Scientific and methodological expertise\n\n\n\n\n\n\n\nDomain\nExpertise\n\n\n\n\nExperimental biology\nMolecular and cellular biology, protein biochemistry, neurobiology, fluorescence and super-resolution microscopy\n\n\nBioinformatics\nProteomics, phosphoproteomics, sequence and phylogenetic analysis, functional enrichment, quantitative image analysis\n\n\nBiostatistics and clinical research\nObservational studies, survival and competing-risk analysis, regression, propensity-score methods, longitudinal analysis\n\n\nComputational workflows\nR, Python, Git, reproducible analytical pipelines, data validation, automated reporting; foundational SQL\n\n\nScientific leadership\nResearch and methodological direction, project coordination, mentoring, scientific writing and interdisciplinary collaboration"
   },
   {
-    "objectID": "cv.html#teaching-and-mentoring",
-    "href": "cv.html#teaching-and-mentoring",
-    "title": "Curriculum Vitae",
-    "section": "Teaching and mentoring",
-    "text": "Teaching and mentoring\n\n[Course, workshop, or mentoring activity] · [Institution], [Year]\n[Course, workshop, or mentoring activity] · [Institution], [Year]"
+    "objectID": "cv.html#selected-publications",
+    "href": "cv.html#selected-publications",
+    "title": "Curriculum vitae",
+    "section": "Selected publications",
+    "text": "Selected publications\n\nTarantini G, et al. Early outcomes of redo-TAVI with the SAPIEN 3 platform: the prospective, multicentre ReTAVI registry. EuroIntervention. 2026.\nBakota L, et al. Beyond microtubule regulation: the multifaceted roles of tau in neuronal function and dysfunction. Translational Psychiatry. 2026.\nConze C, et al. Redox signaling modulates axonal microtubule organization and induces a specific phosphorylation signature of microtubule-regulating proteins. Redox Biology. 2025;83:103626.\nPinzi L, et al. Quantitative live cell imaging of a tauopathy model enables the identification of a polypharmacological drug candidate that restores physiological microtubule interaction. Nature Communications. 2024;15:1679.\nTrushina NI, et al. The evolution of tau phosphorylation and interactions. Frontiers in Aging Neuroscience. 2019;11:256.\nTrushina NI, et al. The microtubule skeleton and the evolution of neuronal complexity in vertebrates. Biological Chemistry. 2019;400:1163–1179.\n\nFull publication record on Google Scholar"
   },
   {
-    "objectID": "cv.html#professional-service",
-    "href": "cv.html#professional-service",
-    "title": "Curriculum Vitae",
-    "section": "Professional service",
-    "text": "Professional service\n\n[Peer review, committee, community, or open-source contribution]\n[Professional society membership or service role]"
-  },
-  {
-    "objectID": "cv.html#contact",
-    "href": "cv.html#contact",
-    "title": "Curriculum Vitae",
-    "section": "Contact",
-    "text": "Contact\n\nEmail: [your.name@example.org]\nGitHub: github.com/username\nLinkedIn: linkedin.com/in/username\nORCID: [0000-0000-0000-0000]"
+    "objectID": "cv.html#additional-training-and-languages",
+    "href": "cv.html#additional-training-and-languages",
+    "title": "Curriculum vitae",
+    "section": "Additional training and languages",
+    "text": "Additional training and languages\nMachine learning and Python (alfatraining, January 2023 – April 2023); clinical reporting using R (Genentech/Coursera, 2025); scientific writing (Stanford University, 2026).\nLanguages: English (fluent), German (C1), Russian (native)."
   },
   {
     "objectID": "projects.html",
