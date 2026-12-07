@@ -145,5 +145,12 @@
     "title": "Projects",
     "section": "Project principles",
     "text": "Project principles\n\nStart from a clearly defined scientific question.\nMake assumptions and analytical decisions explicit.\nSeparate automated validation from checks requiring scientific review.\nPreserve provenance and reproducibility from input to report.\nCommunicate uncertainty, limitations, and scope alongside results."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Turning complex biological data into clear, reproducible evidence.",
+    "section": "",
+    "text": "Bioinformatics · Biostatistics · Scientific Research\n\n\nTurning complex biological data into clear, reproducible evidence.\n\nI am a scientist working at the intersection of computational biology, statistics, and biomedical research. I develop rigorous analytical workflows and translate high-dimensional data into interpretable results.\n\n\nExplore projects View CV"
   }
 ]

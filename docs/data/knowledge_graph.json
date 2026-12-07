@@ -1,0 +1,327 @@
+{
+  "scope_note": "This graph currently shows my doctoral work in neurobiology (10 publications). Microbiology and clinical statistics will be added.",
+  "further_lab_experience": "Further lab experience: molecular cloning and construct design, cell culture and immunostaining, live-cell imaging, confocal microscopy, spinning-disk microscopy.",
+  "views": [
+    {
+      "id": "topics",
+      "label": "Topics",
+      "field": "topics",
+      "colour": "#7F77DD"
+    },
+    {
+      "id": "methods",
+      "label": "Methods (my contribution)",
+      "field": "methods",
+      "colour": "#1D9E75"
+    }
+  ],
+  "papers": [
+    {
+      "position": 1,
+      "group": "thesis",
+      "domain": "neurobiology",
+      "date": "2019-05-22",
+      "date_type": "Published online",
+      "year": "2019",
+      "journal": "Biol Chem",
+      "title": "The microtubule skeleton and the evolution of neuronal complexity in vertebrates",
+      "doi": "10.1515/hsz-2019-0149",
+      "url": "https://doi.org/10.1515/hsz-2019-0149",
+      "access": "open",
+      "topics": [
+        "Microtubule dynamics and organisation",
+        "Evolution",
+        "Tau",
+        "Intrinsically disordered proteins",
+        "Alternative splicing and isoforms",
+        "Neuronal morphology and synapses"
+      ],
+      "methods": [
+        "Evolutionary sequence analysis",
+        "Protein disorder prediction"
+      ]
+    },
+    {
+      "position": 2,
+      "group": "thesis",
+      "domain": "neurobiology",
+      "date": "2019-09-18",
+      "date_type": "Published",
+      "year": "2019",
+      "journal": "Front Aging Neurosci",
+      "title": "The Evolution of Tau Phosphorylation and Interactions",
+      "doi": "10.3389/fnagi.2019.00256",
+      "url": "https://doi.org/10.3389/fnagi.2019.00256",
+      "access": "open",
+      "topics": [
+        "Tau",
+        "Phosphorylation, kinases and phosphatases",
+        "Evolution",
+        "Tauopathies and tau aggregation",
+        "Intrinsically disordered proteins",
+        "Protein interactions",
+        "Alternative splicing and isoforms"
+      ],
+      "methods": [
+        "Functional enrichment (GO)",
+        "Evolutionary sequence analysis",
+        "Protein disorder prediction",
+        "Phosphorylation site prediction",
+        "Structure modelling (PyMOL)"
+      ]
+    },
+    {
+      "position": 3,
+      "group": "thesis",
+      "domain": "neurobiology",
+      "date": "2020-10-19",
+      "date_type": "Published",
+      "year": "2020",
+      "journal": "Front Neurol",
+      "title": "Much More Than a Cytoskeletal Protein: Physiological and Pathological Functions of the Non-microtubule Binding Region of Tau",
+      "doi": "10.3389/fneur.2020.590059",
+      "url": "https://doi.org/10.3389/fneur.2020.590059",
+      "access": "open",
+      "topics": [
+        "Tau",
+        "Tauopathies and tau aggregation",
+        "Protein interactions",
+        "Membranes",
+        "Intrinsically disordered proteins",
+        "Alternative splicing and isoforms",
+        "Phosphorylation, kinases and phosphatases"
+      ],
+      "methods": [
+        "Functional enrichment (GO)",
+        "Protein disorder prediction",
+        "Structure modelling (PyMOL)"
+      ]
+    },
+    {
+      "position": 4,
+      "group": "thesis",
+      "domain": "neurobiology",
+      "date": "2022-04-07",
+      "date_type": "Published online",
+      "year": "2022",
+      "journal": "Mol Psychiatry",
+      "title": "Caspase-cleaved tau is senescence-associated and induces a toxic gain of function by putting a brake on axonal transport",
+      "doi": "10.1038/s41380-022-01538-2",
+      "url": "https://doi.org/10.1038/s41380-022-01538-2",
+      "access": "open",
+      "topics": [
+        "Tau",
+        "Caspase cleavage",
+        "Ageing",
+        "Microtubule dynamics and organisation",
+        "Neuronal transport",
+        "Mitochondria",
+        "Drug discovery and MT-targeting drugs",
+        "Tauopathies and tau aggregation",
+        "Neuronal morphology and synapses"
+      ],
+      "methods": [
+        "FDAP analysis pipeline",
+        "2D trajectory analysis"
+      ]
+    },
+    {
+      "position": 5,
+      "group": "thesis",
+      "domain": "neurobiology",
+      "date": "2022-06-12",
+      "date_type": "Posted (preprint)",
+      "year": "2022",
+      "journal": "bioRxiv",
+      "title": "Tau and α-synuclein shape microtubule organization and microtubule-dependent transport in neuronal dendrites",
+      "doi": "10.1101/2022.06.09.495530",
+      "url": "https://doi.org/10.1101/2022.06.09.495530",
+      "access": "preprint",
+      "topics": [
+        "Tau",
+        "Alpha-synuclein",
+        "Neuronal transport",
+        "Microtubule dynamics and organisation",
+        "Neuronal morphology and synapses",
+        "Ageing",
+        "Tauopathies and tau aggregation"
+      ],
+      "methods": [
+        "Proteomics data analysis",
+        "Functional enrichment (GO)",
+        "FDAP analysis pipeline",
+        "3D trajectory analysis",
+        "Microtubule network quantification"
+      ]
+    },
+    {
+      "position": 6,
+      "group": "thesis",
+      "domain": "neurobiology",
+      "date": "2022-10-13",
+      "date_type": "Available online",
+      "year": "2022",
+      "journal": "Brain Res Bull",
+      "title": "Super-resolution imaging and quantitative analysis of microtubule arrays in model neurons show that epothilone D increases the density but decreases the length and straightness of microtubules in axon-like processes",
+      "doi": "10.1016/j.brainresbull.2022.10.008",
+      "url": "https://doi.org/10.1016/j.brainresbull.2022.10.008",
+      "access": "open",
+      "topics": [
+        "Microtubule dynamics and organisation",
+        "Drug discovery and MT-targeting drugs"
+      ],
+      "methods": [
+        "FDAP analysis pipeline",
+        "Microtubule network quantification"
+      ]
+    },
+    {
+      "position": 7,
+      "group": "thesis",
+      "domain": "neurobiology",
+      "date": "2023-01-07",
+      "date_type": "Available online",
+      "year": "2023",
+      "journal": "Brain Res Bull",
+      "title": "Lattice light-sheet microscopy and evaluation of dendritic transport in cultured hippocampal tissue reveal high variability in mobility of the KIF1A motor domain and entry into dendritic spines",
+      "doi": "10.1016/j.brainresbull.2022.12.012",
+      "url": "https://doi.org/10.1016/j.brainresbull.2022.12.012",
+      "access": "open",
+      "topics": [
+        "Neuronal transport",
+        "Neuronal morphology and synapses"
+      ],
+      "methods": [
+        "3D trajectory analysis"
+      ]
+    },
+    {
+      "position": 8,
+      "group": "thesis",
+      "domain": "neurobiology",
+      "date": "2024-02-06",
+      "date_type": "Accepted",
+      "year": "2024",
+      "journal": "Nat Commun",
+      "title": "Quantitative live cell imaging of a tauopathy model enables the identification of a polypharmacological drug candidate that restores physiological microtubule interaction",
+      "doi": "10.1038/s41467-024-45851-6",
+      "url": "https://doi.org/10.1038/s41467-024-45851-6",
+      "access": "open",
+      "topics": [
+        "Tau",
+        "Tauopathies and tau aggregation",
+        "Phosphorylation, kinases and phosphatases",
+        "Drug discovery and MT-targeting drugs",
+        "Microtubule dynamics and organisation"
+      ],
+      "methods": [
+        "Proteomics data analysis",
+        "Kinase enrichment analysis",
+        "FDAP analysis pipeline"
+      ]
+    },
+    {
+      "position": 9,
+      "group": "thesis",
+      "domain": "neurobiology",
+      "date": "2025-04-03",
+      "date_type": "Available online",
+      "year": "2025",
+      "journal": "Redox Biol",
+      "title": "Redox signaling modulates axonal microtubule organization and induces a specific phosphorylation signature of microtubule-regulating proteins",
+      "doi": "10.1016/j.redox.2025.103626",
+      "url": "https://doi.org/10.1016/j.redox.2025.103626",
+      "access": "open",
+      "topics": [
+        "Redox signalling and cellular stress",
+        "Microtubule dynamics and organisation",
+        "Neuronal transport",
+        "Phosphorylation, kinases and phosphatases",
+        "Mitochondria",
+        "Drug discovery and MT-targeting drugs"
+      ],
+      "methods": [
+        "Proteomics data analysis",
+        "Functional enrichment (GO)",
+        "Kinase enrichment analysis",
+        "Dephosphorylation site prediction",
+        "FDAP analysis pipeline",
+        "2D trajectory analysis",
+        "Microtubule network quantification"
+      ]
+    },
+    {
+      "position": 10,
+      "group": "thesis",
+      "domain": "neurobiology",
+      "date": "2026-03-06",
+      "date_type": "Accepted",
+      "year": "2026",
+      "journal": "Transl Psychiatry",
+      "title": "Beyond microtubule regulation: the multifaceted roles of tau in neuronal function and dysfunction",
+      "doi": "10.1038/s41398-026-03947-1",
+      "url": "https://doi.org/10.1038/s41398-026-03947-1",
+      "access": "open",
+      "topics": [
+        "Tau",
+        "Tauopathies and tau aggregation",
+        "Microtubule dynamics and organisation",
+        "Protein interactions",
+        "Phosphorylation, kinases and phosphatases",
+        "Intrinsically disordered proteins",
+        "Alternative splicing and isoforms",
+        "Drug discovery and MT-targeting drugs",
+        "Neuronal morphology and synapses",
+        "Alpha-synuclein"
+      ],
+      "methods": [
+        "Protein disorder prediction",
+        "Structure modelling (PyMOL)"
+      ]
+    }
+  ],
+  "code": {
+    "Structure modelling (PyMOL)": [
+      {
+        "name": "PyMOL_Tau_Visualisation",
+        "url": "https://github.com/Department-of-Neurobiology/PyMOL_Tau_Visualisation",
+        "description": "Publication-quality 3D figures of tau (Python, PyMOL)"
+      }
+    ],
+    "FDAP analysis pipeline": [
+      {
+        "name": "FDAP_analysis_modification",
+        "url": "https://github.com/Department-of-Neurobiology/FDAP_analysis_modification",
+        "description": "Integrated analysis pipeline; updated the existing MATLAB code"
+      }
+    ],
+    "2D trajectory analysis": [
+      {
+        "name": "Tau421_transport_analysis",
+        "url": "https://github.com/Department-of-Neurobiology/Tau421_transport_analysis",
+        "description": "Post-Imaris analysis of 2D transport (R)"
+      }
+    ],
+    "3D trajectory analysis": [
+      {
+        "name": "3D_transport_analysis",
+        "url": "https://github.com/Department-of-Neurobiology/3D_transport_analysis",
+        "description": "Post-Imaris analysis of 3D transport (R)"
+      }
+    ],
+    "Microtubule network quantification": [
+      {
+        "name": "2D-MT-Organization-Analysis-Post-SIFNE",
+        "url": "https://github.com/Department-of-Neurobiology/2D-MT-Organization-Analysis-Post-SIFNE",
+        "description": "Quantification and plots after SIFNE (R)"
+      }
+    ],
+    "Dephosphorylation site prediction": [
+      {
+        "name": "DTLDephos (fork)",
+        "url": "https://github.com/nataliyatrushina/DTLDephos",
+        "description": "Adapted DTL-DephosSite: R pre- and post-processing, Python, human-to-rat mapping"
+      }
+    ]
+  }
+}
