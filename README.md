@@ -14,4 +14,4 @@ quarto preview
 quarto render
 ```
 
-The rendered site is written to `docs/` for future GitHub Pages deployment. Placeholder profile text and links should be replaced before publication.
+The rendered site is written to `docs/` and published with GitHub Pages at <https://nataliyatrushina.github.io/research/>.
