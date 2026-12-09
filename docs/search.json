@@ -1,38 +1,38 @@
 [
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research & Publications",
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
     "section": "",
-    "text": "My work centers on quantitative approaches to biomedical research, with particular interest in reliable computational analysis and clear scientific interpretation.\n\n\nMethods and workflows for extracting robust signals from complex molecular datasets while accounting for technical variation, multiplicity, and uncertainty.\n\n\n\nAnalytical systems that make data transformations, statistical decisions, diagnostics, and outputs traceable and easier to review.\n\n\n\nClose partnership across study design, analysis planning, modeling, visualization, and scientific writing."
+    "text": "Since 2023 I have worked on the statistical analysis of multicentre registries of transcatheter and surgical aortic valve replacement, together with clinical investigators across Europe.\n\nTarantini G, Nai Fovino L, Alvarez Covarrubias HA, et al. Early outcomes of redo-TAVI with the SAPIEN 3 platform: the prospective, multicentre ReTAVI registry. EuroIntervention. 2026;22(11):e629–e641.\n\n\nBakhtiary F, Benedikt P, Bonaros N, et al. Three-year outcomes after surgical aortic valve replacement with a bioprosthetic valve from the multi-centre IMPACT registry. Interdisciplinary CardioVascular and Thoracic Surgery. 2026;41(3):ivag056.\n\n\nDe Paulis R, Roussel JC, Borger M, et al. Bioprosthetic aortic valve replacement in patients under 60 years: 3-year safety results from the INDURE registry. Interdisciplinary CardioVascular and Thoracic Surgery. 2026:ivag208.\n\n\n\n\nTarantini G, Nai Fovino L, Joner M, et al. Stenotic vs. regurgitant failure of transcatheter valves: impact on redo-TAVR outcomes in the ReTAVI registry (TCT-1523). Journal of the American College of Cardiology. 2026;88(18 Suppl):B642.\nBakhtiary F, Eghbalzadeh K, Benedikt P, et al. 5-year outcomes from the IMPACT registry: early look at preliminary closing phase data on bioprosthetic surgical aortic valve replacement. The Thoracic and Cardiovascular Surgeon. 2026;74(S01):DGTHG-KV69.\nTarantini G, Nai Fovino L, Alvarez Covarrubias H, et al. ReTAVI registry: early outcomes of redo-TAVI with SAPIEN platform in a real-world prospective cohort (TCT-1221). Journal of the American College of Cardiology. 2025;86(17 Suppl):B524–B525."
   },
   {
-    "objectID": "research.html#research-themes",
-    "href": "research.html#research-themes",
-    "title": "Research & Publications",
+    "objectID": "publications.html#clinical-cardiovascular-research",
+    "href": "publications.html#clinical-cardiovascular-research",
+    "title": "Publications",
     "section": "",
-    "text": "My work centers on quantitative approaches to biomedical research, with particular interest in reliable computational analysis and clear scientific interpretation.\n\n\nMethods and workflows for extracting robust signals from complex molecular datasets while accounting for technical variation, multiplicity, and uncertainty.\n\n\n\nAnalytical systems that make data transformations, statistical decisions, diagnostics, and outputs traceable and easier to review.\n\n\n\nClose partnership across study design, analysis planning, modeling, visualization, and scientific writing."
+    "text": "Since 2023 I have worked on the statistical analysis of multicentre registries of transcatheter and surgical aortic valve replacement, together with clinical investigators across Europe.\n\nTarantini G, Nai Fovino L, Alvarez Covarrubias HA, et al. Early outcomes of redo-TAVI with the SAPIEN 3 platform: the prospective, multicentre ReTAVI registry. EuroIntervention. 2026;22(11):e629–e641.\n\n\nBakhtiary F, Benedikt P, Bonaros N, et al. Three-year outcomes after surgical aortic valve replacement with a bioprosthetic valve from the multi-centre IMPACT registry. Interdisciplinary CardioVascular and Thoracic Surgery. 2026;41(3):ivag056.\n\n\nDe Paulis R, Roussel JC, Borger M, et al. Bioprosthetic aortic valve replacement in patients under 60 years: 3-year safety results from the INDURE registry. Interdisciplinary CardioVascular and Thoracic Surgery. 2026:ivag208.\n\n\n\n\nTarantini G, Nai Fovino L, Joner M, et al. Stenotic vs. regurgitant failure of transcatheter valves: impact on redo-TAVR outcomes in the ReTAVI registry (TCT-1523). Journal of the American College of Cardiology. 2026;88(18 Suppl):B642.\nBakhtiary F, Eghbalzadeh K, Benedikt P, et al. 5-year outcomes from the IMPACT registry: early look at preliminary closing phase data on bioprosthetic surgical aortic valve replacement. The Thoracic and Cardiovascular Surgeon. 2026;74(S01):DGTHG-KV69.\nTarantini G, Nai Fovino L, Alvarez Covarrubias H, et al. ReTAVI registry: early outcomes of redo-TAVI with SAPIEN platform in a real-world prospective cohort (TCT-1221). Journal of the American College of Cardiology. 2025;86(17 Suppl):B524–B525."
   },
   {
-    "objectID": "research.html#selected-publications",
-    "href": "research.html#selected-publications",
-    "title": "Research & Publications",
-    "section": "Selected publications",
-    "text": "Selected publications\n\nPlaceholder bibliography: Replace the entries below with your publications. Use a .bib file later if you want Quarto to format citations and generate the list automatically.\n\n\nNataliya Trushina, Collaborator A, Collaborator B. “A reproducible framework for the analysis of high-dimensional biomedical data.” Journal Name. 2026. [DOI / PubMed / PDF]\n\n\nCollaborator A, Nataliya Trushina, Collaborator C. “Statistical validation strategies for translational biomarker studies.” Journal Name. 2025. [DOI / PubMed / PDF]\n\n\nNataliya Trushina, Collaborator A. “Transparent computational workflows for collaborative biomedical research.” Journal Name. 2024. [DOI / PubMed / PDF]"
+    "objectID": "publications.html#neurobiology",
+    "href": "publications.html#neurobiology",
+    "title": "Publications",
+    "section": "Neurobiology",
+    "text": "Neurobiology\nMy doctoral research at Osnabrück University combined cell biology, microscopy and bioinformatics to study how tau and the microtubule cytoskeleton shape neuronal function, and how this changes in neurodegeneration.\n\nEvolution of tau and the neuronal cytoskeleton\nHow tau and other microtubule-related proteins evolved, and what this tells us about their roles in healthy and diseased neurons.\n\nBakota L, Tulva K, Trushina NI, Brandt R. Beyond microtubule regulation: the multifaceted roles of tau in neuronal function and dysfunction. Translational Psychiatry. 2026.\n\n\nBrandt R, Trushina NI, Bakota L. Much more than a cytoskeletal protein: physiological and pathological functions of the non-microtubule binding region of tau. Frontiers in Neurology. 2020;11:590059.\n\n\nTrushina NI, Bakota L, Mulkidjanian AY, Brandt R. The evolution of tau phosphorylation and interactions. Frontiers in Aging Neuroscience. 2019;11:256.\n\n\nTrushina NI, Mulkidjanian AY, Brandt R. The microtubule skeleton and the evolution of neuronal complexity in vertebrates. Biological Chemistry. 2019;400(9):1163–1179.\n\n\n\nQuantitative imaging of microtubules and axonal transport\nLive-cell, super-resolution and lattice light-sheet microscopy, combined with quantitative image analysis of microtubule organisation and intracellular transport.\n\nPinzi L, Conze C, Bisi N, … Trushina NI, et al. Quantitative live cell imaging of a tauopathy model enables the identification of a polypharmacological drug candidate that restores physiological microtubule interaction. Nature Communications. 2024;15:1679.\n\n\nRierola M, Trushina NI, Holtmannspötter M, Kurre R, Bakota L. Lattice light-sheet microscopy and evaluation of dendritic transport in cultured hippocampal tissue reveal high variability in mobility of the KIF1A motor domain and entry into dendritic spines. Brain Research Bulletin. 2023;194:13–22.\n\n\nConze C, Trushina NI, Holtmannspötter M, et al. Super-resolution imaging and quantitative analysis of microtubule arrays in model neurons show that epothilone D increases the density but decreases the length and straightness of microtubules in axon-like processes. Brain Research Bulletin. 2022;190:234–243.\n\n\nConze C, Rierola M, Trushina NI, et al. Caspase-cleaved tau is senescence-associated and induces a toxic gain of function by putting a brake on axonal transport. Molecular Psychiatry. 2022;27(7):3010–3023.\n\n\nRierola M, Trushina NI, Monteiro-Abreu N, et al. Tau and α-synuclein shape microtubule organization and microtubule-dependent transport in neuronal dendrites. bioRxiv (preprint). 2022.\n\n\nKothuis J, et al. Quantitative live cell imaging analysis of α-synuclein and soluble α-synuclein oligomers effect on neuronal microtubule dynamics and axonal vesicle transport. Manuscript in preparation.\n\nScience communication\n\nConze C, Trushina NI, Brandt R. Live Cell Imaging zeigt, wie Tau den axonalen Transport ausbremst. BIOspektrum. 2023;29(4):365–368. (In German.)\n\n\n\nStress signalling and phosphoproteomics\nMass spectrometry and live-cell approaches to how cellular stress changes protein phosphorylation and the organisation of the cytoskeleton.\n\nConze C, Trushina NI, Monteiro-Abreu N, et al. Redox signaling modulates axonal microtubule organization and induces a specific phosphorylation signature of microtubule-regulating proteins. Redox Biology. 2025;83:103626.\n\n\nSöhnel AC, Trushina NI, Brandt R. Monitoring and quantification of the dynamics of stress granule components in living cells by fluorescence decay after photoactivation. In: The Integrated Stress Response: Methods and Protocols. Springer; 2022:243–259.\n\n\nPhosphoproteomic analysis of stress responses in neuronal cells. Manuscript in preparation. Analysis pipeline: Phosphoproteomics_of_stress on GitHub."
   },
   {
-    "objectID": "research.html#other-scholarly-contributions",
-    "href": "research.html#other-scholarly-contributions",
-    "title": "Research & Publications",
-    "section": "Other scholarly contributions",
-    "text": "Other scholarly contributions\n\nSoftware: [Package or toolkit name] — one-line description and repository link.\nPreprint: [Title] — authors, year, and preprint link.\nTalk: [Title] — conference or seminar, location, year.\nPoster: [Title] — meeting, location, year."
+    "objectID": "publications.html#microbiology",
+    "href": "publications.html#microbiology",
+    "title": "Publications",
+    "section": "Microbiology",
+    "text": "Microbiology\nEarlier research during my studies at Lomonosov Moscow State University and an internship at the Technical University of Munich: sterol transport and stress tolerance in yeast, and bacterial genome sequencing.\n\nSokolov SS, Vorobeva MA, Smirnova AI, … Trushina NI, et al. LAM genes contribute to environmental stress tolerance but sensibilize yeast cells to azoles. Frontiers in Microbiology. 2020;11:38.\n\n\nSokolov SS, Trushina NI, Severin FF, Knorre DA. Ergosterol turnover in yeast: an interplay between biosynthesis and transport. Biochemistry (Moscow). 2019;84(4):346–357.\n\n\nPechtl A, Rückert C, Maus I, … Trushina N, et al. Complete genome sequence of the novel cellulolytic, anaerobic, thermophilic bacterium Herbivorax saccincola type strain GGR1, isolated from a lab scale biogas reactor as established by Illumina and Nanopore MinION sequencing. Genome Announcements. 2018;6(6)."
   },
   {
-    "objectID": "research.html#research-identifiers",
-    "href": "research.html#research-identifiers",
-    "title": "Research & Publications",
+    "objectID": "publications.html#research-identifiers",
+    "href": "publications.html#research-identifiers",
+    "title": "Publications",
     "section": "Research identifiers",
-    "text": "Research identifiers\n\nORCID: [0000-0000-0000-0000]\nGoogle Scholar: [Profile link]\nPubMed: [Author search link]"
+    "text": "Research identifiers\n\nORCID: 0000-0001-5653-1239\nGoogle Scholar: Nataliya Trushina"
   },
   {
     "objectID": "index.html",
@@ -84,11 +84,11 @@
     "text": "Scientific and methodological expertise\n\n\n\n\n\n\n\nDomain\nExpertise\n\n\n\n\nExperimental biology\nMolecular and cellular biology, protein biochemistry, neurobiology, fluorescence and super-resolution microscopy\n\n\nBioinformatics\nProteomics, phosphoproteomics, sequence and phylogenetic analysis, functional enrichment, quantitative image analysis\n\n\nBiostatistics and clinical research\nObservational studies, survival and competing-risk analysis, regression, propensity-score methods, longitudinal analysis\n\n\nComputational workflows\nR, Python, Git, reproducible analytical pipelines, data validation, automated reporting; foundational SQL\n\n\nScientific leadership\nResearch and methodological direction, project coordination, mentoring, scientific writing and interdisciplinary collaboration"
   },
   {
-    "objectID": "cv.html#selected-publications",
-    "href": "cv.html#selected-publications",
+    "objectID": "cv.html#publications",
+    "href": "cv.html#publications",
     "title": "Curriculum vitae",
-    "section": "Selected publications",
-    "text": "Selected publications\n\nTarantini G, et al. Early outcomes of redo-TAVI with the SAPIEN 3 platform: the prospective, multicentre ReTAVI registry. EuroIntervention. 2026.\nBakota L, et al. Beyond microtubule regulation: the multifaceted roles of tau in neuronal function and dysfunction. Translational Psychiatry. 2026.\nConze C, et al. Redox signaling modulates axonal microtubule organization and induces a specific phosphorylation signature of microtubule-regulating proteins. Redox Biology. 2025;83:103626.\nPinzi L, et al. Quantitative live cell imaging of a tauopathy model enables the identification of a polypharmacological drug candidate that restores physiological microtubule interaction. Nature Communications. 2024;15:1679.\nTrushina NI, et al. The evolution of tau phosphorylation and interactions. Frontiers in Aging Neuroscience. 2019;11:256.\nTrushina NI, et al. The microtubule skeleton and the evolution of neuronal complexity in vertebrates. Biological Chemistry. 2019;400:1163–1179.\n\nFull publication record on Google Scholar"
+    "section": "Publications",
+    "text": "Publications\nPeer-reviewed articles in clinical cardiovascular research, neurobiology and microbiology. See the full list grouped by topic or my Google Scholar profile."
   },
   {
     "objectID": "cv.html#additional-training-and-languages",
