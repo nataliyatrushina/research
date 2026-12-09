@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Selected projects in bioinformatics, biostatistics, and reproducible research.">
+<meta name="description" content="Open-source analysis tools from my research in proteomics and data visualisation.">
 
 <title>Projects – Nataliya Trushina</title>
 <style>
@@ -141,19 +141,14 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#reproducible-omics-workflow" id="toc-reproducible-omics-workflow" class="nav-link active" data-scroll-target="#reproducible-omics-workflow">Reproducible omics workflow</a>
+  <li><a href="#phosphoproteomics-of-neuronal-stress" id="toc-phosphoproteomics-of-neuronal-stress" class="nav-link active" data-scroll-target="#phosphoproteomics-of-neuronal-stress">Phosphoproteomics of neuronal stress</a>
   <ul class="collapse">
-  <li><a href="#a-modular-pipeline-from-raw-measurements-to-scientific-report" id="toc-a-modular-pipeline-from-raw-measurements-to-scientific-report" class="nav-link" data-scroll-target="#a-modular-pipeline-from-raw-measurements-to-scientific-report">A modular pipeline from raw measurements to scientific report</a></li>
+  <li><a href="#a-tested-r-pipeline-for-label-free-phosphoproteomics" id="toc-a-tested-r-pipeline-for-label-free-phosphoproteomics" class="nav-link" data-scroll-target="#a-tested-r-pipeline-for-label-free-phosphoproteomics">A tested R pipeline for label-free phosphoproteomics</a></li>
   </ul></li>
-  <li><a href="#biomarker-modeling-study" id="toc-biomarker-modeling-study" class="nav-link" data-scroll-target="#biomarker-modeling-study">Biomarker modeling study</a>
+  <li><a href="#biosketchmapper" id="toc-biosketchmapper" class="nav-link" data-scroll-target="#biosketchmapper">BioSketchMapper</a>
   <ul class="collapse">
-  <li><a href="#evaluation-with-uncertainty-and-validation-in-view" id="toc-evaluation-with-uncertainty-and-validation-in-view" class="nav-link" data-scroll-target="#evaluation-with-uncertainty-and-validation-in-view">Evaluation with uncertainty and validation in view</a></li>
+  <li><a href="#mapping-omics-data-onto-hand-drawn-pathway-sketches" id="toc-mapping-omics-data-onto-hand-drawn-pathway-sketches" class="nav-link" data-scroll-target="#mapping-omics-data-onto-hand-drawn-pathway-sketches">Mapping omics data onto hand-drawn pathway sketches</a></li>
   </ul></li>
-  <li><a href="#research-data-toolkit" id="toc-research-data-toolkit" class="nav-link" data-scroll-target="#research-data-toolkit">Research data toolkit</a>
-  <ul class="collapse">
-  <li><a href="#consistent-checks-and-summaries-across-collaborative-studies" id="toc-consistent-checks-and-summaries-across-collaborative-studies" class="nav-link" data-scroll-target="#consistent-checks-and-summaries-across-collaborative-studies">Consistent checks and summaries across collaborative studies</a></li>
-  </ul></li>
-  <li><a href="#project-principles" id="toc-project-principles" class="nav-link" data-scroll-target="#project-principles">Project principles</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/nataliyatrushina/research/blob/main/projects.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
     </div>
@@ -167,7 +162,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Selected projects in bioinformatics, biostatistics, and reproducible research.
+    Open-source analysis tools from my research in proteomics and data visualisation.
   </div>
 </div>
 
@@ -184,55 +179,31 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>This page highlights selected analytical and research projects. The examples below are placeholders designed to show how methods, contributions, and outcomes can be presented without disclosing sensitive data.</p>
-<div class="note-placeholder">
-<p><strong>Placeholder content:</strong> Replace project titles and descriptions with your own work. Add links only where repositories, reports, or datasets are suitable for public access.</p>
-</div>
-<section id="reproducible-omics-workflow" class="level2">
-<h2 class="anchored" data-anchor-id="reproducible-omics-workflow">Reproducible omics workflow</h2>
-<section id="a-modular-pipeline-from-raw-measurements-to-scientific-report" class="level3 project-card">
-<h3 class="anchored" data-anchor-id="a-modular-pipeline-from-raw-measurements-to-scientific-report">A modular pipeline from raw measurements to scientific report</h3>
-<p><strong>Question.</strong> How can a multi-stage omics analysis remain auditable as methods and study requirements evolve?</p>
-<p><strong>Contribution.</strong> Designed a modular workflow separating data validation, preprocessing, statistical analysis, visualization, and reporting. Each stage records its inputs, parameters, and diagnostic outputs.</p>
-<p><strong>Methods.</strong> Quality control, normalization, dimensionality reduction, differential analysis, multiple-testing control, and reproducible reporting.</p>
+<p>Code from my research that I have made public. Each project has its own repository with documentation and installation instructions.</p>
+<section id="phosphoproteomics-of-neuronal-stress" class="level2">
+<h2 class="anchored" data-anchor-id="phosphoproteomics-of-neuronal-stress">Phosphoproteomics of neuronal stress</h2>
+<section id="a-tested-r-pipeline-for-label-free-phosphoproteomics" class="level3 project-card">
+<h3 class="anchored" data-anchor-id="a-tested-r-pipeline-for-label-free-phosphoproteomics">A tested R pipeline for label-free phosphoproteomics</h3>
+<p><strong>Question.</strong> How do different kinds of cellular stress (heat shock, oxidative stress, arsenite and dexamethasone) change protein phosphorylation in neuronal PC12 cells, especially in stress granule proteins?</p>
+<p><strong>What I built.</strong> An R pipeline that turns PEAKS Online label-free quantification exports into annotated phosphosite tables, volcano plots, Venn diagrams, phosphosite profiles and heatmaps. Thresholds and conditions are set in a single configuration file. Unit tests, and a regression test against the original analysis scripts, keep the results stable as the code evolves.</p>
+<p><strong>Try it.</strong> The repository includes seeded synthetic data, so the whole pipeline runs without access to unpublished results. The accompanying manuscript is in preparation.</p>
 <div class="skill-list">
-<span>R</span><span>Bioconductor</span><span>Quarto</span><span>Git</span>
+<span>R</span><span>ggplot2</span><span>testthat</span><span>Mass spectrometry</span><span>Reproducible pipelines</span>
 </div>
+<p><a href="https://github.com/nataliyatrushina/Phosphoproteomics_of_stress">Code on GitHub</a></p>
 </section>
 </section>
-<section id="biomarker-modeling-study" class="level2">
-<h2 class="anchored" data-anchor-id="biomarker-modeling-study">Biomarker modeling study</h2>
-<section id="evaluation-with-uncertainty-and-validation-in-view" class="level3 project-card">
-<h3 class="anchored" data-anchor-id="evaluation-with-uncertainty-and-validation-in-view">Evaluation with uncertainty and validation in view</h3>
-<p><strong>Question.</strong> Which candidate measurements add useful predictive information, and how stable is their performance?</p>
-<p><strong>Contribution.</strong> Developed an analysis plan covering feature handling, model specification, internal validation, calibration, and sensitivity analyses.</p>
-<p><strong>Methods.</strong> Regression modeling, resampling, performance assessment, calibration, and transparent reporting of limitations.</p>
+<section id="biosketchmapper" class="level2">
+<h2 class="anchored" data-anchor-id="biosketchmapper">BioSketchMapper</h2>
+<section id="mapping-omics-data-onto-hand-drawn-pathway-sketches" class="level3 project-card">
+<h3 class="anchored" data-anchor-id="mapping-omics-data-onto-hand-drawn-pathway-sketches">Mapping omics data onto hand-drawn pathway sketches</h3>
+<p><strong>Question.</strong> Pathway databases offer fixed diagrams, but results are often easier to explain on a custom sketch of the pathway in question. How can expression data be placed on any drawing?</p>
+<p><strong>What I built.</strong> A Python desktop application with an object-oriented design. You click once per gene to place it on the sketch, gene aliases are matched automatically, and each gene is coloured by its value from proteomics or transcriptomics data. The finished figure exports as SVG for further editing.</p>
 <div class="skill-list">
-<span>Biostatistics</span><span>Predictive modeling</span><span>Validation</span>
+<span>Python</span><span>Object-oriented design</span><span>CustomTkinter</span><span>Data visualisation</span>
 </div>
+<p><a href="https://github.com/nataliyatrushina/BioSketchMapper">Code on GitHub</a></p>
 </section>
-</section>
-<section id="research-data-toolkit" class="level2">
-<h2 class="anchored" data-anchor-id="research-data-toolkit">Research data toolkit</h2>
-<section id="consistent-checks-and-summaries-across-collaborative-studies" class="level3 project-card">
-<h3 class="anchored" data-anchor-id="consistent-checks-and-summaries-across-collaborative-studies">Consistent checks and summaries across collaborative studies</h3>
-<p><strong>Question.</strong> How can recurring data-quality and reporting tasks be made consistent across projects?</p>
-<p><strong>Contribution.</strong> Created reusable functions and templates for structural checks, missingness summaries, provenance tracking, and report generation.</p>
-<p><strong>Methods.</strong> Defensive programming, automated validation, unit testing, and literate programming.</p>
-<div class="skill-list">
-<span>R packages</span><span>Testing</span><span>Open science</span>
-</div>
-</section>
-</section>
-<section id="project-principles" class="level2">
-<h2 class="anchored" data-anchor-id="project-principles">Project principles</h2>
-<ul>
-<li>Start from a clearly defined scientific question.</li>
-<li>Make assumptions and analytical decisions explicit.</li>
-<li>Separate automated validation from checks requiring scientific review.</li>
-<li>Preserve provenance and reproducibility from input to report.</li>
-<li>Communicate uncertainty, limitations, and scope alongside results.</li>
-</ul>
 
 
 </section>
