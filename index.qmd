@@ -6,6 +6,7 @@ title-block-style: none
 resources:
   - data/knowledge_graph.json
   - assets/knowledge-graph.js
+  - assets/d3.min.js
 ---
 
 ::: {.hero}

@@ -1,12 +1,14 @@
 /*
  * Knowledge graph of publications, topics and methods.
  * Usage: <div class="kg" data-src="data/knowledge_graph.json"></div>
- * Requires D3 v7 (loaded automatically from cdnjs if not present).
+ * Requires D3 v7 (loaded automatically from the local copy assets/d3.min.js,
+ * v7.8.5, if not present).
  */
 (function () {
   "use strict";
 
-  var D3_URL = "https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js";
+  var SELF = document.currentScript && document.currentScript.src;
+  var D3_URL = SELF ? new URL("d3.min.js", SELF).href : "assets/d3.min.js";
   var CODE_COLOUR = "#D85A30";
   var MOBILE_WIDTH = 600;
 
@@ -47,6 +49,11 @@
     var s = document.createElement("script");
     s.src = D3_URL;
     s.onload = cb;
+    s.onerror = function () {
+      document.querySelectorAll(".kg[data-src]").forEach(function (root) {
+        root.textContent = "The graph could not be loaded.";
+      });
+    };
     document.head.appendChild(s);
   }
 
