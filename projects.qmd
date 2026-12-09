@@ -1,9 +1,6 @@
 ---
 title: "Projects"
-description: "Open-source analysis tools from my research in proteomics and data visualisation."
 ---
-
-Code from my research that I have made public. Each project has its own repository with documentation and installation instructions.
 
 ## Phosphoproteomics of neuronal stress
 

@@ -5,7 +5,7 @@ toc: true
 toc-depth: 2
 ---
 
-**Biomedical Research Scientist**
+**Biomedical Research Scientist**\
 Computational Biology | Quantitative Research | Scientific Leadership
 
 [LinkedIn](https://linkedin.com/in/nataliya-trushina-b5b70aa4/) · [GitHub](https://github.com/nataliyatrushina/) · [Google Scholar](https://scholar.google.com/citations?user=yv2-6VwAAAAJ)
@@ -45,14 +45,14 @@ I am an interdisciplinary biomedical scientist combining experimental biology, b
 - Applied sequence analysis, phylogenetics, statistical modelling and functional enrichment to investigate biological mechanisms.
 - Contributed to peer-reviewed publications, grant proposals and scientific presentations, and supervised students.
 
-Funded research appointments: EvoCell (October 2018 – October 2021), SFB 944 (October 2021 – December 2022) and the Osnabrück University Female Promotion Pool scholarship (May 2023 – September 2021).
+Funded research appointments: EvoCell (October 2018 – October 2021), SFB 944 (October 2021 – December 2022) and the Osnabrück University Female Promotion Pool scholarship (May 2023 – September 2023).
 
 ## Education
 
-**Doctoral research in Neurobiology** | Osnabrück University | 2018–2023
+**Doctoral research in Neurobiology** | Osnabrück University | 2018–2023\
 Cumulative doctoral thesis in preparation.
 
-**Specialist Diploma in Bioengineering and Bioinformatics** | Lomonosov Moscow State University | 2012–2018
+**Specialist Diploma in Bioengineering and Bioinformatics** | Lomonosov Moscow State University | 2012–2018\
 Six-year programme, Master's-equivalent qualification.
 
 Earlier research encompassed membrane lipid transport, yeast stress responses, protein aggregation, mitochondrial biology and enzyme activity. International research experience included a microbiology internship at the Technical University of Munich (2017) and DAAD-funded training in molecular medicine in Jena (2018).
