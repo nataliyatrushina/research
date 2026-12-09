@@ -5,8 +5,8 @@ project:
 website:
   title: "Nataliya Trushina"
   description: "Portfolio in bioinformatics, biostatistics, and scientific research"
-  site-url: "https://username.github.io/research/"
-  repo-url: "https://github.com/username/research"
+  site-url: "https://nataliyatrushina.github.io/research/"
+  repo-url: "https://github.com/nataliyatrushina/research"
   repo-actions: [source]
   navbar:
     background: "#ffffff"
@@ -17,16 +17,16 @@ website:
         text: Home
       - href: projects.qmd
         text: Projects
-      - href: research.qmd
-        text: Research & Publications
+      - href: publications.qmd
+        text: Publications
       - href: cv.qmd
         text: CV
     right:
       - icon: github
-        href: "https://github.com/username"
+        href: "https://github.com/nataliyatrushina"
         aria-label: GitHub
       - icon: linkedin
-        href: "https://www.linkedin.com/in/username/"
+        href: "https://www.linkedin.com/in/nataliya-trushina-b5b70aa4/"
         aria-label: LinkedIn
   page-footer:
     left: "© 2026 Nataliya Trushina"

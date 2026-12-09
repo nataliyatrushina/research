@@ -1,0 +1,122 @@
+---
+title: "Publications"
+description: "Publications grouped by research topic."
+toc-depth: 3
+---
+
+## Clinical cardiovascular research
+
+Since 2023 I have worked on the statistical analysis of multicentre registries of transcatheter and surgical aortic valve replacement, together with clinical investigators across Europe.
+
+::: {.publication}
+Tarantini G, Nai Fovino L, Alvarez Covarrubias HA, et al. [Early outcomes of redo-TAVI with the SAPIEN 3 platform: the prospective, multicentre ReTAVI registry](https://doi.org/10.4244/eij-d-25-01268). *EuroIntervention*. 2026;22(11):e629–e641.
+:::
+
+::: {.publication}
+Bakhtiary F, Benedikt P, Bonaros N, et al. [Three-year outcomes after surgical aortic valve replacement with a bioprosthetic valve from the multi-centre IMPACT registry](https://doi.org/10.1093/icvts/ivag056). *Interdisciplinary CardioVascular and Thoracic Surgery*. 2026;41(3):ivag056.
+:::
+
+::: {.publication}
+De Paulis R, Roussel JC, Borger M, et al. [Bioprosthetic aortic valve replacement in patients under 60 years: 3-year safety results from the INDURE registry](https://doi.org/10.1093/icvts/ivag208). *Interdisciplinary CardioVascular and Thoracic Surgery*. 2026:ivag208.
+:::
+
+#### Conference abstracts
+
+- Tarantini G, Nai Fovino L, Joner M, et al. [Stenotic vs. regurgitant failure of transcatheter valves: impact on redo-TAVR outcomes in the ReTAVI registry (TCT-1523)](https://doi.org/10.1016/j.jacc.2026.09.1803). *Journal of the American College of Cardiology*. 2026;88(18 Suppl):B642.
+- Bakhtiary F, Eghbalzadeh K, Benedikt P, et al. [5-year outcomes from the IMPACT registry: early look at preliminary closing phase data on bioprosthetic surgical aortic valve replacement](https://doi.org/10.1055/s-0046-1817331). *The Thoracic and Cardiovascular Surgeon*. 2026;74(S01):DGTHG-KV69.
+- Tarantini G, Nai Fovino L, Alvarez Covarrubias H, et al. [ReTAVI registry: early outcomes of redo-TAVI with SAPIEN platform in a real-world prospective cohort (TCT-1221)](https://doi.org/10.1016/j.jacc.2025.09.1446). *Journal of the American College of Cardiology*. 2025;86(17 Suppl):B524–B525.
+
+## Neurobiology
+
+My doctoral research at Osnabrück University combined cell biology, microscopy and bioinformatics to study how tau and the microtubule cytoskeleton shape neuronal function, and how this changes in neurodegeneration.
+
+### Evolution of tau and the neuronal cytoskeleton
+
+How tau and other microtubule-related proteins evolved, and what this tells us about their roles in healthy and diseased neurons.
+
+::: {.publication}
+Bakota L, Tulva K, **Trushina NI**, Brandt R. [Beyond microtubule regulation: the multifaceted roles of tau in neuronal function and dysfunction](https://doi.org/10.1038/s41398-026-03947-1). *Translational Psychiatry*. 2026.
+:::
+
+::: {.publication}
+Brandt R, **Trushina NI**, Bakota L. [Much more than a cytoskeletal protein: physiological and pathological functions of the non-microtubule binding region of tau](https://doi.org/10.3389/fneur.2020.590059). *Frontiers in Neurology*. 2020;11:590059.
+:::
+
+::: {.publication}
+**Trushina NI**, Bakota L, Mulkidjanian AY, Brandt R. [The evolution of tau phosphorylation and interactions](https://doi.org/10.3389/fnagi.2019.00256). *Frontiers in Aging Neuroscience*. 2019;11:256.
+:::
+
+::: {.publication}
+**Trushina NI**, Mulkidjanian AY, Brandt R. [The microtubule skeleton and the evolution of neuronal complexity in vertebrates](https://doi.org/10.1515/hsz-2019-0149). *Biological Chemistry*. 2019;400(9):1163–1179.
+:::
+
+### Quantitative imaging of microtubules and axonal transport
+
+Live-cell, super-resolution and lattice light-sheet microscopy, combined with quantitative image analysis of microtubule organisation and intracellular transport.
+
+::: {.publication}
+Pinzi L, Conze C, Bisi N, … **Trushina NI**, et al. [Quantitative live cell imaging of a tauopathy model enables the identification of a polypharmacological drug candidate that restores physiological microtubule interaction](https://doi.org/10.1038/s41467-024-45851-6). *Nature Communications*. 2024;15:1679.
+:::
+
+::: {.publication}
+Rierola M, **Trushina NI**, Holtmannspötter M, Kurre R, Bakota L. [Lattice light-sheet microscopy and evaluation of dendritic transport in cultured hippocampal tissue reveal high variability in mobility of the KIF1A motor domain and entry into dendritic spines](https://doi.org/10.1016/j.brainresbull.2022.12.012). *Brain Research Bulletin*. 2023;194:13–22.
+:::
+
+::: {.publication}
+Conze C, **Trushina NI**, Holtmannspötter M, et al. [Super-resolution imaging and quantitative analysis of microtubule arrays in model neurons show that epothilone D increases the density but decreases the length and straightness of microtubules in axon-like processes](https://doi.org/10.1016/j.brainresbull.2022.10.008). *Brain Research Bulletin*. 2022;190:234–243.
+:::
+
+::: {.publication}
+Conze C, Rierola M, **Trushina NI**, et al. [Caspase-cleaved tau is senescence-associated and induces a toxic gain of function by putting a brake on axonal transport](https://doi.org/10.1038/s41380-022-01538-2). *Molecular Psychiatry*. 2022;27(7):3010–3023.
+:::
+
+::: {.publication}
+Rierola M, **Trushina NI**, Monteiro-Abreu N, et al. [Tau and α-synuclein shape microtubule organization and microtubule-dependent transport in neuronal dendrites](https://doi.org/10.1101/2022.06.09.495530). *bioRxiv* (preprint). 2022.
+:::
+
+::: {.publication}
+Kothuis J, et al. Quantitative live cell imaging analysis of α-synuclein and soluble α-synuclein oligomers effect on neuronal microtubule dynamics and axonal vesicle transport. *Manuscript in preparation.*
+:::
+
+**Science communication**
+
+::: {.publication}
+Conze C, **Trushina NI**, Brandt R. [Live Cell Imaging zeigt, wie Tau den axonalen Transport ausbremst](https://doi.org/10.1007/s12268-023-1958-z). *BIOspektrum*. 2023;29(4):365–368. (In German.)
+:::
+
+### Stress signalling and phosphoproteomics
+
+Mass spectrometry and live-cell approaches to how cellular stress changes protein phosphorylation and the organisation of the cytoskeleton.
+
+::: {.publication}
+Conze C, **Trushina NI**, Monteiro-Abreu N, et al. [Redox signaling modulates axonal microtubule organization and induces a specific phosphorylation signature of microtubule-regulating proteins](https://doi.org/10.1016/j.redox.2025.103626). *Redox Biology*. 2025;83:103626.
+:::
+
+::: {.publication}
+Söhnel AC, **Trushina NI**, Brandt R. [Monitoring and quantification of the dynamics of stress granule components in living cells by fluorescence decay after photoactivation](https://doi.org/10.1007/978-1-0716-1975-9_15). In: *The Integrated Stress Response: Methods and Protocols*. Springer; 2022:243–259.
+:::
+
+::: {.publication}
+Phosphoproteomic analysis of stress responses in neuronal cells. *Manuscript in preparation.* Analysis pipeline: [Phosphoproteomics_of_stress on GitHub](https://github.com/nataliyatrushina/Phosphoproteomics_of_stress).
+:::
+
+## Microbiology
+
+Earlier research during my studies at Lomonosov Moscow State University and an internship at the Technical University of Munich: sterol transport and stress tolerance in yeast, and bacterial genome sequencing.
+
+::: {.publication}
+Sokolov SS, Vorobeva MA, Smirnova AI, … **Trushina NI**, et al. [LAM genes contribute to environmental stress tolerance but sensibilize yeast cells to azoles](https://doi.org/10.3389/fmicb.2020.00038). *Frontiers in Microbiology*. 2020;11:38.
+:::
+
+::: {.publication}
+Sokolov SS, **Trushina NI**, Severin FF, Knorre DA. [Ergosterol turnover in yeast: an interplay between biosynthesis and transport](https://doi.org/10.1134/s0006297919040023). *Biochemistry (Moscow)*. 2019;84(4):346–357.
+:::
+
+::: {.publication}
+Pechtl A, Rückert C, Maus I, … **Trushina N**, et al. [Complete genome sequence of the novel cellulolytic, anaerobic, thermophilic bacterium *Herbivorax saccincola* type strain GGR1, isolated from a lab scale biogas reactor as established by Illumina and Nanopore MinION sequencing](https://doi.org/10.1128/genomea.01493-17). *Genome Announcements*. 2018;6(6).
+:::
+
+## Research identifiers
+
+- ORCID: [0000-0001-5653-1239](https://orcid.org/0000-0001-5653-1239)
+- Google Scholar: [Nataliya Trushina](https://scholar.google.com/citations?user=yv2-6VwAAAAJ)

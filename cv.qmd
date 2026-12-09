@@ -67,16 +67,9 @@ Earlier research encompassed membrane lipid transport, yeast stress responses, p
 | Computational workflows | R, Python, Git, reproducible analytical pipelines, data validation, automated reporting; foundational SQL |
 | Scientific leadership | Research and methodological direction, project coordination, mentoring, scientific writing and interdisciplinary collaboration |
 
-## Selected publications
+## Publications
 
-- Tarantini G, et al. Early outcomes of redo-TAVI with the SAPIEN 3 platform: the prospective, multicentre ReTAVI registry. *EuroIntervention*. 2026.
-- Bakota L, et al. Beyond microtubule regulation: the multifaceted roles of tau in neuronal function and dysfunction. *Translational Psychiatry*. 2026.
-- Conze C, et al. Redox signaling modulates axonal microtubule organization and induces a specific phosphorylation signature of microtubule-regulating proteins. *Redox Biology*. 2025;83:103626.
-- Pinzi L, et al. Quantitative live cell imaging of a tauopathy model enables the identification of a polypharmacological drug candidate that restores physiological microtubule interaction. *Nature Communications*. 2024;15:1679.
-- Trushina NI, et al. The evolution of tau phosphorylation and interactions. *Frontiers in Aging Neuroscience*. 2019;11:256.
-- Trushina NI, et al. The microtubule skeleton and the evolution of neuronal complexity in vertebrates. *Biological Chemistry*. 2019;400:1163–1179.
-
-[Full publication record on Google Scholar](https://scholar.google.com/citations?user=yv2-6VwAAAAJ)
+Peer-reviewed articles in clinical cardiovascular research, neurobiology and microbiology. See the [full list grouped by topic](publications.qmd) or my [Google Scholar profile](https://scholar.google.com/citations?user=yv2-6VwAAAAJ).
 
 ## Additional training and languages
 
