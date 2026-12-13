@@ -63,7 +63,6 @@
     var d3 = window.d3;
     if (!d3) throw Error("Missing D3");
     root.replaceChildren();
-    root.append(el("p", "kg-note", data.scope_note));
 
     var sw = el("div", "kg-switch");
     var buttons = data.views.map(function (v, i) {

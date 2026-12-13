@@ -58,7 +58,7 @@ main:has(.identity) h1 { font-family: var(--serif); font-weight: 400; margin: cl
 }
 .domains button[aria-pressed="true"] { box-shadow: inset 0 3px var(--tone); font-weight: bold; }
 .domains button:hover { text-decoration: underline; }
-#scope, .pending, .kg-hint, .kg-note, .kg-lab, .kg-meta { font-size: .86rem; color: var(--muted); }
+#scope, .pending, .kg-hint, .kg-lab, .kg-meta { font-size: .86rem; color: var(--muted); }
 #scope { margin: .6rem 0 1.6rem; }
 .research > section { border-top: 1px solid var(--line); }
 .research h3 { font-size: 1.65rem; margin-top: 1.2rem; }
