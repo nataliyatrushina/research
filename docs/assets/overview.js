@@ -9,16 +9,26 @@
     });
   });
 
+  // Search can link directly to a subsection inside a hidden domain.
+  function revealSection() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target) return;
+    const section = target.closest(".research > section");
+    if (!section?.hidden) return;
+    const button = Array.from(controls).find(b => b.getAttribute("aria-controls") === section.id);
+    button?.click();
+    target.scrollIntoView();
+  }
+  window.addEventListener("hashchange", revealSection);
+  revealSection();
+
   const model = window.ResearchGraph;
   async function render() {
-    const response = await fetch("data/overview.json", {mode:"same-origin"});
-    if (!response.ok) throw Error("Missing overview data");
-    const selected = await response.json();
     const groups = await Promise.all(Array.from(controls, async (button, i) => {
       const id = button.getAttribute("aria-controls");
       const root = document.getElementById(id).querySelector(".kg[data-src]");
-      const graph = root ? await model.load(root.getAttribute("data-src"))
-        : model.prepare({papers:selected.filter(p => p.domain === id)});
+      const graph = await model.load(root?.getAttribute("data-src") || "data/overview.json",
+        root ? root.getAttribute("data-domain") : id);
       return {id, graph, offset: i*320+23};
     }));
 

@@ -23,8 +23,8 @@ resources:
 <section class="updates">
   <h2>Recent developments</h2>
   <p><time datetime="2026-12">Dec 2026</time> <span>Exploring agentic development and its applications in scientific computing, using <a href="#research-domains">this website</a> as an experimental project.</span></p>
-  <p><time datetime="2026">2026</time> <span>What do <a href="https://doi.org/10.1093/icvts/ivag208">three years of follow-up</a> tell us about the safety of bioprosthetic aortic valves in people under 60?</span></p>
-  <p><time datetime="2026">2026</time> <span>Looking beyond microtubules to understand <a href="https://doi.org/10.1038/s41398-026-03947-1">the roles of tau</a> in healthy neurons and in neurodegenerative disease.</span></p>
+  <p><time datetime="2026-07">Jul 2026</time> <span>What do <a href="https://doi.org/10.1093/icvts/ivag208">three years of follow-up</a> tell us about the safety of bioprosthetic aortic valves in people under 60?</span></p>
+  <p><time datetime="2026-03">Mar 2026</time> <span>Looking beyond microtubules to understand <a href="https://doi.org/10.1038/s41398-026-03947-1">the roles of tau</a> in healthy neurons and in neurodegenerative disease.</span></p>
 </section>
 
 <section class="research" id="research-domains">
@@ -40,13 +40,16 @@ resources:
   <section id="molecular" hidden>
     <h3>Molecular and cellular biology</h3>
     <p>My scientific background began with experimental research in molecular and cellular biology during my university studies, which subsequently led to an interest in evolutionary biology.</p>
-    <p class="pending">Detailed topic and method networks are not yet available.</p>
-    <h4>Selected publications</h4>
-    <ul>
-      <li>2020 · <a href="https://doi.org/10.3389/fmicb.2020.00038">LAM genes and environmental stress tolerance in yeast</a></li>
-      <li>2019 · <a href="https://doi.org/10.1134/s0006297919040023">Ergosterol turnover in yeast</a></li>
-    </ul>
-    <a href="publications.html#microbiology">All microbiology publications</a>
+    <p class="pending"><strong>Preliminary topic graph.</strong> Topics are drawn from publication titles. Lines connect topics mentioned in the same title.</p>
+    <div class="kg" data-src="data/overview.json" data-domain="molecular"></div>
+    <h4>Microbiology publications</h4>
+```
+
+::: {.domain-papers}
+{{< include _papers-molecular.qmd >}}
+:::
+
+```{=html}
   </section>
 
   <section id="neuro">
@@ -55,20 +58,27 @@ resources:
     <p>My doctoral research focused on tau biology, cytoskeletal organisation and the molecular mechanisms underlying neurodegeneration.</p>
     <div class="kg" data-src="data/knowledge_graph.json"></div>
     <h4>Publications</h4>
-    <ol id="neuro-papers" reversed></ol>
-    <a href="publications.html#neurobiology">Neurobiology publications by topic</a>
+```
+
+::: {.domain-papers}
+{{< include _papers-neuro.qmd >}}
+:::
+
+```{=html}
   </section>
 
   <section id="clinical" hidden>
     <h3>Cardiovascular research</h3>
-    <p class="pending">Detailed topic and method networks are not yet available.</p>
-    <h4>Selected publications</h4>
-    <ul>
-      <li>2026 · <a href="https://doi.org/10.4244/eij-d-25-01268">Early outcomes of redo-TAVI in the ReTAVI registry</a></li>
-      <li>2026 · <a href="https://doi.org/10.1093/icvts/ivag056">Three-year outcomes after surgical aortic valve replacement in the IMPACT registry</a></li>
-      <li>2026 · <a href="https://doi.org/10.1093/icvts/ivag208">Bioprosthetic aortic valve replacement in patients under 60 in the INDURE registry</a></li>
-    </ul>
-    <a href="publications.html#clinical-cardiovascular-research">All cardiovascular publications and abstracts</a>
+    <p class="pending"><strong>Preliminary topic graph.</strong> Topics are drawn from publication titles. Lines connect topics mentioned in the same title.</p>
+    <div class="kg" data-src="data/overview.json" data-domain="clinical"></div>
+    <h4>Publications</h4>
+```
+
+::: {.domain-papers}
+{{< include _papers-clinical.qmd >}}
+:::
+
+```{=html}
   </section>
 </section>
 <script src="assets/d3.min.js"></script>

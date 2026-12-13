@@ -53,14 +53,23 @@ window.ResearchGraph = (() => {
     }};
   }
 
-  function load(src) {
+  const domains = new Map();
+  function load(src, domain) {
     if (!sources.has(src)) {
       sources.set(src, fetch(src, {mode:"same-origin"}).then(response => {
         if (!response.ok) throw Error("Missing graph data");
         return response.json();
-      }).then(prepare));
+      }));
     }
-    return sources.get(src);
+    const key = JSON.stringify([src, domain]);
+    if (!domains.has(key)) {
+      domains.set(key, sources.get(src).then(data => {
+        if (!Array.isArray(data)) return prepare(data);
+        const papers = data.filter(p => p.domain === domain);
+        return prepare({papers, views:[{field:"topics", label:"Topics"}]});
+      }));
+    }
+    return domains.get(key);
   }
 
   function curve({source:a, target:b}) {

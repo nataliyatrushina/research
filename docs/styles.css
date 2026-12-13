@@ -66,6 +66,11 @@ main:has(.identity) h1 { font-family: var(--serif); font-weight: 400; margin: cl
 .research > section { border-top: 1px solid var(--line); }
 .research h3 { font-size: 1.65rem; margin-top: 1.2rem; }
 .research h4 { font-size: 1.3rem; }
+.domain-papers { margin-top: 1rem; }
+.domain-papers h3, .domain-papers h4 { font-size: 1.15rem; margin: 1.4rem 0 .6rem; }
+.domain-papers .publication { padding: .75rem 0; }
+#molecular .kg svg.topics { --selection: var(--ochre); }
+#molecular .kg svg.topics circle { stroke: var(--ochre); stroke-width: 1px; }
 .research li { margin-bottom: .4rem; }
 .kg-switch, .kg-list { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .8rem; }
 .kg button { padding: .45em .7em; border: 1px solid var(--muted); font-size: .9rem; }

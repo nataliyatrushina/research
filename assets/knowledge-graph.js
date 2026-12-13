@@ -36,14 +36,15 @@
     var d = el("div", "kg-card");
     d.style.setProperty("--kg-edge", edge);
     var m = el("div", "kg-meta");
-    m.append(
+    if (p.journal) m.append(
       el("span", null, "Article " + p.position + " · " + p.year + " · " + p.journal),
       el("span", p.access === "preprint" ? "kg-tag kg-pp" : "kg-tag",
          p.access === "preprint" ? "Preprint" : "Open access")
     );
     var t = el("div", "kg-title");
     t.append(evidenceLink(p.title, p.url, "doi.org"));
-    d.append(m, t);
+    if (p.journal) d.append(m);
+    d.append(t);
     return d;
   }
 
@@ -125,14 +126,14 @@
       sw.append(b);
       return b;
     });
-    root.append(sw);
+    if (buttons.length > 1) root.append(sw);
 
     var mobile = root.clientWidth < MOBILE_WIDTH;
     var help = el("p", "kg-hint");
     root.append(help);
     function updateHelp(listMode) {
       help.textContent = listMode
-      ? "Select a topic or method to see its papers."
+      ? (buttons.length > 1 ? "Select a topic or method to see its papers." : "Select a topic to see its papers.")
       : "Circle size: number of papers. Line thickness: shared papers. Hover or focus to explore. Click or press Enter to pin or release a selection.";
     }
 
@@ -141,15 +142,16 @@
     root.append(stage, panel);
     if (data.further_lab_experience) root.append(el("div", "kg-lab", data.further_lab_experience));
 
-    var papers = data.papers;
-    var bibliography = document.getElementById(root.parentElement.id + "-papers");
-    if (bibliography) {
-      papers.slice().reverse().forEach(p => {
-        var item = el("li", null, p.year + " · ");
-        item.append(evidenceLink(p.title, p.url, "doi.org"));
-        bibliography.append(item);
-      });
+    // Use the rendered catalogue as the authoritative source of article titles.
+    const titles = new Map();
+    for (const link of root.parentElement.querySelectorAll(".publication a")) {
+      titles.set(link.getAttribute("href"), link.textContent);
     }
+    const papers = data.papers.map(p => {
+      if (p.title) return p;
+      const url = "https://doi.org/" + p.doi;
+      return {...p, url, title:titles.get(url) || p.doi};
+    });
     var hint = "";
     var active = 0;
 
@@ -275,7 +277,7 @@
 
   function init() {
     document.querySelectorAll(".kg[data-src]").forEach(function (root) {
-      window.ResearchGraph.load(root.getAttribute("data-src"))
+      window.ResearchGraph.load(root.getAttribute("data-src"), root.getAttribute("data-domain"))
         .then(function (data) { build(root, data); })
         .catch(function () { root.textContent = "The graph could not be loaded."; });
     });
