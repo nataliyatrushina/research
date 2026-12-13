@@ -7,62 +7,30 @@
 (function () {
   "use strict";
 
-  var SELF = document.currentScript && document.currentScript.src;
-  var D3_URL = SELF ? new URL("d3.min.js", SELF).href : "assets/d3.min.js";
-  var CODE_COLOUR = "#D85A30";
+  var CODE_COLOUR = "var(--green)";
   var MOBILE_WIDTH = 600;
 
-  var CSS = [
-    ".kg{font-family:inherit;color:inherit;margin:1.5rem 0}",
-    ".kg-note{font-size:.9rem;opacity:.75;margin:0 0 .75rem}",
-    ".kg-switch{display:flex;gap:8px;margin:0 0 .5rem}",
-    ".kg-switch button{font:inherit;font-size:.85rem;padding:4px 12px;border:1px solid rgba(0,0,0,.2);border-radius:6px;background:transparent;cursor:pointer;color:inherit}",
-    ".kg-switch button.on{background:rgba(0,0,0,.07)}",
-    ".kg-hint{font-size:.8rem;opacity:.65;margin:0 0 .25rem}",
-    ".kg svg{width:100%;height:auto;display:block}",
-    ".kg svg text{font-size:11px;fill:currentColor;pointer-events:none}",
-    ".kg-panel{min-height:80px;font-size:.85rem;margin-top:.5rem}",
-    ".kg-panel h3{font-size:.95rem;font-weight:600;margin:0 0 .5rem}",
-    ".kg-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}",
-    ".kg-card{border:1px solid rgba(0,0,0,.12);border-left:3px solid var(--kg-edge);padding:8px 10px;line-height:1.45}",
-    ".kg-card.kg-code{border-left-color:" + CODE_COLOUR + ";margin-bottom:8px}",
-    ".kg-meta{display:flex;justify-content:space-between;gap:6px;font-size:.75rem;opacity:.75}",
-    ".kg-title{font-size:.85rem;margin-top:4px}",
-    ".kg-title a{text-decoration:none}",
-    ".kg-tag{font-size:.7rem;padding:1px 6px;border-radius:6px;background:#E1F5EE;color:#085041;white-space:nowrap}",
-    ".kg-tag.kg-pp{background:#FAEEDA;color:#633806}",
-    ".kg-lab{font-size:.85rem;opacity:.75;margin-top:1rem;border-top:1px solid rgba(0,0,0,.12);padding-top:.5rem}",
-    ".kg-list{display:flex;flex-wrap:wrap;gap:6px;margin:.25rem 0 .5rem}",
-    ".kg-list button{font:inherit;font-size:.8rem;padding:3px 10px;border:1px solid rgba(0,0,0,.2);border-radius:999px;background:transparent;color:inherit;cursor:pointer}",
-    ".kg-list button.on{background:rgba(0,0,0,.08)}"
-  ].join("\n");
+  function evidenceLink(label, url, host) {
+    try {
+      var parsed = new URL(url);
+      if (parsed.origin === "https://" + host && !parsed.username && !parsed.password) {
+        var a = el("a", null, label);
+        a.href = parsed.href;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        return a;
+      }
+    } catch (_) {
+      // Retain the citation as plain text.
+    }
+    return el("span", null, label);
+  }
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
     if (text != null) e.textContent = text;
     return e;
-  }
-
-  function loadD3(cb) {
-    if (window.d3) return cb();
-    var s = document.createElement("script");
-    s.src = D3_URL;
-    s.onload = cb;
-    s.onerror = function () {
-      document.querySelectorAll(".kg[data-src]").forEach(function (root) {
-        root.textContent = "The graph could not be loaded.";
-      });
-    };
-    document.head.appendChild(s);
-  }
-
-  function addStyle() {
-    if (document.getElementById("kg-style")) return;
-    var st = document.createElement("style");
-    st.id = "kg-style";
-    st.textContent = CSS;
-    document.head.appendChild(st);
   }
 
   function paperCard(p, edge) {
@@ -75,11 +43,7 @@
          p.access === "preprint" ? "Preprint" : "Open access")
     );
     var t = el("div", "kg-title");
-    var a = el("a", null, p.title);
-    a.href = p.url;
-    a.target = "_blank";
-    a.rel = "noopener";
-    t.append(a);
+    t.append(evidenceLink(p.title, p.url, "doi.org"));
     d.append(m, t);
     return d;
   }
@@ -90,17 +54,14 @@
     var m = el("div", "kg-meta");
     m.append(el("span", null, "Code · GitHub"));
     var t = el("div", "kg-title");
-    var a = el("a", null, c.name);
-    a.href = c.url;
-    a.target = "_blank";
-    a.rel = "noopener";
-    t.append(a);
+    t.append(evidenceLink(c.name, c.url, "github.com"));
     d.append(m, t, el("div", "kg-meta", c.description));
     return d;
   }
 
   function build(root, data) {
     var d3 = window.d3;
+    if (!d3) throw Error("Missing D3");
     root.replaceChildren();
     root.append(el("p", "kg-note", data.scope_note));
 
@@ -114,9 +75,14 @@
     root.append(sw);
 
     var mobile = root.clientWidth < MOBILE_WIDTH;
-    root.append(el("p", "kg-hint", mobile
-      ? "Tap a topic to see its papers."
-      : "Circle size: number of papers. Line thickness: shared papers. Hover over a node; click to keep its papers open."));
+    var help = el("p", "kg-hint");
+    root.append(help);
+    function updateHelp() {
+      help.textContent = mobile
+      ? "Select a topic or method to see its papers."
+      : "Circle size: number of papers. Line thickness: shared papers. Hover or focus to explore. Click or press Enter to pin or release a selection.";
+    }
+    updateHelp();
 
     var stage = el("div");
     var panel = el("div", "kg-panel");
@@ -124,7 +90,16 @@
     root.append(el("div", "kg-lab", data.further_lab_experience));
 
     var papers = data.papers.slice().sort(function (a, b) { return a.position - b.position; });
-    var hint = mobile ? "" : "Hover over a node to see its papers.";
+    var bibliography = document.getElementById("neuro-papers");
+    if (bibliography) {
+      papers.slice().reverse().forEach(p => {
+        var item = el("li", null, p.year + " · ");
+        item.append(evidenceLink(p.title, p.url, "doi.org"));
+        bibliography.append(item);
+      });
+    }
+    var hint = "";
+    var active = 0;
 
     function showPanel(id, ps, edge) {
       panel.replaceChildren();
@@ -138,8 +113,9 @@
     function draw(view) {
       stage.replaceChildren();
       panel.textContent = hint;
-      var colour = view.colour;
-      var cnt = {}, pairs = {};
+      var colour = view.field === "topics" ? "var(--burgundy)" : "var(--blue)";
+      buttons.forEach((b,i) => b.setAttribute("aria-pressed", String(i === active)));
+      var cnt = Object.create(null), pairs = Object.create(null);
       papers.forEach(function (p, i) {
         var t = p[view.field];
         t.forEach(function (a) { (cnt[a] = cnt[a] || []).push(i); });
@@ -156,9 +132,10 @@
         nodes.sort(function (a, b) { return b.ps.length - a.ps.length; }).forEach(function (n) {
           var b = el("button", null, n.id + " (" + n.ps.length + ")");
           b.type = "button";
+          b.setAttribute("aria-pressed", "false");
           b.onclick = function () {
-            list.querySelectorAll("button").forEach(function (x) { x.classList.remove("on"); });
-            b.classList.add("on");
+            list.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+            b.setAttribute("aria-pressed", "true");
             showPanel(n.id, n.ps, colour);
           };
           list.append(b);
@@ -207,13 +184,15 @@
       }
 
       var svg = d3.select(stage).append("svg").attr("viewBox", "0 0 " + W + " " + H)
-        .attr("role", "img").attr("aria-label", view.label + " graph");
+        .attr("role", "group").attr("aria-label", view.label + " graph");
       var lk = svg.append("g").selectAll("line").data(links).join("line")
         .attr("stroke", "rgba(0,0,0,.18)").attr("stroke-width", function (d) { return d.w * 1.2; })
         .attr("x1", function (d) { return d.source.x; }).attr("y1", function (d) { return d.source.y; })
         .attr("x2", function (d) { return d.target.x; }).attr("y2", function (d) { return d.target.y; });
       var nd = svg.append("g").selectAll("g").data(nodes).join("g").style("cursor", "pointer")
         .attr("transform", function (d) { return "translate(" + d.x + "," + d.y + ")"; });
+      nd.attr("tabindex", 0).attr("role", "button").attr("aria-pressed", "false")
+        .attr("aria-label", d => d.id + ", " + d.ps.length + " papers");
       nd.append("circle").attr("r", r).attr("fill", colour)
         .attr("stroke", function (d) { return data.code[d.id] ? CODE_COLOUR : "none"; }).attr("stroke-width", 2);
       nd.append("text").text(function (d) { return d.id; })
@@ -235,11 +214,20 @@
         lk.style("opacity", 1);
         panel.textContent = hint;
       }
-      nd.on("mouseenter", function (e, d) { if (!pinned) show(d); })
+      nd.on("focus", function (e, d) { if (!pinned) show(d); })
+        .on("blur", function () { if (!pinned) reset(); })
+        .on("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            d3.select(this).dispatch("click");
+          }
+        })
+        .on("mouseenter", function (e, d) { if (!pinned) show(d); })
         .on("mouseleave", function () { if (!pinned) reset(); })
         .on("click", function (e, d) {
           if (pinned === d.id) { pinned = null; reset(); }
           else { pinned = d.id; show(d); }
+          nd.attr("aria-pressed", n => String(n.id === pinned));
         });
     }
 
@@ -247,18 +235,26 @@
       b.onclick = function () {
         buttons.forEach(function (x) { x.classList.remove("on"); });
         b.classList.add("on");
+        active = i;
         draw(data.views[i]);
       };
     });
     draw(data.views[0]);
+    if (window.ResizeObserver) {
+      new ResizeObserver(() => {
+        if (!root.clientWidth || mobile === (root.clientWidth < MOBILE_WIDTH)) return;
+        mobile = !mobile;
+        updateHelp();
+        draw(data.views[active]);
+      }).observe(root);
+    }
   }
 
   function init() {
-    addStyle();
     document.querySelectorAll(".kg[data-src]").forEach(function (root) {
-      fetch(root.getAttribute("data-src"))
+      fetch(root.getAttribute("data-src"), {mode:"same-origin"})
         .then(function (r) { return r.json(); })
-        .then(function (data) { loadD3(function () { build(root, data); }); })
+        .then(function (data) { build(root, data); })
         .catch(function () { root.textContent = "The graph could not be loaded."; });
     });
   }
