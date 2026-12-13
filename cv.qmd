@@ -69,7 +69,7 @@ Earlier research encompassed membrane lipid transport, yeast stress responses, p
 
 ## Publications
 
-Peer-reviewed articles in clinical cardiovascular research, neurobiology and microbiology. See the [full list grouped by topic](publications.qmd) or my [Google Scholar profile](https://scholar.google.com/citations?user=yv2-6VwAAAAJ).
+See publications in [clinical cardiovascular research](index.html#clinical-publications), [neurobiology](index.html#neuro-publications) and [microbiology](index.html#molecular-publications).
 
 ## Additional training and languages
 
