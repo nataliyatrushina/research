@@ -1,6 +1,11 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - cv.qmd
+    - index.qmd
+    - projects.qmd
+    - publications.qmd
 
 website:
   title: "Nataliya Trushina"
