@@ -36,7 +36,6 @@
     const bridges = model.bridges(groups);
     if (bridges.length) {
       model.edges(svg.append("g").attr("class", "bridges"), bridges);
-      document.getElementById("scope").append(" Dashed lines mark documented concepts shared across domains.");
     }
     for (const {id, graph, offset} of groups) {
       const {nodes, links} = graph.layout("topics");
@@ -47,7 +46,6 @@
         .attr("cx", n => n.x).attr("cy", n => n.y).attr("r", n => n.radius);
     }
     document.getElementById("overview").append(svg.node());
-    document.getElementById("scope").hidden = false;
   }
   render().catch(() => {
     document.getElementById("overview").textContent = "The topic overview could not be loaded.";
