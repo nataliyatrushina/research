@@ -12,6 +12,8 @@ Thumbs.db
 /AGENTS.md
 /SETUP_README.md
 /management/
+# Publication sources stay local, regardless of filename case or location.
+*.[pP][dD][fF]
 
 # Prevent accidental publication of management files
 /docs/management/
