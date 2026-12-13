@@ -62,6 +62,15 @@
       "Three-year outcomes",
       "Severe aortic stenosis",
       "Structural valve deterioration"
+    ],
+    "methods": [
+      "Descriptive statistics",
+      "Group comparisons",
+      "Kaplan–Meier estimation",
+      "Regression modelling",
+      "Paired comparisons",
+      "Competing risks analysis",
+      "Log-rank test"
     ]
   },
   {
@@ -74,6 +83,13 @@
       "Three-year outcomes",
       "Patients under 60",
       "Haemodynamic valve deterioration"
+    ],
+    "methods": [
+      "Descriptive statistics",
+      "Group comparisons",
+      "Kaplan–Meier estimation",
+      "Event rates per valve-year",
+      "Fisher’s exact test"
     ]
   }
 ]
