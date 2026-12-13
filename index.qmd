@@ -8,6 +8,7 @@ resources:
   - data/knowledge_graph.json
   - data/overview.json
   - assets/knowledge-graph.js
+  - assets/graph-layout.js
   - assets/overview.js
   - assets/d3.min.js
 ---
@@ -34,7 +35,7 @@ resources:
     <button aria-controls="neuro" aria-pressed="true">Neurobiology and neurodegeneration</button>
     <button aria-controls="clinical" aria-pressed="false">Cardiovascular research</button>
   </div>
-  <p id="scope" hidden>Each line joins topics in the same publication. The gold and blue groups draw on selected publication titles in molecular biology and cardiovascular research. Cross-domain links have yet to be mapped.</p>
+  <p id="scope" hidden>Solid lines connect topics that appear in the same paper. The molecular biology and cardiovascular groups draw on selected publication titles.</p>
 
   <section id="molecular" hidden>
     <h3>Molecular and cellular biology</h3>
@@ -71,6 +72,7 @@ resources:
   </section>
 </section>
 <script src="assets/d3.min.js"></script>
+<script src="assets/graph-layout.js"></script>
 <script src="assets/overview.js"></script>
 <script src="assets/knowledge-graph.js"></script>
 ```

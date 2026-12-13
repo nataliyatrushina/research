@@ -42,17 +42,19 @@ main:has(.identity) h1 { font-family: var(--serif); font-weight: 400; margin: cl
 .updates p { display: grid; grid-template-columns: 7em 1fr; gap: .7em; font-size: .91rem; margin: .5rem 0; }
 .updates time { color: var(--muted); font-variant-numeric: tabular-nums; }
 #overview svg, .kg svg { width: 100%; display: block; height: auto; }
-.molecular, [aria-controls="molecular"] { --tone: var(--gold); --label: var(--ochre); }
-.neuro, [aria-controls="neuro"] { --tone: var(--burgundy); --label: var(--burgundy); }
-.clinical, [aria-controls="clinical"] { --tone: var(--blue); --label: var(--blue); }
-#overview path { stroke: var(--tone); stroke-opacity: .47; fill: none; }
-#overview circle { fill: var(--tone); stroke: var(--paper); stroke-width: 1.2; }
-.domains { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .5rem; }
+#molecular, .molecular, [aria-controls="molecular"] { --tone: var(--gold); --label: var(--ochre); }
+#neuro, .neuro, [aria-controls="neuro"] { --tone: var(--burgundy); --label: var(--burgundy); }
+#clinical, .clinical, [aria-controls="clinical"] { --tone: var(--blue); --label: var(--blue); }
+#overview path, .kg svg path { stroke: var(--tone, var(--green)); stroke-opacity: .42; fill: none; }
+#overview .bridges path { stroke: var(--muted); stroke-dasharray: 5 4; stroke-opacity: .75; }
+.kg svg path { stroke: var(--selection); stroke-opacity: .26; }
+#overview circle { fill: var(--tone, var(--green)); stroke: var(--paper); stroke-width: 1.2; }
+.domains { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0,1fr); gap: .5rem; }
 .research button { background: transparent; border: 0; font: inherit; color: inherit; cursor: pointer; }
 .domains button {
-  border-top: 2px solid var(--tone);
+  border-top: 2px solid var(--tone, var(--green));
   padding: .65rem .15rem;
-  color: var(--label);
+  color: var(--label, var(--green));
   font: 1.08rem/1.25 var(--serif);
   text-wrap: balance;
   overflow-wrap: anywhere;
@@ -68,8 +70,15 @@ main:has(.identity) h1 { font-family: var(--serif); font-weight: 400; margin: cl
 .kg-switch, .kg-list { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .8rem; }
 .kg button { padding: .45em .7em; border: 1px solid var(--muted); font-size: .9rem; }
 .kg button[aria-pressed="true"], .kg button:hover { background: var(--ink); color: var(--paper); }
-.kg svg text { font: 11px Arial,sans-serif; fill: var(--ink); }
-.kg svg.topics { --selection: var(--burgundy); }
+.kg svg text {
+  font: 14px Arial, sans-serif;
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: var(--paper);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+.kg svg.topics { --selection: var(--tone, var(--green)); }
 .kg svg.methods { --selection: var(--methods); }
 .kg svg [role="button"]:is(:focus-visible,[aria-pressed="true"]) {
   opacity: 1 !important;
@@ -123,7 +132,7 @@ main:has(.identity) h1 { font-family: var(--serif); font-weight: 400; margin: cl
 }
 @media (max-width: 38rem) {
   .updates p { grid-template-columns: 1fr; gap: 0; margin: .85rem 0; }
-  .domains { grid-template-columns: 1fr; gap: .25rem; }
+  .domains { grid-auto-flow: row; grid-template-columns: 1fr; gap: .25rem; }
   .domains button { text-align: left; border-top: none; border-left: 3px solid var(--tone); padding-left: .75rem; }
   .domains button[aria-pressed="true"] { box-shadow: inset 3px 0 var(--tone); }
   .research h3 { font-size: 1.4rem; }

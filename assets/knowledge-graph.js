@@ -1,8 +1,7 @@
 /*
  * Knowledge graph of publications, topics and methods.
  * Usage: <div class="kg" data-src="data/knowledge_graph.json"></div>
- * Requires D3 v7 (loaded automatically from the local copy assets/d3.min.js,
- * v7.8.5, if not present).
+ * Load local D3 and graph-layout.js first.
  */
 (function () {
   "use strict";
@@ -59,6 +58,61 @@
     return d;
   }
 
+  // Fit text around fixed anchors. Reserve bold widths even when unselected.
+  function placeLabels(nodes) {
+    const context = document.createElement("canvas").getContext("2d");
+    if (!context) return false;
+    context.font = "bold 14px Arial, sans-serif";
+    const width = line => Math.ceil(context.measureText(line).width);
+    const obstacles = nodes.map(n => ({
+      x:n.x, y:n.y, w:2*n.r+8, h:2*n.r+8
+    }));
+    function overlaps(a, b) {
+      return Math.abs(a.x-b.x)*2 < a.w+b.w && Math.abs(a.y-b.y)*2 < a.h+b.h;
+    }
+    const choices = nodes.map(n => {
+      const lines = [];
+      for (const word of n.id.split(" ")) {
+        const last = lines.length - 1;
+        if (last >= 0 && width(lines[last]+" "+word) <= 148) lines[last] += " "+word;
+        else lines.push(word);
+      }
+      const w = Math.max(...lines.map(width))+10, h = lines.length*17+6;
+      const dx = n.r+6+w/2, dy = n.r+6+h/2;
+      const options = [];
+      for (const side of [-1, 1]) {
+        for (const shift of [0, -.25, .25, -.5, .5]) {
+          const x = Math.max(w/2+2, Math.min(758-w/2, n.x+shift*w));
+          options.push({x, y:n.y+side*dy});
+          options.push({x:n.x+side*dx, y:n.y+shift*h});
+        }
+      }
+      const boxes = options.map(p => ({...p, w, h, lines})).filter(b =>
+        b.x-w/2 >= 0 && b.x+w/2 <= 760 && b.y-h/2 >= -24 && b.y+h/2 <= 459 &&
+        !obstacles.some(o => overlaps(b,o)));
+      // Prefer centred labels on the outside of the network.
+      const score = b => Math.hypot(b.x-n.x,b.y-n.y) - .18*Math.hypot(b.x-380,b.y-217);
+      return {n, boxes:boxes.sort((a,b) => score(a)-score(b))};
+    });
+
+    // Place the most constrained label first and prune blocked alternatives.
+    let budget = 500;
+    function fit(remaining) {
+      if (!remaining.length) return true;
+      remaining.sort((a,b) => a.boxes.length-b.boxes.length);
+      const [{n, boxes}, ...rest] = remaining;
+      for (const box of boxes) {
+        if (--budget < 0) return false;
+        n.label = box;
+        if (fit(rest.map(other => ({
+          n:other.n, boxes:other.boxes.filter(b => !overlaps(b,box))
+        })))) return true;
+      }
+      return false;
+    }
+    return fit(choices);
+  }
+
   function build(root, data) {
     var d3 = window.d3;
     if (!d3) throw Error("Missing D3");
@@ -76,20 +130,19 @@
     var mobile = root.clientWidth < MOBILE_WIDTH;
     var help = el("p", "kg-hint");
     root.append(help);
-    function updateHelp() {
-      help.textContent = mobile
+    function updateHelp(listMode) {
+      help.textContent = listMode
       ? "Select a topic or method to see its papers."
       : "Circle size: number of papers. Line thickness: shared papers. Hover or focus to explore. Click or press Enter to pin or release a selection.";
     }
-    updateHelp();
 
     var stage = el("div");
     var panel = el("div", "kg-panel");
     root.append(stage, panel);
-    root.append(el("div", "kg-lab", data.further_lab_experience));
+    if (data.further_lab_experience) root.append(el("div", "kg-lab", data.further_lab_experience));
 
-    var papers = data.papers.slice().sort(function (a, b) { return a.position - b.position; });
-    var bibliography = document.getElementById("neuro-papers");
+    var papers = data.papers;
+    var bibliography = document.getElementById(root.parentElement.id + "-papers");
     if (bibliography) {
       papers.slice().reverse().forEach(p => {
         var item = el("li", null, p.year + " · ");
@@ -103,7 +156,7 @@
     function showPanel(id, ps, edge) {
       panel.replaceChildren();
       panel.append(el("h3", null, id + " · " + ps.length + (ps.length === 1 ? " paper" : " papers")));
-      (data.code[id] || []).forEach(function (c) { panel.append(codeCard(c)); });
+      (data.code?.[id] || []).forEach(function (c) { panel.append(codeCard(c)); });
       var cards = el("div", "kg-cards");
       ps.forEach(function (i) { cards.append(paperCard(papers[i], edge)); });
       panel.append(cards);
@@ -112,21 +165,16 @@
     function draw(view) {
       stage.replaceChildren();
       panel.textContent = hint;
-      var colour = view.field === "topics" ? "var(--burgundy)" : "var(--methods)";
+      var colour = view.field === "topics" ? "var(--tone, var(--green))" : "var(--methods)";
       buttons.forEach((b,i) => b.setAttribute("aria-pressed", String(i === active)));
-      var cnt = Object.create(null), pairs = Object.create(null);
-      papers.forEach(function (p, i) {
-        var t = p[view.field];
-        t.forEach(function (a) { (cnt[a] = cnt[a] || []).push(i); });
-        for (var a = 0; a < t.length; a++)
-          for (var b = a + 1; b < t.length; b++) {
-            var k = [t[a], t[b]].sort().join("|");
-            pairs[k] = (pairs[k] || 0) + 1;
-          }
-      });
-      var nodes = Object.keys(cnt).map(function (id) { return { id: id, ps: cnt[id] }; });
-
-      if (mobile) {
+      const layout = data.layout(view.field);
+      // A single uniform expansion preserves the overview's angles and distances.
+      const nodes = layout.nodes.map(n => ({
+        id:n.id, ps:n.ps, x:65+2.3*n.x, y:62+2.3*n.y, r:1.6*n.radius
+      }));
+      const listMode = mobile || !nodes.length || !placeLabels(nodes);
+      updateHelp(listMode);
+      if (listMode) {
         var list = el("div", "kg-list");
         nodes.sort(function (a, b) { return b.ps.length - a.ps.length; }).forEach(function (n) {
           var b = el("button", null, n.id + " (" + n.ps.length + ")");
@@ -143,66 +191,36 @@
         return;
       }
 
-      var W = 760, H = 560;
-      var links = Object.keys(pairs).map(function (k) {
-        var s = k.split("|");
-        return { source: s[0], target: s[1], w: pairs[k] };
-      });
-      var r = function (d) { return 6 + d.ps.length * 2.5; };
-
-      var sim = d3.forceSimulation(nodes)
-        .force("link", d3.forceLink(links).id(function (d) { return d.id; }).distance(125).strength(0.25))
-        .force("charge", d3.forceManyBody().strength(-450))
-        .force("center", d3.forceCenter(W / 2 - 60, H / 2))
-        .force("col", d3.forceCollide(function (d) { return r(d) + 14; }))
-        .stop();
-      function box(d) {
-        var h = Math.max(r(d), 9);
-        return { x0: d.x - r(d) - 4, x1: d.x + r(d) + 8 + d.id.length * 6.3, y0: d.y - h - 3, y1: d.y + h + 3 };
-      }
-      function separateLabels() {
-        for (var a = 0; a < nodes.length; a++)
-          for (var b = a + 1; b < nodes.length; b++) {
-            var A = box(nodes[a]), B = box(nodes[b]);
-            var ox = Math.min(A.x1, B.x1) - Math.max(A.x0, B.x0);
-            var oy = Math.min(A.y1, B.y1) - Math.max(A.y0, B.y0);
-            if (ox > 0 && oy > 0) {
-              var push = oy / 2 + 0.5, up = nodes[a].y <= nodes[b].y ? -1 : 1;
-              nodes[a].y += up * push;
-              nodes[b].y -= up * push;
-            }
-          }
-      }
-      for (var i = 0; i < 300; i++) {
-        sim.tick();
-        if (i > 150) separateLabels();
-        nodes.forEach(function (d) {
-          d.x = Math.max(25, Math.min(W - 7 * d.id.length - r(d) - 10, d.x));
-          d.y = Math.max(25, Math.min(H - 25, d.y));
-        });
-      }
-
-      var svg = d3.select(stage).append("svg").attr("viewBox", "0 0 " + W + " " + H)
+      const top = Math.min(...nodes.map(n => Math.min(n.y-n.r-5,n.label.y-n.label.h/2)))-3;
+      const bottom = Math.max(...nodes.map(n => Math.max(n.y+n.r+5,n.label.y+n.label.h/2)))+3;
+      const svg = d3.select(stage).append("svg").attr("viewBox", "0 "+top+" 760 "+(bottom-top))
         .attr("class", view.field)
         .attr("role", "group").attr("aria-label", view.label + " graph");
-      var lk = svg.append("g").selectAll("line").data(links).join("line")
-        .attr("stroke", "rgba(0,0,0,.18)").attr("stroke-width", function (d) { return d.w * 1.2; })
-        .attr("x1", function (d) { return d.source.x; }).attr("y1", function (d) { return d.source.y; })
-        .attr("x2", function (d) { return d.target.x; }).attr("y2", function (d) { return d.target.y; });
+      const index = new Map(nodes.map(n => [n.id,n]));
+      const links = layout.links.map(l => ({
+        source:index.get(l.source.id), target:index.get(l.target.id), w:l.w
+      }));
+      const lk = window.ResearchGraph.edges(svg, links);
+      const r = n => n.r;
       var nd = svg.append("g").selectAll("g").data(nodes).join("g").style("cursor", "pointer")
         .attr("transform", function (d) { return "translate(" + d.x + "," + d.y + ")"; });
       nd.attr("tabindex", 0).attr("role", "button").attr("aria-pressed", "false")
         .attr("aria-label", d => d.id + ", " + d.ps.length + " papers");
       if (view.field === "methods") {
         // Separate the green code ring from the similarly dark grey fill.
-        nd.filter(d => data.code[d.id]).append("circle")
+        nd.filter(d => data.code?.[d.id]).append("circle")
           .attr("r", d => r(d) + 2).attr("fill", "var(--paper)")
           .attr("stroke", CODE_COLOUR).attr("stroke-width", 2);
       }
       nd.append("circle").attr("r", r).attr("fill", colour)
-        .attr("stroke", d => view.field === "topics" && data.code[d.id] ? CODE_COLOUR : "none").attr("stroke-width", 2);
-      nd.append("text").text(function (d) { return d.id; })
-        .attr("x", function (d) { return r(d) + 4; }).attr("y", 4);
+        .attr("stroke", d => view.field === "topics" && data.code?.[d.id] ? CODE_COLOUR : "none").attr("stroke-width", 2);
+      nd.append("text").attr("text-anchor","middle").each(function (n) {
+        const text = d3.select(this), label = n.label;
+        label.lines.forEach((line,i) => {
+          text.append("tspan").attr("x",label.x-n.x)
+            .attr("y",label.y-n.y+5+(i-(label.lines.length-1)/2)*17).text(line);
+        });
+      });
 
       var pinned = null;
       function show(d) {
@@ -250,7 +268,6 @@
       new ResizeObserver(() => {
         if (!root.clientWidth || mobile === (root.clientWidth < MOBILE_WIDTH)) return;
         mobile = !mobile;
-        updateHelp();
         draw(data.views[active]);
       }).observe(root);
     }
@@ -258,8 +275,7 @@
 
   function init() {
     document.querySelectorAll(".kg[data-src]").forEach(function (root) {
-      fetch(root.getAttribute("data-src"), {mode:"same-origin"})
-        .then(function (r) { return r.json(); })
+      window.ResearchGraph.load(root.getAttribute("data-src"))
         .then(function (data) { build(root, data); })
         .catch(function () { root.textContent = "The graph could not be loaded."; });
     });
