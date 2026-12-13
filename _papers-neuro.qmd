@@ -46,7 +46,7 @@ Rierola M, **Trushina NI**, Monteiro-Abreu N, et al. [Tau and α-synuclein shape
 Kothuis J, et al. Quantitative live cell imaging analysis of α-synuclein and soluble α-synuclein oligomers effect on neuronal microtubule dynamics and axonal vesicle transport. *Manuscript in preparation.*
 :::
 
-**Science communication**
+#### Science communication
 
 ::: {.publication}
 Conze C, **Trushina NI**, Brandt R. [Live Cell Imaging zeigt, wie Tau den axonalen Transport ausbremst](https://doi.org/10.1007/s12268-023-1958-z). *BIOspektrum*. 2023;29(4):365–368. (In German.)
