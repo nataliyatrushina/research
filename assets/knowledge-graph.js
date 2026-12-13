@@ -36,12 +36,14 @@
     var d = el("div", "kg-card");
     d.style.setProperty("--kg-edge", edge);
     var m = el("div", "kg-meta");
-    if (p.role) m.append(el("span", null, [p.role, p.year, p.journal].join(" · ")));
-    else if (p.journal) m.append(
-      el("span", null, "Article " + p.position + " · " + p.year + " · " + p.journal),
-      el("span", p.access === "preprint" ? "kg-tag kg-pp" : "kg-tag",
-         p.access === "preprint" ? "Preprint" : "Open access")
-    );
+    if (p.journal) {
+      const metadata = [p.role, p.year, p.journal].filter(Boolean).join(" · ");
+      m.append(el("span", null, metadata));
+      if (p.access === "preprint" || p.access === "open") {
+        m.append(el("span", p.access === "preprint" ? "kg-tag kg-pp" : "kg-tag",
+          p.access === "preprint" ? "Preprint" : "Open access"));
+      }
+    }
     var t = el("div", "kg-title");
     t.append(evidenceLink(p.title, p.url, "doi.org"));
     if (p.journal) d.append(m);

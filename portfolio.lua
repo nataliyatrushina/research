@@ -19,10 +19,17 @@ for _, paper in ipairs(read_data("publications")) do
   end
 end
 
+-- The catalogue retains all supplied names even when the byline is shortened.
+local function byline(authors)
+  local first_three = authors:match("^([^,]+, [^,]+, [^,]+), ")
+  if first_three then authors = first_three .. ", et al." end
+  return authors:gsub("(Trushina NI?)", "[%1]{.portfolio-author}")
+end
+
 local function citation(p)
   local text = p.manuscript
   if p.doi then
-    text = p.authors .. " [" .. p.title .. "](https://doi.org/" .. p.doi .. "). "
+    text = byline(p.authors) .. " [" .. p.title .. "](https://doi.org/" .. p.doi .. "). "
       .. (p.lead or "") .. "*" .. p.journal .. "*" .. (p.between or ". ")
       .. p.published:sub(1,4) .. p.details
   end
@@ -33,7 +40,7 @@ local function citation(p)
     assert(link.target:match("^https://doi%.org/") or link.target:match("^https://github%.com/"),
       "Unapproved citation URL")
     if p.access or p.role then
-      link.attributes["data-journal"] = p.abbreviation or p.journal
+      link.attributes["data-journal"] = p.journal
       link.attributes["data-year"] = p.published:sub(1,4)
       if p.access then link.attributes["data-access"] = p.access end
       if p.role then link.attributes["data-role"] = p.role end

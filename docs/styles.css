@@ -160,6 +160,7 @@ main:has(.identity) #title-block-header:empty { display: none; }
 }
 .publication + .publication,
 #conference-abstracts > ul > li + li { margin-top: 1.1rem; }
+.portfolio-author { text-decoration: underline; text-underline-offset: .15em; }
 .publication a, #conference-abstracts li a {
   text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
   text-decoration-thickness: 1px;

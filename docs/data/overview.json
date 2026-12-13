@@ -52,8 +52,9 @@
       "SAPIEN 3"
     ],
     "methods": [
+      "Stratification by valve type",
       "Descriptive statistics",
-      "Group comparisons",
+      "Comparisons with baseline",
       "Normality testing",
       "Chi-squared test",
       "Fisher’s exact test",
@@ -74,13 +75,13 @@
     ],
     "methods": [
       "Descriptive statistics",
-      "Group comparisons",
+      "Comparisons with baseline",
       "Normality testing",
       "Kaplan–Meier estimation",
       "Regression modelling",
       "Paired comparisons",
       "Competing risks analysis",
-      "Log-rank test"
+      "Age groups (log-rank test)"
     ]
   },
   {
@@ -96,10 +97,12 @@
     ],
     "methods": [
       "Descriptive statistics",
-      "Group comparisons",
+      "Comparisons with baseline",
       "Normality testing",
       "Kaplan–Meier estimation",
       "Event rates per valve-year",
+      "Mixed-effects models",
+      "Paired comparisons",
       "Chi-squared test",
       "Fisher’s exact test",
       "t-test",
