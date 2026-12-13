@@ -2,6 +2,7 @@ project:
   type: website
   output-dir: docs
   resources:
+    - styles.css
     - assets/orcid.svg
     - assets/scholar.svg
     - "!management/**"
@@ -45,10 +46,12 @@ website:
     left: "© 2026 Nataliya Trushina"
     right: "Built with [Quarto](https://quarto.org/)"
 
+filters:
+  - asset-versions.lua
+
 format:
   html:
     theme: default
-    css: styles.css
     toc: true
     toc-location: right
     smooth-scroll: true
