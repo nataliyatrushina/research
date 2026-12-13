@@ -1,18 +1,16 @@
 {
-  "scope_note": "This graph currently shows my doctoral work in neurobiology (10 publications). Microbiology and clinical statistics will be added.",
+  "scope_note": "Ten publications from my doctoral research in neurobiology.",
   "further_lab_experience": "Further lab experience: molecular cloning and construct design, cell culture and immunostaining, live-cell imaging, confocal microscopy, spinning-disk microscopy.",
   "views": [
     {
       "id": "topics",
       "label": "Topics",
-      "field": "topics",
-      "colour": "#7F77DD"
+      "field": "topics"
     },
     {
       "id": "methods",
       "label": "Methods (my contribution)",
-      "field": "methods",
-      "colour": "#1D9E75"
+      "field": "methods"
     }
   ],
   "papers": [

@@ -1,6 +1,6 @@
 ---
 title: "Publications"
-description: "Publications grouped by research topic."
+description: "Publications in clinical cardiovascular research, neurobiology and microbiology."
 toc-depth: 3
 ---
 
