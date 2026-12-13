@@ -27,6 +27,12 @@ main :focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
 .navbar { border-bottom: 1px solid var(--line); box-shadow: none; }
 .navbar .navbar-brand { font: 1.22rem var(--serif); }
 .navbar .nav-link { font-size: .92rem; }
+.navbar .navbar-nav .nav-link:is(.active, :hover, :focus-visible),
+.navbar .navbar-brand:is(:hover, :focus-visible),
+.navbar #quarto-search button:is(:hover, :focus-visible) .aa-SubmitIcon {
+  color: var(--green);
+}
+.navbar :is(a,button):focus-visible { outline: 2px solid var(--green); outline-offset: 1px; }
 main :is(h1,h2,h3,h4) {
   font-family: var(--serif);
   font-weight: 400;
@@ -35,7 +41,7 @@ main :is(h1,h2,h3,h4) {
   text-wrap: balance;
 }
 main h2 { border-bottom: 1px solid var(--line); margin-top: 2rem; }
-.navbar .nav-link[href^="https://orcid.org/"] { --profile: url("assets/orcid.svg"); }
+.navbar .nav-link[href^="https://orcid.org/"] { --profile: url("assets/orcid.svg?v=2"); }
 .navbar .nav-link[href^="https://scholar.google.com/"] { --profile: url("assets/scholar.svg"); }
 .navbar .nav-link:is([href^="https://orcid.org/"], [href^="https://scholar.google.com/"]) {
   display: inline-flex;
@@ -46,14 +52,33 @@ main h2 { border-bottom: 1px solid var(--line); margin-top: 2rem; }
   content: "";
   width: 1rem;
   height: 1rem;
-  background: var(--profile) center / contain no-repeat;
-  opacity: .8;
+  background-color: currentColor;
+  -webkit-mask: var(--profile) center / contain no-repeat;
+  mask: var(--profile) center / contain no-repeat;
 }
 @media (min-width: 992px) {
   .navbar .nav-link:is([href^="https://orcid.org/"], [href^="https://scholar.google.com/"]) {
-    font-size: 0;
     gap: 0;
     min-height: 2.5rem;
+  }
+  .navbar .navbar-nav.ms-auto .nav-link { position: relative; }
+  .navbar .navbar-nav.ms-auto .menu-text,
+  .navbar .navbar-nav.ms-auto .bi[aria-label]::after {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    padding: .25rem .55rem;
+    background: var(--ink);
+    color: var(--paper);
+    font: .8rem/1.45 var(--sans);
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .navbar .navbar-nav.ms-auto .bi[aria-label]::after { content: attr(aria-label); }
+  .navbar .navbar-nav.ms-auto .nav-link:is(:hover, :focus-visible) .menu-text:not(:empty),
+  .navbar .navbar-nav.ms-auto .nav-link:is(:hover, :focus-visible) .bi[aria-label]::after {
+    opacity: 1;
   }
 }
 .intro-panel {
