@@ -55,6 +55,7 @@ resources:
     <p>My scientific background began with experimental research in molecular and cellular biology during my university studies, which subsequently led to an interest in evolutionary biology.</p>
     <p>How do yeast cells move sterols between membranes, and how does that transport shape their response to stress?</p>
     <div class="kg" data-src="data/overview.json" data-domain="molecular"></div>
+    <p class="kg-lab">Further lab experience from my master’s thesis: microscopy and flow cytometry.</p>
     <h4 id="molecular-publications">Microbiology publications</h4>
     <p class="publication-context">My research at Lomonosov Moscow State University and during an internship at the Technical University of Munich explored sterol transport and stress tolerance in yeast, as well as bacterial genome sequencing.</p>
 ```

@@ -50,6 +50,15 @@
       "Regurgitation",
       "30-day outcomes",
       "SAPIEN 3"
+    ],
+    "methods": [
+      "Descriptive statistics",
+      "Group comparisons",
+      "Normality testing",
+      "Chi-squared test",
+      "Fisher’s exact test",
+      "t-test",
+      "Mann–Whitney U test"
     ]
   },
   {
@@ -66,6 +75,7 @@
     "methods": [
       "Descriptive statistics",
       "Group comparisons",
+      "Normality testing",
       "Kaplan–Meier estimation",
       "Regression modelling",
       "Paired comparisons",
@@ -87,9 +97,13 @@
     "methods": [
       "Descriptive statistics",
       "Group comparisons",
+      "Normality testing",
       "Kaplan–Meier estimation",
       "Event rates per valve-year",
-      "Fisher’s exact test"
+      "Chi-squared test",
+      "Fisher’s exact test",
+      "t-test",
+      "Mann–Whitney U test"
     ]
   }
 ]
