@@ -112,7 +112,7 @@
     function draw(view) {
       stage.replaceChildren();
       panel.textContent = hint;
-      var colour = view.field === "topics" ? "var(--burgundy)" : "var(--blue)";
+      var colour = view.field === "topics" ? "var(--burgundy)" : "var(--methods)";
       buttons.forEach((b,i) => b.setAttribute("aria-pressed", String(i === active)));
       var cnt = Object.create(null), pairs = Object.create(null);
       papers.forEach(function (p, i) {
@@ -183,6 +183,7 @@
       }
 
       var svg = d3.select(stage).append("svg").attr("viewBox", "0 0 " + W + " " + H)
+        .attr("class", view.field)
         .attr("role", "group").attr("aria-label", view.label + " graph");
       var lk = svg.append("g").selectAll("line").data(links).join("line")
         .attr("stroke", "rgba(0,0,0,.18)").attr("stroke-width", function (d) { return d.w * 1.2; })
@@ -192,8 +193,14 @@
         .attr("transform", function (d) { return "translate(" + d.x + "," + d.y + ")"; });
       nd.attr("tabindex", 0).attr("role", "button").attr("aria-pressed", "false")
         .attr("aria-label", d => d.id + ", " + d.ps.length + " papers");
+      if (view.field === "methods") {
+        // Separate the green code ring from the similarly dark grey fill.
+        nd.filter(d => data.code[d.id]).append("circle")
+          .attr("r", d => r(d) + 2).attr("fill", "var(--paper)")
+          .attr("stroke", CODE_COLOUR).attr("stroke-width", 2);
+      }
       nd.append("circle").attr("r", r).attr("fill", colour)
-        .attr("stroke", function (d) { return data.code[d.id] ? CODE_COLOUR : "none"; }).attr("stroke-width", 2);
+        .attr("stroke", d => view.field === "topics" && data.code[d.id] ? CODE_COLOUR : "none").attr("stroke-width", 2);
       nd.append("text").text(function (d) { return d.id; })
         .attr("x", function (d) { return r(d) + 4; }).attr("y", 4);
 
