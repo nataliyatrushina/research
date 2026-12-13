@@ -1,28 +1,103 @@
 ---
-pagetitle: "Nataliya Trushina | Bioinformatics & Biostatistics"
-description: "Scientific portfolio in bioinformatics, biostatistics, and reproducible research."
+pagetitle: "Scientific portfolio"
+description-meta: "Scientist working across biology, computation and clinical research."
 toc: false
 title-block-style: none
+anchor-sections: false
+filters:
+  - portfolio.lua
 resources:
   - data/knowledge_graph.json
+  - data/overview.json
   - assets/knowledge-graph.js
+  - assets/graph-layout.js
+  - assets/overview.js
   - assets/d3.min.js
 ---
 
-::: {.hero}
-<div class="hero-kicker">Bioinformatics · Biostatistics · Scientific Research</div>
+# Nataliya Trushina
 
-# Turning complex biological data into clear, reproducible evidence.
+```{=html}
+<header class="identity">
+  <p>Scientist working across biology, computation and clinical research.</p>
+  <div class="research-profiles">
+    <a href="https://orcid.org/0000-0001-5653-1239">ORCID</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://scholar.google.com/citations?user=yv2-6VwAAAAJ">Google Scholar</a>
+  </div>
+</header>
 
-<p class="lead">I am a scientist working at the intersection of computational biology, statistics, and biomedical research. I develop rigorous analytical workflows and translate high-dimensional data into interpretable results.</p>
+<section class="updates">
+  <h2>Recent developments</h2>
+```
 
-::: {.hero-actions}
-[Explore projects](projects.qmd){.button-primary}
-[View CV](cv.qmd){.button-secondary}
-:::
+::: {.update-list view="recent"}
 :::
 
 ```{=html}
-<div class="kg" data-src="data/knowledge_graph.json"></div>
+  <a class="archive-link" href="updates.html">View all updates</a>
+</section>
+
+<section class="research" id="research-domains">
+  <noscript><style>.research > section[hidden] { display: block !important; } .research .domains { display: none; }</style></noscript>
+  <h2>Research domains</h2>
+  <div id="overview" aria-hidden="true"></div>
+  <div class="domains" role="group" aria-label="Research domains">
+    <button aria-controls="molecular" aria-pressed="false">Molecular and cellular biology</button>
+    <button aria-controls="neuro" aria-pressed="true">Neurobiology and neurodegeneration</button>
+    <button aria-controls="clinical" aria-pressed="false">Cardiovascular research</button>
+  </div>
+  <p id="scope" hidden>Solid lines connect topics that appear in the same paper. The molecular biology and cardiovascular groups draw on selected publication titles.</p>
+
+  <section id="molecular" hidden>
+    <h3>Molecular and cellular biology</h3>
+    <p>My scientific background began with experimental research in molecular and cellular biology during my university studies, which subsequently led to an interest in evolutionary biology.</p>
+    <p class="pending"><strong>Preliminary topic graph.</strong> Topics are drawn from publication titles. Lines connect topics mentioned in the same title.</p>
+    <div class="kg" data-src="data/overview.json" data-domain="molecular"></div>
+    <h4 id="molecular-publications">Microbiology publications</h4>
+    <p class="publication-context">My research at Lomonosov Moscow State University and during an internship at the Technical University of Munich explored sterol transport and stress tolerance in yeast, as well as bacterial genome sequencing.</p>
+```
+
+::: {.domain-papers}
+{{< include _papers-molecular.qmd >}}
+:::
+
+```{=html}
+  </section>
+
+  <section id="neuro">
+    <h3>Neurobiology and neurodegeneration</h3>
+    <p>My interest in neurobiology grew from a fascination with biological complexity: how molecular interactions give rise to specialised cellular functions, and how these contribute to the emergence of higher-order neuronal organisation.</p>
+    <p>My doctoral research focused on tau biology, cytoskeletal organisation and the molecular mechanisms underlying neurodegeneration.</p>
+    <div class="kg" data-src="data/knowledge_graph.json"></div>
+    <h4 id="neuro-publications">Publications</h4>
+    <p class="publication-context">At Osnabrück University, I combined cell biology, microscopy and bioinformatics to study how tau and the microtubule cytoskeleton shape neuronal function and how this changes in neurodegeneration.</p>
+```
+
+::: {.domain-papers}
+{{< include _papers-neuro.qmd >}}
+:::
+
+```{=html}
+  </section>
+
+  <section id="clinical" hidden>
+    <h3>Cardiovascular research</h3>
+    <p class="pending"><strong>Preliminary topic graph.</strong> Topics are drawn from publication titles. Lines connect topics mentioned in the same title.</p>
+    <div class="kg" data-src="data/overview.json" data-domain="clinical"></div>
+    <h4 id="clinical-publications">Publications</h4>
+    <p class="publication-context">Since 2023 I have worked on the statistical analysis of multicentre registries of transcatheter and surgical aortic valve replacement, together with clinical investigators across Europe.</p>
+```
+
+::: {.domain-papers}
+{{< include _papers-clinical.qmd >}}
+:::
+
+```{=html}
+  </section>
+</section>
+<script src="assets/d3.min.js"></script>
+<script src="assets/graph-layout.js"></script>
+<script src="assets/overview.js"></script>
 <script src="assets/knowledge-graph.js"></script>
 ```

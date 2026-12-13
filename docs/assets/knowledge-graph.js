@@ -1,41 +1,29 @@
 /*
  * Knowledge graph of publications, topics and methods.
  * Usage: <div class="kg" data-src="data/knowledge_graph.json"></div>
- * Requires D3 v7 (loaded automatically from the local copy assets/d3.min.js,
- * v7.8.5, if not present).
+ * Load local D3 and graph-layout.js first.
  */
 (function () {
   "use strict";
 
-  var SELF = document.currentScript && document.currentScript.src;
-  var D3_URL = SELF ? new URL("d3.min.js", SELF).href : "assets/d3.min.js";
-  var CODE_COLOUR = "#D85A30";
+  var CODE_COLOUR = "var(--green)";
   var MOBILE_WIDTH = 600;
 
-  var CSS = [
-    ".kg{font-family:inherit;color:inherit;margin:1.5rem 0}",
-    ".kg-note{font-size:.9rem;opacity:.75;margin:0 0 .75rem}",
-    ".kg-switch{display:flex;gap:8px;margin:0 0 .5rem}",
-    ".kg-switch button{font:inherit;font-size:.85rem;padding:4px 12px;border:1px solid rgba(0,0,0,.2);border-radius:6px;background:transparent;cursor:pointer;color:inherit}",
-    ".kg-switch button.on{background:rgba(0,0,0,.07)}",
-    ".kg-hint{font-size:.8rem;opacity:.65;margin:0 0 .25rem}",
-    ".kg svg{width:100%;height:auto;display:block}",
-    ".kg svg text{font-size:11px;fill:currentColor;pointer-events:none}",
-    ".kg-panel{min-height:80px;font-size:.85rem;margin-top:.5rem}",
-    ".kg-panel h3{font-size:.95rem;font-weight:600;margin:0 0 .5rem}",
-    ".kg-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}",
-    ".kg-card{border:1px solid rgba(0,0,0,.12);border-left:3px solid var(--kg-edge);padding:8px 10px;line-height:1.45}",
-    ".kg-card.kg-code{border-left-color:" + CODE_COLOUR + ";margin-bottom:8px}",
-    ".kg-meta{display:flex;justify-content:space-between;gap:6px;font-size:.75rem;opacity:.75}",
-    ".kg-title{font-size:.85rem;margin-top:4px}",
-    ".kg-title a{text-decoration:none}",
-    ".kg-tag{font-size:.7rem;padding:1px 6px;border-radius:6px;background:#E1F5EE;color:#085041;white-space:nowrap}",
-    ".kg-tag.kg-pp{background:#FAEEDA;color:#633806}",
-    ".kg-lab{font-size:.85rem;opacity:.75;margin-top:1rem;border-top:1px solid rgba(0,0,0,.12);padding-top:.5rem}",
-    ".kg-list{display:flex;flex-wrap:wrap;gap:6px;margin:.25rem 0 .5rem}",
-    ".kg-list button{font:inherit;font-size:.8rem;padding:3px 10px;border:1px solid rgba(0,0,0,.2);border-radius:999px;background:transparent;color:inherit;cursor:pointer}",
-    ".kg-list button.on{background:rgba(0,0,0,.08)}"
-  ].join("\n");
+  function evidenceLink(label, url, host) {
+    try {
+      var parsed = new URL(url);
+      if (parsed.origin === "https://" + host && !parsed.username && !parsed.password) {
+        var a = el("a", null, label);
+        a.href = parsed.href;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        return a;
+      }
+    } catch (_) {
+      // Retain the citation as plain text.
+    }
+    return el("span", null, label);
+  }
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -44,43 +32,19 @@
     return e;
   }
 
-  function loadD3(cb) {
-    if (window.d3) return cb();
-    var s = document.createElement("script");
-    s.src = D3_URL;
-    s.onload = cb;
-    s.onerror = function () {
-      document.querySelectorAll(".kg[data-src]").forEach(function (root) {
-        root.textContent = "The graph could not be loaded.";
-      });
-    };
-    document.head.appendChild(s);
-  }
-
-  function addStyle() {
-    if (document.getElementById("kg-style")) return;
-    var st = document.createElement("style");
-    st.id = "kg-style";
-    st.textContent = CSS;
-    document.head.appendChild(st);
-  }
-
   function paperCard(p, edge) {
     var d = el("div", "kg-card");
     d.style.setProperty("--kg-edge", edge);
     var m = el("div", "kg-meta");
-    m.append(
+    if (p.journal) m.append(
       el("span", null, "Article " + p.position + " · " + p.year + " · " + p.journal),
       el("span", p.access === "preprint" ? "kg-tag kg-pp" : "kg-tag",
          p.access === "preprint" ? "Preprint" : "Open access")
     );
     var t = el("div", "kg-title");
-    var a = el("a", null, p.title);
-    a.href = p.url;
-    a.target = "_blank";
-    a.rel = "noopener";
-    t.append(a);
-    d.append(m, t);
+    t.append(evidenceLink(p.title, p.url, "doi.org"));
+    if (p.journal) d.append(m);
+    d.append(t);
     return d;
   }
 
@@ -90,19 +54,70 @@
     var m = el("div", "kg-meta");
     m.append(el("span", null, "Code · GitHub"));
     var t = el("div", "kg-title");
-    var a = el("a", null, c.name);
-    a.href = c.url;
-    a.target = "_blank";
-    a.rel = "noopener";
-    t.append(a);
+    t.append(evidenceLink(c.name, c.url, "github.com"));
     d.append(m, t, el("div", "kg-meta", c.description));
     return d;
   }
 
+  // Fit text around fixed anchors. Reserve bold widths even when unselected.
+  function placeLabels(nodes) {
+    const context = document.createElement("canvas").getContext("2d");
+    if (!context) return false;
+    context.font = "bold 14px Arial, sans-serif";
+    const width = line => Math.ceil(context.measureText(line).width);
+    const obstacles = nodes.map(n => ({
+      x:n.x, y:n.y, w:2*n.r+8, h:2*n.r+8
+    }));
+    function overlaps(a, b) {
+      return Math.abs(a.x-b.x)*2 < a.w+b.w && Math.abs(a.y-b.y)*2 < a.h+b.h;
+    }
+    const choices = nodes.map(n => {
+      const lines = [];
+      for (const word of n.id.split(" ")) {
+        const last = lines.length - 1;
+        if (last >= 0 && width(lines[last]+" "+word) <= 148) lines[last] += " "+word;
+        else lines.push(word);
+      }
+      const w = Math.max(...lines.map(width))+10, h = lines.length*17+6;
+      const dx = n.r+6+w/2, dy = n.r+6+h/2;
+      const options = [];
+      for (const side of [-1, 1]) {
+        for (const shift of [0, -.25, .25, -.5, .5]) {
+          const x = Math.max(w/2+2, Math.min(758-w/2, n.x+shift*w));
+          options.push({x, y:n.y+side*dy});
+          options.push({x:n.x+side*dx, y:n.y+shift*h});
+        }
+      }
+      const boxes = options.map(p => ({...p, w, h, lines})).filter(b =>
+        b.x-w/2 >= 0 && b.x+w/2 <= 760 && b.y-h/2 >= -24 && b.y+h/2 <= 459 &&
+        !obstacles.some(o => overlaps(b,o)));
+      // Prefer centred labels on the outside of the network.
+      const score = b => Math.hypot(b.x-n.x,b.y-n.y) - .18*Math.hypot(b.x-380,b.y-217);
+      return {n, boxes:boxes.sort((a,b) => score(a)-score(b))};
+    });
+
+    // Place the most constrained label first and prune blocked alternatives.
+    let budget = 500;
+    function fit(remaining) {
+      if (!remaining.length) return true;
+      remaining.sort((a,b) => a.boxes.length-b.boxes.length);
+      const [{n, boxes}, ...rest] = remaining;
+      for (const box of boxes) {
+        if (--budget < 0) return false;
+        n.label = box;
+        if (fit(rest.map(other => ({
+          n:other.n, boxes:other.boxes.filter(b => !overlaps(b,box))
+        })))) return true;
+      }
+      return false;
+    }
+    return fit(choices);
+  }
+
   function build(root, data) {
     var d3 = window.d3;
+    if (!d3) throw Error("Missing D3");
     root.replaceChildren();
-    root.append(el("p", "kg-note", data.scope_note));
 
     var sw = el("div", "kg-switch");
     var buttons = data.views.map(function (v, i) {
@@ -111,25 +126,43 @@
       sw.append(b);
       return b;
     });
-    root.append(sw);
+    if (buttons.length > 1) root.append(sw);
 
     var mobile = root.clientWidth < MOBILE_WIDTH;
-    root.append(el("p", "kg-hint", mobile
-      ? "Tap a topic to see its papers."
-      : "Circle size: number of papers. Line thickness: shared papers. Hover over a node; click to keep its papers open."));
+    var help = el("p", "kg-hint");
+    root.append(help);
+    function updateHelp(listMode) {
+      help.textContent = listMode
+      ? (buttons.length > 1 ? "Select a topic or method to see its papers." : "Select a topic to see its papers.")
+      : "Circle size: number of papers. Line thickness: shared papers. Hover or focus to explore. Click or press Enter to pin or release a selection.";
+    }
 
     var stage = el("div");
     var panel = el("div", "kg-panel");
     root.append(stage, panel);
-    root.append(el("div", "kg-lab", data.further_lab_experience));
+    if (data.further_lab_experience) root.append(el("div", "kg-lab", data.further_lab_experience));
 
-    var papers = data.papers.slice().sort(function (a, b) { return a.position - b.position; });
-    var hint = mobile ? "" : "Hover over a node to see its papers.";
+    // Use the rendered catalogue as the authoritative source of article titles.
+    const catalogue = new Map();
+    for (const link of root.parentElement.querySelectorAll(".publication a")) {
+      catalogue.set(link.getAttribute("href"), {
+        title: link.textContent,
+        year: link.getAttribute("data-year"),
+        journal: link.getAttribute("data-journal"),
+        access: link.getAttribute("data-access")
+      });
+    }
+    const papers = data.papers.map(p => {
+      const url = "https://doi.org/" + p.doi;
+      return {...p, url, title:p.doi, ...catalogue.get(url)};
+    });
+    var hint = "";
+    var active = 0;
 
     function showPanel(id, ps, edge) {
       panel.replaceChildren();
       panel.append(el("h3", null, id + " · " + ps.length + (ps.length === 1 ? " paper" : " papers")));
-      (data.code[id] || []).forEach(function (c) { panel.append(codeCard(c)); });
+      (data.code?.[id] || []).forEach(function (c) { panel.append(codeCard(c)); });
       var cards = el("div", "kg-cards");
       ps.forEach(function (i) { cards.append(paperCard(papers[i], edge)); });
       panel.append(cards);
@@ -138,27 +171,24 @@
     function draw(view) {
       stage.replaceChildren();
       panel.textContent = hint;
-      var colour = view.colour;
-      var cnt = {}, pairs = {};
-      papers.forEach(function (p, i) {
-        var t = p[view.field];
-        t.forEach(function (a) { (cnt[a] = cnt[a] || []).push(i); });
-        for (var a = 0; a < t.length; a++)
-          for (var b = a + 1; b < t.length; b++) {
-            var k = [t[a], t[b]].sort().join("|");
-            pairs[k] = (pairs[k] || 0) + 1;
-          }
-      });
-      var nodes = Object.keys(cnt).map(function (id) { return { id: id, ps: cnt[id] }; });
-
-      if (mobile) {
+      var colour = view.field === "topics" ? "var(--tone, var(--green))" : "var(--methods)";
+      buttons.forEach((b,i) => b.setAttribute("aria-pressed", String(i === active)));
+      const layout = data.layout(view.field);
+      // A single uniform expansion preserves the overview's angles and distances.
+      const nodes = layout.nodes.map(n => ({
+        id:n.id, ps:n.ps, x:65+2.3*n.x, y:62+2.3*n.y, r:1.6*n.radius
+      }));
+      const listMode = mobile || !nodes.length || !placeLabels(nodes);
+      updateHelp(listMode);
+      if (listMode) {
         var list = el("div", "kg-list");
         nodes.sort(function (a, b) { return b.ps.length - a.ps.length; }).forEach(function (n) {
           var b = el("button", null, n.id + " (" + n.ps.length + ")");
           b.type = "button";
+          b.setAttribute("aria-pressed", "false");
           b.onclick = function () {
-            list.querySelectorAll("button").forEach(function (x) { x.classList.remove("on"); });
-            b.classList.add("on");
+            list.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+            b.setAttribute("aria-pressed", "true");
             showPanel(n.id, n.ps, colour);
           };
           list.append(b);
@@ -167,57 +197,36 @@
         return;
       }
 
-      var W = 760, H = 560;
-      var links = Object.keys(pairs).map(function (k) {
-        var s = k.split("|");
-        return { source: s[0], target: s[1], w: pairs[k] };
-      });
-      var r = function (d) { return 6 + d.ps.length * 2.5; };
-
-      var sim = d3.forceSimulation(nodes)
-        .force("link", d3.forceLink(links).id(function (d) { return d.id; }).distance(125).strength(0.25))
-        .force("charge", d3.forceManyBody().strength(-450))
-        .force("center", d3.forceCenter(W / 2 - 60, H / 2))
-        .force("col", d3.forceCollide(function (d) { return r(d) + 14; }))
-        .stop();
-      function box(d) {
-        var h = Math.max(r(d), 9);
-        return { x0: d.x - r(d) - 4, x1: d.x + r(d) + 8 + d.id.length * 6.3, y0: d.y - h - 3, y1: d.y + h + 3 };
-      }
-      function separateLabels() {
-        for (var a = 0; a < nodes.length; a++)
-          for (var b = a + 1; b < nodes.length; b++) {
-            var A = box(nodes[a]), B = box(nodes[b]);
-            var ox = Math.min(A.x1, B.x1) - Math.max(A.x0, B.x0);
-            var oy = Math.min(A.y1, B.y1) - Math.max(A.y0, B.y0);
-            if (ox > 0 && oy > 0) {
-              var push = oy / 2 + 0.5, up = nodes[a].y <= nodes[b].y ? -1 : 1;
-              nodes[a].y += up * push;
-              nodes[b].y -= up * push;
-            }
-          }
-      }
-      for (var i = 0; i < 300; i++) {
-        sim.tick();
-        if (i > 150) separateLabels();
-        nodes.forEach(function (d) {
-          d.x = Math.max(25, Math.min(W - 7 * d.id.length - r(d) - 10, d.x));
-          d.y = Math.max(25, Math.min(H - 25, d.y));
-        });
-      }
-
-      var svg = d3.select(stage).append("svg").attr("viewBox", "0 0 " + W + " " + H)
-        .attr("role", "img").attr("aria-label", view.label + " graph");
-      var lk = svg.append("g").selectAll("line").data(links).join("line")
-        .attr("stroke", "rgba(0,0,0,.18)").attr("stroke-width", function (d) { return d.w * 1.2; })
-        .attr("x1", function (d) { return d.source.x; }).attr("y1", function (d) { return d.source.y; })
-        .attr("x2", function (d) { return d.target.x; }).attr("y2", function (d) { return d.target.y; });
+      const top = Math.min(...nodes.map(n => Math.min(n.y-n.r-5,n.label.y-n.label.h/2)))-3;
+      const bottom = Math.max(...nodes.map(n => Math.max(n.y+n.r+5,n.label.y+n.label.h/2)))+3;
+      const svg = d3.select(stage).append("svg").attr("viewBox", "0 "+top+" 760 "+(bottom-top))
+        .attr("class", view.field)
+        .attr("role", "group").attr("aria-label", view.label + " graph");
+      const index = new Map(nodes.map(n => [n.id,n]));
+      const links = layout.links.map(l => ({
+        source:index.get(l.source.id), target:index.get(l.target.id), w:l.w
+      }));
+      const lk = window.ResearchGraph.edges(svg, links);
+      const r = n => n.r;
       var nd = svg.append("g").selectAll("g").data(nodes).join("g").style("cursor", "pointer")
         .attr("transform", function (d) { return "translate(" + d.x + "," + d.y + ")"; });
+      nd.attr("tabindex", 0).attr("role", "button").attr("aria-pressed", "false")
+        .attr("aria-label", d => d.id + ", " + d.ps.length + " papers");
+      if (view.field === "methods") {
+        // Separate the green code ring from the similarly dark grey fill.
+        nd.filter(d => data.code?.[d.id]).append("circle")
+          .attr("r", d => r(d) + 2).attr("fill", "var(--paper)")
+          .attr("stroke", CODE_COLOUR).attr("stroke-width", 2);
+      }
       nd.append("circle").attr("r", r).attr("fill", colour)
-        .attr("stroke", function (d) { return data.code[d.id] ? CODE_COLOUR : "none"; }).attr("stroke-width", 2);
-      nd.append("text").text(function (d) { return d.id; })
-        .attr("x", function (d) { return r(d) + 4; }).attr("y", 4);
+        .attr("stroke", d => view.field === "topics" && data.code?.[d.id] ? CODE_COLOUR : "none").attr("stroke-width", 2);
+      nd.append("text").attr("text-anchor","middle").each(function (n) {
+        const text = d3.select(this), label = n.label;
+        label.lines.forEach((line,i) => {
+          text.append("tspan").attr("x",label.x-n.x)
+            .attr("y",label.y-n.y+5+(i-(label.lines.length-1)/2)*17).text(line);
+        });
+      });
 
       var pinned = null;
       function show(d) {
@@ -235,11 +244,20 @@
         lk.style("opacity", 1);
         panel.textContent = hint;
       }
-      nd.on("mouseenter", function (e, d) { if (!pinned) show(d); })
+      nd.on("focus", function (e, d) { if (!pinned) show(d); })
+        .on("blur", function () { if (!pinned) reset(); })
+        .on("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            d3.select(this).dispatch("click");
+          }
+        })
+        .on("mouseenter", function (e, d) { if (!pinned) show(d); })
         .on("mouseleave", function () { if (!pinned) reset(); })
         .on("click", function (e, d) {
           if (pinned === d.id) { pinned = null; reset(); }
           else { pinned = d.id; show(d); }
+          nd.attr("aria-pressed", n => String(n.id === pinned));
         });
     }
 
@@ -247,18 +265,24 @@
       b.onclick = function () {
         buttons.forEach(function (x) { x.classList.remove("on"); });
         b.classList.add("on");
+        active = i;
         draw(data.views[i]);
       };
     });
     draw(data.views[0]);
+    if (window.ResizeObserver) {
+      new ResizeObserver(() => {
+        if (!root.clientWidth || mobile === (root.clientWidth < MOBILE_WIDTH)) return;
+        mobile = !mobile;
+        draw(data.views[active]);
+      }).observe(root);
+    }
   }
 
   function init() {
-    addStyle();
     document.querySelectorAll(".kg[data-src]").forEach(function (root) {
-      fetch(root.getAttribute("data-src"))
-        .then(function (r) { return r.json(); })
-        .then(function (data) { loadD3(function () { build(root, data); }); })
+      window.ResearchGraph.load(root.getAttribute("data-src"), root.getAttribute("data-domain"))
+        .then(function (data) { build(root, data); })
         .catch(function () { root.textContent = "The graph could not be loaded."; });
     });
   }

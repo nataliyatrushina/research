@@ -1,5 +1,6 @@
 ---
 title: "Projects"
+description: "Phosphoproteomics of neuronal stress and BioSketchMapper."
 ---
 
 ## Phosphoproteomics of neuronal stress

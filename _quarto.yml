@@ -1,24 +1,27 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - cv.qmd
+    - index.qmd
+    - projects.qmd
+    - updates.qmd
 
 website:
   title: "Nataliya Trushina"
-  description: "Portfolio in bioinformatics, biostatistics, and scientific research"
+  description: "Scientist working across biology, computation and clinical research."
   site-url: "https://nataliyatrushina.github.io/research/"
   repo-url: "https://github.com/nataliyatrushina/research"
   repo-actions: [source]
   navbar:
-    background: "#ffffff"
-    foreground: "#183642"
+    background: "#FAF9F6"
+    foreground: "#25232D"
     pinned: true
     left:
       - href: index.qmd
         text: Home
       - href: projects.qmd
         text: Projects
-      - href: publications.qmd
-        text: Publications
       - href: cv.qmd
         text: CV
     right:
@@ -34,7 +37,7 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme: default
     css: styles.css
     toc: true
     toc-location: right

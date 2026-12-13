@@ -1,0 +1,25 @@
+### Evolution of tau and the neuronal cytoskeleton
+
+How tau and other microtubule-related proteins evolved, and what this tells us about their roles in healthy and diseased neurons.
+
+::: {.paper-list group="tau"}
+:::
+
+### Quantitative imaging of microtubules and axonal transport
+
+Live-cell, super-resolution and lattice light-sheet microscopy, combined with quantitative image analysis of microtubule organisation and intracellular transport.
+
+::: {.paper-list group="imaging"}
+:::
+
+#### Science communication
+
+::: {.paper-list group="communication"}
+:::
+
+### Stress signalling and phosphoproteomics
+
+Mass spectrometry and live-cell approaches to how cellular stress changes protein phosphorylation and the organisation of the cytoskeleton.
+
+::: {.paper-list group="stress"}
+:::

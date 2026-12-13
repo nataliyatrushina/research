@@ -1,0 +1,8 @@
+[
+  {"domain":"molecular","doi":"10.3389/fmicb.2020.00038","topics":["Yeast","LAM genes","Environmental stress tolerance","Azole sensitivity"]},
+  {"domain":"molecular","doi":"10.1134/s0006297919040023","topics":["Yeast","Ergosterol turnover","Biosynthesis","Transport"]},
+  {"domain":"molecular","doi":"10.1128/genomea.01493-17","topics":["Bacterial genome sequencing","Herbivorax saccincola","Cellulose degradation"]},
+  {"domain":"clinical","doi":"10.4244/eij-d-25-01268","topics":["Redo-TAVI","SAPIEN 3","Early outcomes"]},
+  {"domain":"clinical","doi":"10.1093/icvts/ivag056","topics":["Aortic valve replacement","Bioprosthesis","Three-year outcomes","Surgical replacement"]},
+  {"domain":"clinical","doi":"10.1093/icvts/ivag208","topics":["Aortic valve replacement","Bioprosthesis","Three-year outcomes","Patients under 60"]}
+]
