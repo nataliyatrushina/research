@@ -35,7 +35,6 @@ main :is(h1,h2,h3,h4) {
   text-wrap: balance;
 }
 main h2 { border-bottom: 1px solid var(--line); margin-top: 2rem; }
-body:has(.identity) .navbar-brand-container { display: none; }
 .navbar .nav-link[href^="https://orcid.org/"] { --profile: url("assets/orcid.svg"); }
 .navbar .nav-link[href^="https://scholar.google.com/"] { --profile: url("assets/scholar.svg"); }
 .navbar .nav-link:is([href^="https://orcid.org/"], [href^="https://scholar.google.com/"]) {
@@ -68,8 +67,8 @@ body:has(.identity) .navbar-brand-container { display: none; }
 }
 .identity { margin: 0 0 1.7rem; }
 main:has(.identity) #title-block-header:empty { display: none; }
-main:has(.identity) h1 { font-family: var(--serif); font-weight: 400; margin: 0; font-size: clamp(2.1rem,5vw,3.1rem); line-height: 1.15; }
-.identity p { margin: .45rem 0 0; font-size: 1.1rem; }
+.intro-panel > h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.identity p { margin: 0; font-size: 1.1rem; }
 .updates h2, #research-domains h2 { font-size: 1.45rem; padding-bottom: .4rem; }
 .updates p { display: grid; grid-template-columns: var(--date-width, 7em) 1fr; gap: .7em; font-size: .91rem; margin: .5rem 0; }
 .archive-link { display: inline-block; margin-top: .25rem; font-size: .86rem; }

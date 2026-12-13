@@ -17,7 +17,7 @@ resources:
 
 :::: {.intro-panel}
 
-# Nataliya Trushina
+# Scientific portfolio {#nataliya-trushina}
 
 ```{=html}
 <header class="identity">
