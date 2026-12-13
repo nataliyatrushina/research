@@ -6,3 +6,9 @@ Thumbs.db
 
 
 **/*.quarto_ipynb
+
+
+# Private agent management
+/AGENTS.md
+/SETUP_README.md
+/management/
