@@ -3,6 +3,7 @@
     "groups": [
       "valves"
     ],
+    "role": "Co-author",
     "doi": "10.4244/eij-d-25-01268",
     "authors": "Tarantini G, Nai Fovino L, Alvarez Covarrubias HA, et al.",
     "title": "Early outcomes of redo-TAVI with the SAPIEN 3 platform: the prospective, multicentre ReTAVI registry",
@@ -14,6 +15,7 @@
     "groups": [
       "valves"
     ],
+    "role": "Co-author",
     "doi": "10.1093/icvts/ivag056",
     "authors": "Bakhtiary F, Benedikt P, Bonaros N, et al.",
     "title": "Three-year outcomes after surgical aortic valve replacement with a bioprosthetic valve from the multi-centre IMPACT registry",
@@ -25,6 +27,7 @@
     "groups": [
       "valves"
     ],
+    "role": "Co-author",
     "doi": "10.1093/icvts/ivag208",
     "authors": "De Paulis R, Roussel JC, Borger M, et al.",
     "title": "Bioprosthetic aortic valve replacement in patients under 60 years: 3-year safety results from the INDURE registry",
@@ -246,6 +249,7 @@
     "groups": [
       "microbiology"
     ],
+    "role": "Co-author",
     "doi": "10.3389/fmicb.2020.00038",
     "authors": "Sokolov SS, Vorobeva MA, Smirnova AI, … **Trushina NI**, et al.",
     "title": "LAM genes contribute to environmental stress tolerance but sensibilize yeast cells to azoles",
@@ -257,6 +261,7 @@
     "groups": [
       "microbiology"
     ],
+    "role": "Co-author",
     "doi": "10.1134/s0006297919040023",
     "authors": "Sokolov SS, **Trushina NI**, Severin FF, Knorre DA.",
     "title": "Ergosterol turnover in yeast: an interplay between biosynthesis and transport",
@@ -268,6 +273,7 @@
     "groups": [
       "microbiology"
     ],
+    "role": "Co-author",
     "doi": "10.1128/genomea.01493-17",
     "authors": "Pechtl A, Rückert C, Maus I, … **Trushina N**, et al.",
     "title": "Complete genome sequence of the novel cellulolytic, anaerobic, thermophilic bacterium *Herbivorax saccincola* type strain GGR1, isolated from a lab scale biogas reactor as established by Illumina and Nanopore MinION sequencing",

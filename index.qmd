@@ -53,7 +53,7 @@ resources:
   <section id="molecular" hidden>
     <h3>Molecular and cellular biology</h3>
     <p>My scientific background began with experimental research in molecular and cellular biology during my university studies, which subsequently led to an interest in evolutionary biology.</p>
-    <p class="pending"><strong>Preliminary topic graph.</strong> Topics are drawn from publication titles. Lines connect topics mentioned in the same title.</p>
+    <p>How do yeast cells move sterols between membranes, and how does that transport shape their response to stress?</p>
     <div class="kg" data-src="data/overview.json" data-domain="molecular"></div>
     <h4 id="molecular-publications">Microbiology publications</h4>
     <p class="publication-context">My research at Lomonosov Moscow State University and during an internship at the Technical University of Munich explored sterol transport and stress tolerance in yeast, as well as bacterial genome sequencing.</p>
@@ -84,7 +84,7 @@ resources:
 
   <section id="clinical" hidden>
     <h3>Cardiovascular research</h3>
-    <p class="pending"><strong>Preliminary topic graph.</strong> Topics are drawn from publication titles. Lines connect topics mentioned in the same title.</p>
+    <p>How long do bioprosthetic aortic valves retain their function, and what happens when a failing transcatheter valve is replaced?</p>
     <div class="kg" data-src="data/overview.json" data-domain="clinical"></div>
     <h4 id="clinical-publications">Publications</h4>
     <p class="publication-context">Since 2023 I have worked on the statistical analysis of multicentre registries of transcatheter and surgical aortic valve replacement, together with clinical investigators across Europe.</p>

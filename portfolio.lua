@@ -32,10 +32,11 @@ local function citation(p)
   return block:walk({Link = function(link)
     assert(link.target:match("^https://doi%.org/") or link.target:match("^https://github%.com/"),
       "Unapproved citation URL")
-    if p.access then
+    if p.access or p.role then
       link.attributes["data-journal"] = p.abbreviation or p.journal
       link.attributes["data-year"] = p.published:sub(1,4)
-      link.attributes["data-access"] = p.access
+      if p.access then link.attributes["data-access"] = p.access end
+      if p.role then link.attributes["data-role"] = p.role end
     end
     return link
   end})

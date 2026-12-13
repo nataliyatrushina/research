@@ -66,7 +66,11 @@ window.ResearchGraph = (() => {
       domains.set(key, sources.get(src).then(data => {
         if (!Array.isArray(data)) return prepare(data);
         const papers = data.filter(p => p.domain === domain);
-        return prepare({papers, views:[{field:"topics", label:"Topics"}]});
+        const views = [{field:"topics", label:"Topics"}];
+        if (papers.some(p => p.methods?.length)) {
+          views.push({field:"methods", label:"Methods (my contribution)"});
+        }
+        return prepare({papers, views});
       }));
     }
     return domains.get(key);

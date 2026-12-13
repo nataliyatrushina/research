@@ -36,7 +36,8 @@
     var d = el("div", "kg-card");
     d.style.setProperty("--kg-edge", edge);
     var m = el("div", "kg-meta");
-    if (p.journal) m.append(
+    if (p.role) m.append(el("span", null, [p.role, p.year, p.journal].join(" · ")));
+    else if (p.journal) m.append(
       el("span", null, "Article " + p.position + " · " + p.year + " · " + p.journal),
       el("span", p.access === "preprint" ? "kg-tag kg-pp" : "kg-tag",
          p.access === "preprint" ? "Preprint" : "Open access")
@@ -149,6 +150,7 @@
         title: link.textContent,
         year: link.getAttribute("data-year"),
         journal: link.getAttribute("data-journal"),
+        role: link.getAttribute("data-role"),
         access: link.getAttribute("data-access")
       });
     }
