@@ -69,8 +69,18 @@ main:has(.identity) h1 { font-family: var(--serif); font-weight: 400; margin: cl
 .kg button { padding: .45em .7em; border: 1px solid var(--muted); font-size: .9rem; }
 .kg button[aria-pressed="true"], .kg button:hover { background: var(--ink); color: var(--paper); }
 .kg svg text { font: 11px Arial,sans-serif; fill: var(--ink); }
+.kg svg.topics { --selection: var(--burgundy); }
 .kg svg.methods { --selection: var(--methods); }
-.kg svg [role="button"]:is(:focus-visible,[aria-pressed="true"]) { opacity: 1 !important; outline: 2px solid var(--selection, var(--blue)); outline-offset: 3px; }
+.kg svg [role="button"]:is(:focus-visible,[aria-pressed="true"]) {
+  opacity: 1 !important;
+  outline: none;
+}
+.kg svg [role="button"]:is(:focus-visible,[aria-pressed="true"]) text,
+.kg svg:not(:has([aria-pressed="true"])) [role="button"]:hover text {
+  fill: var(--selection);
+  font-weight: 700;
+}
+.kg svg [role="button"]:focus-visible text { text-decoration: underline; }
 .kg-panel h3 { font: 600 1rem var(--sans); }
 .kg-card { padding: .3rem .8rem; margin: .7rem 0; border-left: 3px solid var(--kg-edge); }
 .kg-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem; }
