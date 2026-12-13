@@ -2,6 +2,8 @@
 title: "Publications"
 description: "Publications in clinical cardiovascular research, neurobiology and microbiology."
 toc-depth: 3
+filters:
+  - portfolio.lua
 ---
 
 ## Clinical cardiovascular research

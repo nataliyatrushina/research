@@ -4,6 +4,8 @@ description-meta: "Scientist working across biology, computation and clinical re
 toc: false
 title-block-style: none
 anchor-sections: false
+filters:
+  - portfolio.lua
 resources:
   - data/knowledge_graph.json
   - data/overview.json
@@ -22,9 +24,13 @@ resources:
 
 <section class="updates">
   <h2>Recent developments</h2>
-  <p><time datetime="2026-12">Dec 2026</time> <span>Exploring agentic development and its applications in scientific computing, using <a href="#research-domains">this website</a> as an experimental project.</span></p>
-  <p><time datetime="2026-07">Jul 2026</time> <span>What do <a href="https://doi.org/10.1093/icvts/ivag208">three years of follow-up</a> tell us about the safety of bioprosthetic aortic valves in people under 60?</span></p>
-  <p><time datetime="2026-03">Mar 2026</time> <span>Looking beyond microtubules to understand <a href="https://doi.org/10.1038/s41398-026-03947-1">the roles of tau</a> in healthy neurons and in neurodegenerative disease.</span></p>
+```
+
+::: {.update-list view="recent"}
+:::
+
+```{=html}
+  <a class="archive-link" href="updates.html">View all updates</a>
 </section>
 
 <section class="research" id="research-domains">

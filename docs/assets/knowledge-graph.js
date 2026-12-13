@@ -143,14 +143,18 @@
     if (data.further_lab_experience) root.append(el("div", "kg-lab", data.further_lab_experience));
 
     // Use the rendered catalogue as the authoritative source of article titles.
-    const titles = new Map();
+    const catalogue = new Map();
     for (const link of root.parentElement.querySelectorAll(".publication a")) {
-      titles.set(link.getAttribute("href"), link.textContent);
+      catalogue.set(link.getAttribute("href"), {
+        title: link.textContent,
+        year: link.getAttribute("data-year"),
+        journal: link.getAttribute("data-journal"),
+        access: link.getAttribute("data-access")
+      });
     }
     const papers = data.papers.map(p => {
-      if (p.title) return p;
       const url = "https://doi.org/" + p.doi;
-      return {...p, url, title:titles.get(url) || p.doi};
+      return {...p, url, title:p.doi, ...catalogue.get(url)};
     });
     var hint = "";
     var active = 0;

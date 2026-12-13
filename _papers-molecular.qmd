@@ -1,11 +1,2 @@
-::: {.publication}
-Sokolov SS, Vorobeva MA, Smirnova AI, … **Trushina NI**, et al. [LAM genes contribute to environmental stress tolerance but sensibilize yeast cells to azoles](https://doi.org/10.3389/fmicb.2020.00038). *Frontiers in Microbiology*. 2020;11:38.
-:::
-
-::: {.publication}
-Sokolov SS, **Trushina NI**, Severin FF, Knorre DA. [Ergosterol turnover in yeast: an interplay between biosynthesis and transport](https://doi.org/10.1134/s0006297919040023). *Biochemistry (Moscow)*. 2019;84(4):346–357.
-:::
-
-::: {.publication}
-Pechtl A, Rückert C, Maus I, … **Trushina N**, et al. [Complete genome sequence of the novel cellulolytic, anaerobic, thermophilic bacterium *Herbivorax saccincola* type strain GGR1, isolated from a lab scale biogas reactor as established by Illumina and Nanopore MinION sequencing](https://doi.org/10.1128/genomea.01493-17). *Genome Announcements*. 2018;6(6).
+::: {.paper-list group="microbiology"}
 :::

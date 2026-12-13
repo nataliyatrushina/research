@@ -6,6 +6,7 @@ project:
     - index.qmd
     - projects.qmd
     - publications.qmd
+    - updates.qmd
 
 website:
   title: "Nataliya Trushina"

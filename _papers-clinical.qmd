@@ -1,17 +1,7 @@
-::: {.publication}
-Tarantini G, Nai Fovino L, Alvarez Covarrubias HA, et al. [Early outcomes of redo-TAVI with the SAPIEN 3 platform: the prospective, multicentre ReTAVI registry](https://doi.org/10.4244/eij-d-25-01268). *EuroIntervention*. 2026;22(11):e629–e641.
-:::
-
-::: {.publication}
-Bakhtiary F, Benedikt P, Bonaros N, et al. [Three-year outcomes after surgical aortic valve replacement with a bioprosthetic valve from the multi-centre IMPACT registry](https://doi.org/10.1093/icvts/ivag056). *Interdisciplinary CardioVascular and Thoracic Surgery*. 2026;41(3):ivag056.
-:::
-
-::: {.publication}
-De Paulis R, Roussel JC, Borger M, et al. [Bioprosthetic aortic valve replacement in patients under 60 years: 3-year safety results from the INDURE registry](https://doi.org/10.1093/icvts/ivag208). *Interdisciplinary CardioVascular and Thoracic Surgery*. 2026:ivag208.
+::: {.paper-list group="valves"}
 :::
 
 #### Conference abstracts
 
-- Tarantini G, Nai Fovino L, Joner M, et al. [Stenotic vs. regurgitant failure of transcatheter valves: impact on redo-TAVR outcomes in the ReTAVI registry (TCT-1523)](https://doi.org/10.1016/j.jacc.2026.09.1803). *Journal of the American College of Cardiology*. 2026;88(18 Suppl):B642.
-- Bakhtiary F, Eghbalzadeh K, Benedikt P, et al. [5-year outcomes from the IMPACT registry: early look at preliminary closing phase data on bioprosthetic surgical aortic valve replacement](https://doi.org/10.1055/s-0046-1817331). *The Thoracic and Cardiovascular Surgeon*. 2026;74(S01):DGTHG-KV69.
-- Tarantini G, Nai Fovino L, Alvarez Covarrubias H, et al. [ReTAVI registry: early outcomes of redo-TAVI with SAPIEN platform in a real-world prospective cohort (TCT-1221)](https://doi.org/10.1016/j.jacc.2025.09.1446). *Journal of the American College of Cardiology*. 2025;86(17 Suppl):B524–B525.
+::: {.paper-list group="abstracts"}
+:::

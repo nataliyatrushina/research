@@ -1,0 +1,23 @@
+[
+  {
+    "date": "2026-12",
+    "target": "#research-domains",
+    "text": "Exploring agentic development and its applications in scientific computing, using [this website] as an experimental project."
+  },
+  {
+    "doi": "10.1093/icvts/ivag208",
+    "text": "What do [three years of follow-up] tell us about the safety of bioprosthetic aortic valves in people under 60?"
+  },
+  {
+    "doi": "10.1038/s41398-026-03947-1",
+    "text": "Looking beyond microtubules to understand [the roles of tau] in healthy neurons and in neurodegenerative disease."
+  },
+  {
+    "doi": "10.1016/j.redox.2025.103626",
+    "text": "How does [redox signalling] change the organisation of microtubules in axons and the phosphorylation of proteins that regulate them?"
+  },
+  {
+    "doi": "10.1038/s41467-024-45851-6",
+    "text": "Using [live-cell imaging] to investigate whether a drug candidate can restore the interaction between tau and microtubules in a model of tauopathy."
+  }
+]

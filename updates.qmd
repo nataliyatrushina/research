@@ -1,0 +1,13 @@
+---
+title: "Updates"
+description-meta: "Scientific interests, publications and independent projects, in reverse chronological order."
+toc: false
+anchor-sections: false
+filters:
+  - portfolio.lua
+---
+
+:::: {.updates .archive}
+::: {.update-list view="archive"}
+:::
+::::

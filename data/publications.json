@@ -1,0 +1,278 @@
+[
+  {
+    "groups": [
+      "valves"
+    ],
+    "doi": "10.4244/eij-d-25-01268",
+    "authors": "Tarantini G, Nai Fovino L, Alvarez Covarrubias HA, et al.",
+    "title": "Early outcomes of redo-TAVI with the SAPIEN 3 platform: the prospective, multicentre ReTAVI registry",
+    "journal": "EuroIntervention",
+    "published": "2026",
+    "details": ";22(11):e629–e641."
+  },
+  {
+    "groups": [
+      "valves"
+    ],
+    "doi": "10.1093/icvts/ivag056",
+    "authors": "Bakhtiary F, Benedikt P, Bonaros N, et al.",
+    "title": "Three-year outcomes after surgical aortic valve replacement with a bioprosthetic valve from the multi-centre IMPACT registry",
+    "journal": "Interdisciplinary CardioVascular and Thoracic Surgery",
+    "published": "2026",
+    "details": ";41(3):ivag056."
+  },
+  {
+    "groups": [
+      "valves"
+    ],
+    "doi": "10.1093/icvts/ivag208",
+    "authors": "De Paulis R, Roussel JC, Borger M, et al.",
+    "title": "Bioprosthetic aortic valve replacement in patients under 60 years: 3-year safety results from the INDURE registry",
+    "journal": "Interdisciplinary CardioVascular and Thoracic Surgery",
+    "published": "2026-07",
+    "details": ":ivag208."
+  },
+  {
+    "groups": [
+      "abstracts"
+    ],
+    "doi": "10.1016/j.jacc.2026.09.1803",
+    "authors": "Tarantini G, Nai Fovino L, Joner M, et al.",
+    "title": "Stenotic vs. regurgitant failure of transcatheter valves: impact on redo-TAVR outcomes in the ReTAVI registry (TCT-1523)",
+    "journal": "Journal of the American College of Cardiology",
+    "published": "2026",
+    "details": ";88(18 Suppl):B642."
+  },
+  {
+    "groups": [
+      "abstracts"
+    ],
+    "doi": "10.1055/s-0046-1817331",
+    "authors": "Bakhtiary F, Eghbalzadeh K, Benedikt P, et al.",
+    "title": "5-year outcomes from the IMPACT registry: early look at preliminary closing phase data on bioprosthetic surgical aortic valve replacement",
+    "journal": "The Thoracic and Cardiovascular Surgeon",
+    "published": "2026",
+    "details": ";74(S01):DGTHG-KV69."
+  },
+  {
+    "groups": [
+      "abstracts"
+    ],
+    "doi": "10.1016/j.jacc.2025.09.1446",
+    "authors": "Tarantini G, Nai Fovino L, Alvarez Covarrubias H, et al.",
+    "title": "ReTAVI registry: early outcomes of redo-TAVI with SAPIEN platform in a real-world prospective cohort (TCT-1221)",
+    "journal": "Journal of the American College of Cardiology",
+    "published": "2025",
+    "details": ";86(17 Suppl):B524–B525."
+  },
+  {
+    "groups": [
+      "tau"
+    ],
+    "doi": "10.1038/s41398-026-03947-1",
+    "authors": "Bakota L, Tulva K, **Trushina NI**, Brandt R.",
+    "title": "Beyond microtubule regulation: the multifaceted roles of tau in neuronal function and dysfunction",
+    "journal": "Translational Psychiatry",
+    "published": "2026-03",
+    "details": ".",
+    "abbreviation": "Transl Psychiatry",
+    "access": "open",
+    "accepted": "2026-03-06"
+  },
+  {
+    "groups": [
+      "tau"
+    ],
+    "doi": "10.3389/fneur.2020.590059",
+    "authors": "Brandt R, **Trushina NI**, Bakota L.",
+    "title": "Much more than a cytoskeletal protein: physiological and pathological functions of the non-microtubule binding region of tau",
+    "journal": "Frontiers in Neurology",
+    "published": "2020-10-19",
+    "details": ";11:590059.",
+    "abbreviation": "Front Neurol",
+    "access": "open",
+    "dateType": "Published"
+  },
+  {
+    "groups": [
+      "tau"
+    ],
+    "doi": "10.3389/fnagi.2019.00256",
+    "authors": "**Trushina NI**, Bakota L, Mulkidjanian AY, Brandt R.",
+    "title": "The evolution of tau phosphorylation and interactions",
+    "journal": "Frontiers in Aging Neuroscience",
+    "published": "2019-09-18",
+    "details": ";11:256.",
+    "abbreviation": "Front Aging Neurosci",
+    "access": "open",
+    "dateType": "Published"
+  },
+  {
+    "groups": [
+      "tau"
+    ],
+    "doi": "10.1515/hsz-2019-0149",
+    "authors": "**Trushina NI**, Mulkidjanian AY, Brandt R.",
+    "title": "The microtubule skeleton and the evolution of neuronal complexity in vertebrates",
+    "journal": "Biological Chemistry",
+    "published": "2019-05-22",
+    "details": ";400(9):1163–1179.",
+    "abbreviation": "Biol Chem",
+    "access": "open",
+    "dateType": "Published online"
+  },
+  {
+    "groups": [
+      "imaging"
+    ],
+    "doi": "10.1038/s41467-024-45851-6",
+    "authors": "Pinzi L, Conze C, Bisi N, … **Trushina NI**, et al.",
+    "title": "Quantitative live cell imaging of a tauopathy model enables the identification of a polypharmacological drug candidate that restores physiological microtubule interaction",
+    "journal": "Nature Communications",
+    "published": "2024",
+    "details": ";15:1679.",
+    "abbreviation": "Nat Commun",
+    "access": "open",
+    "accepted": "2024-02-06"
+  },
+  {
+    "groups": [
+      "imaging"
+    ],
+    "doi": "10.1016/j.brainresbull.2022.12.012",
+    "authors": "Rierola M, **Trushina NI**, Holtmannspötter M, Kurre R, Bakota L.",
+    "title": "Lattice light-sheet microscopy and evaluation of dendritic transport in cultured hippocampal tissue reveal high variability in mobility of the KIF1A motor domain and entry into dendritic spines",
+    "journal": "Brain Research Bulletin",
+    "published": "2023-01-07",
+    "details": ";194:13–22.",
+    "abbreviation": "Brain Res Bull",
+    "access": "open",
+    "dateType": "Available online"
+  },
+  {
+    "groups": [
+      "imaging"
+    ],
+    "doi": "10.1016/j.brainresbull.2022.10.008",
+    "authors": "Conze C, **Trushina NI**, Holtmannspötter M, et al.",
+    "title": "Super-resolution imaging and quantitative analysis of microtubule arrays in model neurons show that epothilone D increases the density but decreases the length and straightness of microtubules in axon-like processes",
+    "journal": "Brain Research Bulletin",
+    "published": "2022-10-13",
+    "details": ";190:234–243.",
+    "abbreviation": "Brain Res Bull",
+    "access": "open",
+    "dateType": "Available online"
+  },
+  {
+    "groups": [
+      "imaging"
+    ],
+    "doi": "10.1038/s41380-022-01538-2",
+    "authors": "Conze C, Rierola M, **Trushina NI**, et al.",
+    "title": "Caspase-cleaved tau is senescence-associated and induces a toxic gain of function by putting a brake on axonal transport",
+    "journal": "Molecular Psychiatry",
+    "published": "2022-04-07",
+    "details": ";27(7):3010–3023.",
+    "abbreviation": "Mol Psychiatry",
+    "access": "open",
+    "dateType": "Published online"
+  },
+  {
+    "groups": [
+      "imaging"
+    ],
+    "doi": "10.1101/2022.06.09.495530",
+    "authors": "Rierola M, **Trushina NI**, Monteiro-Abreu N, et al.",
+    "title": "Tau and α-synuclein shape microtubule organization and microtubule-dependent transport in neuronal dendrites",
+    "journal": "bioRxiv",
+    "published": "2022-06-12",
+    "details": ".",
+    "between": " (preprint). ",
+    "abbreviation": "bioRxiv",
+    "access": "preprint",
+    "dateType": "Posted (preprint)"
+  },
+  {
+    "groups": [
+      "imaging"
+    ],
+    "manuscript": "Kothuis J, et al. Quantitative live cell imaging analysis of α-synuclein and soluble α-synuclein oligomers effect on neuronal microtubule dynamics and axonal vesicle transport. *Manuscript in preparation.*"
+  },
+  {
+    "groups": [
+      "communication"
+    ],
+    "doi": "10.1007/s12268-023-1958-z",
+    "authors": "Conze C, **Trushina NI**, Brandt R.",
+    "title": "Live Cell Imaging zeigt, wie Tau den axonalen Transport ausbremst",
+    "journal": "BIOspektrum",
+    "published": "2023",
+    "details": ";29(4):365–368. (In German.)"
+  },
+  {
+    "groups": [
+      "stress"
+    ],
+    "doi": "10.1016/j.redox.2025.103626",
+    "authors": "Conze C, **Trushina NI**, Monteiro-Abreu N, et al.",
+    "title": "Redox signaling modulates axonal microtubule organization and induces a specific phosphorylation signature of microtubule-regulating proteins",
+    "journal": "Redox Biology",
+    "published": "2025-04-03",
+    "details": ";83:103626.",
+    "abbreviation": "Redox Biol",
+    "access": "open",
+    "dateType": "Available online"
+  },
+  {
+    "groups": [
+      "stress"
+    ],
+    "doi": "10.1007/978-1-0716-1975-9_15",
+    "authors": "Söhnel AC, **Trushina NI**, Brandt R.",
+    "title": "Monitoring and quantification of the dynamics of stress granule components in living cells by fluorescence decay after photoactivation",
+    "journal": "The Integrated Stress Response: Methods and Protocols",
+    "published": "2022",
+    "details": ":243–259.",
+    "lead": "In: ",
+    "between": ". Springer; "
+  },
+  {
+    "groups": [
+      "stress"
+    ],
+    "manuscript": "Phosphoproteomic analysis of stress responses in neuronal cells. *Manuscript in preparation.* Analysis pipeline: [Phosphoproteomics_of_stress on GitHub](https://github.com/nataliyatrushina/Phosphoproteomics_of_stress)."
+  },
+  {
+    "groups": [
+      "microbiology"
+    ],
+    "doi": "10.3389/fmicb.2020.00038",
+    "authors": "Sokolov SS, Vorobeva MA, Smirnova AI, … **Trushina NI**, et al.",
+    "title": "LAM genes contribute to environmental stress tolerance but sensibilize yeast cells to azoles",
+    "journal": "Frontiers in Microbiology",
+    "published": "2020",
+    "details": ";11:38."
+  },
+  {
+    "groups": [
+      "microbiology"
+    ],
+    "doi": "10.1134/s0006297919040023",
+    "authors": "Sokolov SS, **Trushina NI**, Severin FF, Knorre DA.",
+    "title": "Ergosterol turnover in yeast: an interplay between biosynthesis and transport",
+    "journal": "Biochemistry (Moscow)",
+    "published": "2019",
+    "details": ";84(4):346–357."
+  },
+  {
+    "groups": [
+      "microbiology"
+    ],
+    "doi": "10.1128/genomea.01493-17",
+    "authors": "Pechtl A, Rückert C, Maus I, … **Trushina N**, et al.",
+    "title": "Complete genome sequence of the novel cellulolytic, anaerobic, thermophilic bacterium *Herbivorax saccincola* type strain GGR1, isolated from a lab scale biogas reactor as established by Illumina and Nanopore MinION sequencing",
+    "journal": "Genome Announcements",
+    "published": "2018",
+    "details": ";6(6)."
+  }
+]

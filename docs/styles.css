@@ -39,7 +39,13 @@ main:has(.identity) #title-block-header:empty { display: none; }
 main:has(.identity) h1 { font-family: var(--serif); font-weight: 400; margin: clamp(1.2rem,4vw,3rem) 0 0; font-size: clamp(2.1rem,5vw,3.1rem); line-height: 1.15; }
 .identity p { margin: .45rem 0 0; font-size: 1.1rem; }
 .updates h2, .research h2 { font-size: 1.45rem; padding-bottom: .4rem; }
-.updates p { display: grid; grid-template-columns: 7em 1fr; gap: .7em; font-size: .91rem; margin: .5rem 0; }
+.updates p { display: grid; grid-template-columns: var(--date-width, 7em) 1fr; gap: .7em; font-size: .91rem; margin: .5rem 0; }
+.archive-link { display: inline-block; margin-top: .25rem; font-size: .86rem; }
+.updates.archive { --date-width: 3em; max-width: 46rem; }
+.updates.archive h2 { margin: 1.8rem 0 .85rem; }
+.updates.archive p { margin: .85rem 0; }
+.archive time:not([datetime*="-"]) { position: absolute; clip-path: inset(50%); }
+.archive time:not([datetime*="-"]) + span { grid-column: -2 / -1; }
 .updates time { color: var(--muted); font-variant-numeric: tabular-nums; }
 #overview svg, .kg svg { width: 100%; display: block; height: auto; }
 #molecular, .molecular, [aria-controls="molecular"] { --tone: var(--gold); --label: var(--ochre); }
