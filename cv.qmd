@@ -5,10 +5,12 @@ toc: true
 toc-depth: 2
 ---
 
+::: {.cv-intro}
 **Biomedical Research Scientist**\
-Computational Biology | Quantitative Research | Scientific Leadership
+Computational biology · Quantitative research · Scientific leadership
 
 [LinkedIn](https://linkedin.com/in/nataliya-trushina-b5b70aa4/) · [GitHub](https://github.com/nataliyatrushina/) · [Google Scholar](https://scholar.google.com/citations?user=yv2-6VwAAAAJ)
+:::
 
 ## Profile
 

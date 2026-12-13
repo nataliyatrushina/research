@@ -167,6 +167,18 @@ main:has(.identity) #title-block-header:empty { display: none; }
 }
 .publication a:hover, #conference-abstracts li a:hover { text-decoration-color: currentColor; }
 
+@media screen {
+  main:has(.cv-intro) .subtitle { display: none; }
+}
+main:has(.cv-intro) #title-block-header { margin-bottom: .6rem; }
+main:has(.cv-intro) h1.title { font-size: 1.65rem; margin-bottom: 0; }
+main:has(.cv-intro) h2 { font-size: 1.35rem; margin-top: 1.55rem; }
+main:has(.cv-intro) h3 { font-size: 1.16rem; }
+.cv-intro { color: var(--muted); font-size: .95rem; line-height: 1.5; }
+.cv-intro strong { color: var(--ink); font-size: 1rem; font-weight: 600; }
+.cv-intro p { margin-bottom: .4rem; }
+.cv-intro p:last-child { font-size: .88rem; }
+
 .cv-entry {
   padding: 1rem 0 1.2rem;
   border-bottom: 1px solid var(--line);
