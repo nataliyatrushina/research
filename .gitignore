@@ -6,3 +6,14 @@ Thumbs.db
 
 
 **/*.quarto_ipynb
+
+
+# Private agent management
+/AGENTS.md
+/SETUP_README.md
+/management/
+
+# Prevent accidental publication of management files
+/docs/management/
+/docs/SETUP_README.html
+/docs/AGENTS.html
