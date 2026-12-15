@@ -8,6 +8,12 @@
 
   var CODE_COLOUR = "var(--green)";
   var MOBILE_WIDTH = 600;
+  var PANEL_MS = 300;        // keep in step with .kg-panel in styles.css
+  var LEAVE_DELAY_MS = 120;
+
+  function reducedMotion() {
+    return !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  }
 
   function evidenceLink(label, url, host) {
     try {
@@ -160,21 +166,66 @@
       const url = "https://doi.org/" + p.doi;
       return {...p, url, title:p.doi, ...catalogue.get(url)};
     });
-    var hint = "";
     var active = 0;
+    var shown = null;      // id whose papers are in the panel
+    var panelRun = 0;      // invalidates cleanup from interrupted animations
+    var resetTimer = 0;
+
+    // Animate the panel height so content below the graph glides rather than jumps.
+    // Opening, closing and switching share one mechanism: measure, swap, transition.
+    // When switching, the previous content fades out in an overlay while the new content fades in.
+    function setPanel(body) {
+      var run = ++panelRun;
+      var animate = !reducedMotion() && panel.isConnected;
+      var from = panel.getBoundingClientRect().height;
+      panel.querySelectorAll(".kg-leaving").forEach(function (n) { n.remove(); });
+      var old = panel.querySelector(".kg-panel-body");
+      if (old) {
+        if (animate) {
+          old.classList.add("kg-leaving", body ? "kg-overlay" : "kg-closing");
+          old.inert = true;
+          old.setAttribute("aria-hidden", "true");
+        } else old.remove();
+      }
+      if (body) { body.classList.add("kg-panel-body"); panel.append(body); }
+      panel.classList.remove("kg-animating");
+      panel.style.height = "";
+      if (!animate) return;
+      var to = body ? panel.getBoundingClientRect().height : 0;
+      panel.classList.add("kg-animating");
+      panel.style.height = from + "px";
+      panel.getBoundingClientRect(); // commit the start height before transitioning
+      panel.style.height = to + "px";
+      setTimeout(function () {
+        if (run !== panelRun) return;
+        panel.querySelectorAll(".kg-leaving").forEach(function (n) { n.remove(); });
+        panel.classList.remove("kg-animating");
+        panel.style.height = "";
+      }, PANEL_MS + 50);
+    }
 
     function showPanel(id, ps, edge) {
-      panel.replaceChildren();
-      panel.append(el("h3", null, id + " · " + ps.length + (ps.length === 1 ? " paper" : " papers")));
-      (data.code?.[id] || []).forEach(function (c) { panel.append(codeCard(c)); });
+      if (shown === id) return;
+      shown = id;
+      var body = el("div");
+      body.append(el("h3", null, id + " · " + ps.length + (ps.length === 1 ? " paper" : " papers")));
+      (data.code?.[id] || []).forEach(function (c) { body.append(codeCard(c)); });
       var cards = el("div", "kg-cards");
       ps.forEach(function (i) { cards.append(paperCard(papers[i], edge)); });
-      panel.append(cards);
+      body.append(cards);
+      setPanel(body);
+    }
+
+    function closePanel() {
+      if (shown === null) return;
+      shown = null;
+      setPanel(null);
     }
 
     function draw(view) {
+      clearTimeout(resetTimer);
       stage.replaceChildren();
-      panel.textContent = hint;
+      closePanel();
       var colour = view.field === "topics" ? "var(--tone, var(--green))" : "var(--methods)";
       buttons.forEach((b,i) => b.setAttribute("aria-pressed", String(i === active)));
       const layout = data.layout(view.field);
@@ -234,6 +285,7 @@
 
       var pinned = null;
       function show(d) {
+        clearTimeout(resetTimer);
         var nb = new Set([d.id]);
         links.forEach(function (l) {
           if (l.source.id === d.id) nb.add(l.target.id);
@@ -244,12 +296,18 @@
         showPanel(d.id, d.ps, colour);
       }
       function reset() {
+        clearTimeout(resetTimer);
         nd.style("opacity", 1);
         lk.style("opacity", 1);
-        panel.textContent = hint;
+        closePanel();
+      }
+      // Moving between nodes briefly leaves both; wait so the panel stays open across the gap.
+      function resetSoon() {
+        clearTimeout(resetTimer);
+        resetTimer = setTimeout(reset, LEAVE_DELAY_MS);
       }
       nd.on("focus", function (e, d) { if (!pinned) show(d); })
-        .on("blur", function () { if (!pinned) reset(); })
+        .on("blur", function () { if (!pinned) resetSoon(); })
         .on("keydown", function (e) {
           if (e.key === "Enter" || e.key === " ") {
             e.preventDefault();
@@ -257,7 +315,7 @@
           }
         })
         .on("mouseenter", function (e, d) { if (!pinned) show(d); })
-        .on("mouseleave", function () { if (!pinned) reset(); })
+        .on("mouseleave", function () { if (!pinned) resetSoon(); })
         .on("click", function (e, d) {
           if (pinned === d.id) { pinned = null; reset(); }
           else { pinned = d.id; show(d); }

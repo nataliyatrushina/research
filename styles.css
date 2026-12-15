@@ -170,7 +170,22 @@ main:has(.identity) #title-block-header:empty { display: none; }
   font-weight: 700;
 }
 .kg svg [role="button"]:focus-visible text { text-decoration: underline; }
-.kg-panel:not(:empty) { display: flow-root; padding: 1.5rem 0 .5rem; overflow-wrap: anywhere; }
+/* Selection fades; the panel height glides open, closed and between selections (see knowledge-graph.js). */
+.kg svg [role="button"], .kg svg path { transition: opacity 250ms ease-out; }
+.kg svg text { transition: fill 250ms ease-out; }
+.kg-panel { position: relative; }
+.kg-panel.kg-animating { overflow: clip; transition: height 300ms ease-out; }
+.kg-panel-body { display: flow-root; padding: 1.5rem 0 .5rem; overflow-wrap: anywhere; animation: kg-fade-in 300ms ease-out; }
+.kg-overlay { position: absolute; inset: 0 0 auto; animation: kg-fade-out 200ms ease-out forwards; }
+.kg-closing { animation: kg-fade-out 300ms ease-out forwards; }
+@keyframes kg-fade-in { from { opacity: 0; } }
+@keyframes kg-fade-out { to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .kg svg [role="button"], .kg svg path, .kg svg text, .kg-panel, .kg-panel-body, .kg-leaving {
+    transition: none !important;
+    animation: none !important;
+  }
+}
 .kg-panel h3 { margin: 0 0 .85rem; font: 600 1rem/1.4 var(--sans); }
 .kg-card { padding: .15rem .85rem; margin: .85rem 0; border-left: 2px solid var(--kg-edge); }
 .kg-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem; }
