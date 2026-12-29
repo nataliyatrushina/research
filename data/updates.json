@@ -1,6 +1,11 @@
 [
   {
     "date": "2026-12",
+    "target": "projects.html#clinical-safety-data",
+    "text": "New project: [a teal app that answers questions about clinical safety data in plain English]."
+  },
+  {
+    "date": "2026-12",
     "target": "#research-domains",
     "text": "Exploring agentic development and its applications in scientific computing, using [this website] as an experimental project."
   },

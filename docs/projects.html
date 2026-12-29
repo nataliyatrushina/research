@@ -146,7 +146,8 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#phosphoproteomics-of-neuronal-stress" id="toc-phosphoproteomics-of-neuronal-stress" class="nav-link active" data-scroll-target="#phosphoproteomics-of-neuronal-stress">Phosphoproteomics of neuronal stress</a>
+  <li><a href="#clinical-safety-data" id="toc-clinical-safety-data" class="nav-link active" data-scroll-target="#clinical-safety-data">Ask a question about clinical safety data</a></li>
+  <li><a href="#phosphoproteomics-of-neuronal-stress" id="toc-phosphoproteomics-of-neuronal-stress" class="nav-link" data-scroll-target="#phosphoproteomics-of-neuronal-stress">Phosphoproteomics of neuronal stress</a>
   <ul class="collapse">
   <li><a href="#a-tested-r-pipeline-for-label-free-phosphoproteomics" id="toc-a-tested-r-pipeline-for-label-free-phosphoproteomics" class="nav-link" data-scroll-target="#a-tested-r-pipeline-for-label-free-phosphoproteomics">A tested R pipeline for label-free phosphoproteomics</a></li>
   </ul></li>
@@ -184,6 +185,15 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="clinical-safety-data" class="level2">
+<h2 class="anchored" data-anchor-id="clinical-safety-data">Ask a question about clinical safety data</h2>
+<div class="project-card">
+<p>A <a href="https://github.com/nataliyatrushina/clinical-programming-assessment/tree/question-4-ollama">teal app</a> that answers questions in plain English, for example “Who had severe nervous system disorders?”. It shows the number of patients, the filter and the matching rows. A click on a value in the table asks the next question.</p>
+<p><img src="assets/clinical-safety-app.png" class="img-fluid" alt="The teal app with the question “Who had severe nervous system disorders?”. It shows 7 patients, the filter and a table of the matching adverse events." width="578"></p>
+<p>Behind the app, a Python agent turns the question into a filter. It uses a word list or, optionally, a small language model that runs locally with Ollama. The model never sees patient rows, and the code checks every answer before pandas counts the patients. I used prompt engineering and a fixed answer format; the model itself is not trained.</p>
+<p>R, teal, Python, pandas, Ollama. Public example data from the pharmaverse.</p>
+</div>
+</section>
 <section id="phosphoproteomics-of-neuronal-stress" class="level2">
 <h2 class="anchored" data-anchor-id="phosphoproteomics-of-neuronal-stress">Phosphoproteomics of neuronal stress</h2>
 <section id="a-tested-r-pipeline-for-label-free-phosphoproteomics" class="level3 project-card">

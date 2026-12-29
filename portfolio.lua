@@ -74,8 +74,9 @@ local function updates(archive)
       row.date = paper.published
       row.url = "https://doi.org/" .. row.doi
     else
-      assert(row.target:match("^#[%w%-]+$"), "Expected a local project anchor")
-      row.url = (archive and "index.html" or "") .. row.target
+      local on_projects = row.target:match("^projects%.html#[%w%-]+$")
+      assert(on_projects or row.target:match("^#[%w%-]+$"), "Expected a local project anchor")
+      row.url = (archive and not on_projects and "index.html" or "") .. row.target
     end
     assert(row.date:match("^%d%d%d%d$") or row.date:match("^%d%d%d%d%-%d%d$")
       or row.date:match("^%d%d%d%d%-%d%d%-%d%d$"), "Expected an ISO date")

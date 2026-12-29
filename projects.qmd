@@ -3,6 +3,18 @@ title: "Projects"
 description: "Phosphoproteomics of neuronal stress and BioSketchMapper."
 ---
 
+## Ask a question about clinical safety data {#clinical-safety-data}
+
+::: {.project-card}
+A [teal app](https://github.com/nataliyatrushina/clinical-programming-assessment/tree/question-4-ollama) that answers questions in plain English, for example "Who had severe nervous system disorders?". It shows the number of patients, the filter and the matching rows. A click on a value in the table asks the next question.
+
+![](assets/clinical-safety-app.png){fig-alt="The teal app with the question “Who had severe nervous system disorders?”. It shows 7 patients, the filter and a table of the matching adverse events." .img-fluid width=578}
+
+Behind the app, a Python agent turns the question into a filter. It uses a word list or, optionally, a small language model that runs locally with Ollama. The model never sees patient rows, and the code checks every answer before pandas counts the patients. I used prompt engineering and a fixed answer format; the model itself is not trained.
+
+R, teal, Python, pandas, Ollama. Public example data from the pharmaverse.
+:::
+
 ## Phosphoproteomics of neuronal stress
 
 ::: {.project-card}
