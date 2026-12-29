@@ -1,0 +1,2 @@
+# Use LF everywhere so files rendered by Quarto do not show as changed on Windows.
+* text=auto eol=lf
