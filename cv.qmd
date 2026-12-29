@@ -7,7 +7,7 @@ toc-depth: 2
 
 ::: {.cv-intro}
 **Biomedical Research Scientist**\
-Computational biology · Quantitative research · Scientific leadership
+Biostatistics · Bioinformatics · Scientific leadership
 
 [LinkedIn](https://linkedin.com/in/nataliya-trushina-b5b70aa4/) · [GitHub](https://github.com/nataliyatrushina/) · [Google Scholar](https://scholar.google.com/citations?user=yv2-6VwAAAAJ)
 :::
@@ -40,19 +40,22 @@ I am an interdisciplinary biomedical scientist combining experimental biology, b
 - Contributed to study methodology, scientific interpretation, manuscripts and congress submissions in collaboration with investigators.
 
 ### Bioinformatics Research Fellow | Department of Neurobiology, Osnabrück University
-*October 2018 – October 2023*
+*October 2018 – December 2022; May 2023 – September 2023*
 
 - Investigated tau biology, neuronal microtubule organisation, intracellular transport and neurodegeneration through experimental and computational approaches.
 - Designed bioinformatics workflows for proteomics and phosphoproteomics and developed quantitative analyses of live-cell and super-resolution microscopy datasets.
 - Applied sequence analysis, phylogenetics, statistical modelling and functional enrichment to investigate biological mechanisms.
 - Contributed to peer-reviewed publications, grant proposals and scientific presentations, and supervised students.
 
-Funded research appointments: EvoCell (October 2018 – October 2021), SFB 944 (October 2021 – December 2022) and the Osnabrück University Female Promotion Pool scholarship (May 2023 – September 2023).
+Funding: EvoCell (October 2018 – October 2021), SFB 944 (October 2021 – December 2022), Osnabrück University Female Promotion Pool scholarship (May 2023 – September 2023).
 
 ## Education
 
 **Doctoral research in Neurobiology** | Osnabrück University | 2018–2023\
 Cumulative doctoral thesis in preparation.
+
+**Python, Machine Learning and Deep Learning** | alfatraining | January 2023 – April 2023\
+Full-time professional training with three projects: [BioSketchMapper](projects.qmd#biosketchmapper), an object-oriented Python application; machine learning for stroke prediction, later [revisited in Databricks](https://github.com/nataliyatrushina/StrokeDatabricksDashboard); and deep learning to better determine the direction of functional changes from Gene Ontology terms, for example when comparing two conditions in proteomics.
 
 **Specialist Diploma in Bioengineering and Bioinformatics** | Lomonosov Moscow State University | 2012–2018\
 Six-year programme, Master's-equivalent qualification.
@@ -75,6 +78,6 @@ See publications in [clinical cardiovascular research](index.html#clinical-publi
 
 ## Additional training and languages
 
-Machine learning and Python (alfatraining, January 2023 – April 2023); clinical reporting using R (Genentech/Coursera, 2025); scientific writing (Stanford University, 2026).
+Clinical reporting using R, including the CDISC standards SDTM and ADaM (Genentech/Coursera, 2025); scientific writing (Stanford University, 2026); data science with real-world data in pharma (Genentech/Coursera, in progress).
 
 Languages: English (fluent), German (C1), Russian (native).
